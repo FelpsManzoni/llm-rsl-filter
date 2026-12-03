@@ -131,24 +131,30 @@ def apply_primary_focus(
 ) -> LLMRawDecision:
     """Record the model's primary_focus and add the exclusion rule it implies (e.g. AI-for-SE -> EC7).
 
-    An unknown or missing focus adds nothing; it is only noted in the rationale.
+    A missing or unknown focus counts like an invalid rule ID: the answer cannot support an include,
+    so derive_decision sends it to manual review unless a valid exclusion matched.
     """
     by_lower = {value.lower(): value for value in FOCUS_VALUES}
-    canonical = by_lower.get(str(focus or "").strip().lower())
+    canonical = by_lower.get(focus.strip().lower()) if isinstance(focus, str) else None
     exclusion = list(raw.matched_exclusion_rule_ids)
-    note = f"[primary_focus: {canonical or f'invalid {focus!r}'}"
-    rule_id = FOCUS_TO_EXCLUSION.get(canonical or "")
-    known_exclusions = {rule.rule_id for rule in rules if rule.rule_type == "exclusion"}
-    if rule_id in known_exclusions and rule_id not in exclusion:
-        exclusion.append(rule_id)
-        note += f" -> {rule_id} added"
-    note += "]"
+    invalid = list(raw.invalid_rule_ids)
+    if canonical is None:
+        invalid.append(f"primary_focus={focus!r}")
+        note = f"[primary_focus: invalid {focus!r}]"
+    else:
+        note = f"[primary_focus: {canonical}"
+        target = FOCUS_TO_EXCLUSION.get(canonical, "").lower()
+        rule = next((r for r in rules if r.rule_type == "exclusion" and r.rule_id.lower() == target), None)
+        if rule is not None and rule.rule_id not in exclusion:
+            exclusion.append(rule.rule_id)
+            note += f" -> {rule.rule_id} added"
+        note += "]"
     return LLMRawDecision(
         matched_inclusion_rule_ids=raw.matched_inclusion_rule_ids,
         matched_exclusion_rule_ids=exclusion,
         insufficient_information=raw.insufficient_information,
         rationale=f"{note} {raw.rationale}".strip(),
-        invalid_rule_ids=raw.invalid_rule_ids,
+        invalid_rule_ids=invalid,
     )
 
 

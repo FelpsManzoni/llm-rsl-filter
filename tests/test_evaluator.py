@@ -110,8 +110,10 @@ def test_primary_focus_se_for_ai_or_invalid_adds_nothing() -> None:
 
     raw = LLMRawDecision(["IC1"], [], False, "why")
     assert derive_decision(apply_primary_focus(raw, "SE-for-AI", _rules())) == "include"
-    bad = apply_primary_focus(raw, "banana", _rules())
-    assert bad.matched_exclusion_rule_ids == [] and "invalid 'banana'" in bad.rationale
+    for junk in ("banana", None, ["AI-for-SE"]):
+        bad = apply_primary_focus(raw, junk, _rules())
+        assert bad.matched_exclusion_rule_ids == [] and "invalid" in bad.rationale
+        assert derive_decision(bad) == "manual review"  # never a silent include
     # a mapped rule missing from rules.json (EC5 here) is not invented
     assert apply_primary_focus(raw, "AI-algorithm", _rules()).matched_exclusion_rule_ids == []
 
@@ -131,3 +133,35 @@ def test_prompt_variants(monkeypatch) -> None:
 
     with pytest.raises(ValueError):
         prompt_variant()
+
+
+def test_primary_focus_rule_match_is_case_insensitive() -> None:
+    from src.evaluator import apply_primary_focus
+    from src.models import Rule
+
+    rules = [Rule("IC1", "inclusion", "x"), Rule("ec7", "exclusion", "x")]
+    out = apply_primary_focus(LLMRawDecision(["IC1"], [], False, ""), "AI-for-SE", rules)
+    assert out.matched_exclusion_rule_ids == ["ec7"]
+
+
+def test_baseline_prompt_is_pinned() -> None:
+    """The baseline is the experiment control: any change to it must be deliberate (update the hash)."""
+    import hashlib
+
+    from src.models import Paper
+    from src.prompts import build_user_prompt, system_prompt
+
+    text = system_prompt("baseline") + "\n" + build_user_prompt(Paper("P1", "t", "a", "k"), _rules())
+    assert hashlib.sha256(text.encode()).hexdigest() == BASELINE_SHA256
+
+
+def test_resume_refuses_other_variant(tmp_path) -> None:
+    import pytest
+
+    from src.main import _check_variant_marker
+
+    _check_variant_marker(tmp_path, "focus", resume=False)
+    _check_variant_marker(tmp_path, "focus", resume=True)
+    with pytest.raises(SystemExit):
+        _check_variant_marker(tmp_path, "baseline", resume=True)
+BASELINE_SHA256 = "1c377f575df00b5bdd898b25130cc9785d326b68e6308d357c85d60b84cc4adb"

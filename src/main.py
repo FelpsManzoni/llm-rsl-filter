@@ -15,6 +15,7 @@ from .io_csv import (
 )
 from .llm_client import LLMClient, LLMClientConfig
 from .models import ModelDecision, Paper
+from .prompts import prompt_variant
 
 
 def _result_path(output_dir: Path, model_index: int) -> Path:
@@ -38,6 +39,7 @@ def main() -> None:
         print(f"Final CSV: {config.output_dir / 'results_final.csv'}")
         return
 
+    variant = prompt_variant()  # fail fast on a bad PROMPT_VARIANT, before touching checkpoints
     papers = load_papers(config.input_csv, max_papers=config.max_papers)
     rules = load_rules(config.rules_json)
 
@@ -50,10 +52,13 @@ def main() -> None:
     print(f"- Total batches/model: {batches}")
     print("- Execution mode: sequential (model 1 round, then model 2 round)")
     print(f"- Run mode: {config.run_mode}")
+    print(f"- Prompt variant: {variant}")
 
     if config.dry_run:
         print("Dry run completed. No model calls were made.")
         return
+
+    _check_variant_marker(config.output_dir, variant, config.resume)
 
     client = LLMClient(
         LLMClientConfig(
@@ -110,6 +115,17 @@ def _write_final_results(
     final_rows = build_final_decisions(model_1_rows, model_2_rows)
     final_path = output_dir / "results_final.csv"
     write_final_results(final_path, final_rows)
+
+
+def _check_variant_marker(output_dir: Path, variant: str, resume: bool) -> None:
+    """Keep one prompt variant per output dir: a resume must not mix rows from different variants."""
+    marker = output_dir / "prompt_variant.txt"
+    previous = marker.read_text(encoding="utf-8").strip() if marker.exists() else None
+    if resume and previous is not None and previous != variant:
+        raise SystemExit(
+            f"{output_dir} holds results from PROMPT_VARIANT={previous}; refusing to resume with {variant}."
+        )
+    marker.write_text(variant + "\n", encoding="utf-8")
 
 
 def _run_one_model(
