@@ -49,7 +49,7 @@ def evaluate_model(
                     system_prompt=SYSTEM_PROMPT,
                     user_prompt=user_prompt,
                 )
-                raw = _parse_raw_decision(response)
+                raw = _parse_raw_decision(response, rules)
                 decision = derive_decision(raw)
                 out.append(_to_model_decision(paper, model_name, raw, decision))
             except Exception as exc:
@@ -99,12 +99,16 @@ def derive_decision(raw: LLMRawDecision) -> Decision:
     return "manual review"
 
 
-def _parse_raw_decision(payload: dict) -> LLMRawDecision:
+def _parse_raw_decision(payload: dict, rules: list[Rule] | None = None) -> LLMRawDecision:
     inclusion = _as_string_list(payload.get("matched_inclusion_rule_ids", []))
     exclusion = _as_string_list(payload.get("matched_exclusion_rule_ids", []))
     insufficient_information = bool(payload.get("insufficient_information", False))
     rationale = str(payload.get("rationale", "")).strip()
 
+    if raw.invalid_rule_ids:
+        # The model cited rule IDs that are not valid for this run, so its
+        # answer cannot be trusted to support an include; send it to a human.
+        return "manual review"
     return LLMRawDecision(
         matched_inclusion_rule_ids=inclusion,
         matched_exclusion_rule_ids=exclusion,
@@ -117,15 +121,50 @@ def _as_string_list(value: object) -> list[str]:
     if isinstance(value, list):
         return [str(item).strip() for item in value if str(item).strip()]
     return []
+    invalid: list[str] = []
+
+    if rules is not None:
+        inclusion, bad_inclusion = _validate_rule_ids(inclusion, rules, "inclusion")
+        exclusion, bad_exclusion = _validate_rule_ids(exclusion, rules, "exclusion")
+        invalid = bad_inclusion + bad_exclusion
+        if invalid:
+            rationale = f"[Invalid rule IDs ignored: {', '.join(invalid)}] {rationale}".strip()
 
 
 def _to_model_decision(
     paper: Paper,
     model_name: str,
     raw: LLMRawDecision,
+        invalid_rule_ids=invalid,
     decision: Decision,
 ) -> ModelDecision:
     matched_rule_ids = []
+def _validate_rule_ids(
+    rule_ids: list[str],
+    rules: list[Rule],
+    expected_type: str,
+) -> tuple[list[str], list[str]]:
+    """Split model-returned IDs into (valid, invalid).
+
+    An ID is valid only if it exists in the provided rules AND has the expected
+    type (an inclusion ID listed under exclusion, or vice versa, is invalid).
+    Matching is case-insensitive and returns the canonical rule ID.
+    """
+    canonical = {
+        rule.rule_id.lower(): rule for rule in rules
+    }
+    valid: list[str] = []
+    invalid: list[str] = []
+    for raw_id in rule_ids:
+        rule = canonical.get(raw_id.strip().lower())
+        if rule is not None and rule.rule_type == expected_type:
+            if rule.rule_id not in valid:
+                valid.append(rule.rule_id)
+        elif raw_id not in invalid:
+            invalid.append(raw_id)
+    return valid, invalid
+
+
     seen: set[str] = set()
     for rule_id in raw.matched_inclusion_rule_ids + raw.matched_exclusion_rule_ids:
         if rule_id not in seen:

@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Literal
 
 Decision = Literal["include", "exclude", "manual review"]
@@ -28,6 +28,7 @@ class LLMRawDecision:
     matched_exclusion_rule_ids: list[str]
     insufficient_information: bool
     rationale: str
+    invalid_rule_ids: list[str] = field(default_factory=list)
 
 
 @dataclass(frozen=True)
