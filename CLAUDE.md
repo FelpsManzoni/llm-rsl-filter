@@ -81,6 +81,9 @@ Run on the H200 host (Docker + NVIDIA runtime + enough disk for two models, ~30 
 python3 -m src.main --input-csv data/kappa_pilot/papers.csv --rules-json data/rules.json --dry-run
 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 pytest -q
 
+# run containers as your own user (shared server: GPU processes/outputs must not show up as root)
+export HOST_UID=$(id -u) HOST_GID=$(id -g)
+
 # 1. build + prefetch the two models into ./models (needs internet; set HF_TOKEN if a model is gated)
 ENV_FILE=configs/kappa_pilot.env docker compose build --progress=plain
 ENV_FILE=configs/kappa_pilot.env docker compose run --rm -e CONTAINER_TASK=prefetch -e LOCAL_ONLY=false llm-rsl-filter

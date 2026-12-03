@@ -13,6 +13,12 @@ services:
     env_file:
       - ${ENV_FILE:-.env}
     working_dir: /work
+    # Run as the invoking host user so GPU processes and output files are owned by them, not root.
+    # Pass HOST_UID=$(id -u) HOST_GID=$(id -g); unset falls back to root (old behaviour).
+    user: "${HOST_UID:-0}:${HOST_GID:-0}"
+    environment:
+      HOME: /tmp          # image has no home for arbitrary UIDs; caches (torch/triton/HF) go here
+      USER: ${USER:-root} # getpass.getuser() needs a name when the UID has no passwd entry
     gpus: all
     volumes:
       - ${HOST_DATA_DIR:-./data}:/work/data
