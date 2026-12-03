@@ -59,6 +59,11 @@
       "rule_id": "EC8",
       "type": "exclusion",
       "text": "Publications that are short papers that did not perform an empirical study."
+    },
+    {
+      "rule_id": "EC9",
+      "type": "exclusion",
+      "text": "Publications that are books or book chapters. They are not accepted as valid inputs and are only marked for reference."
     }
   ]
 }

@@ -13,9 +13,13 @@ reviewers.
 SLR process:
 - **Filter 1 (implemented):** screen each paper by *title + abstract + keywords* against the inclusion/exclusion rules.
 - **Filter 2 (NOT implemented):** apply the *same rules* to the filter-1 survivors, reading the *full paper*.
-- The rules (`data/rules.json`: IC1-IC4, EC1-EC8) belong to the **whole SLR**, not just filter 1. Some rules
+- The rules (`data/rules.json`: IC1-IC4, EC1-EC9) belong to the **whole SLR**, not just filter 1. Some rules
   (EC2 language, EC3 availability, EC4 duplicates, EC6/EC8 empirical validation) are hard to judge from an abstract;
   that is expected and will matter more at filter 2.
+- **EC9 (books / book chapters are not valid inputs, only marked for reference)** was added after the pilot
+  setup. NOTE: it depends on the Scopus *Document Type*, which the pipeline does NOT send to the LLM today (only
+  title/abstract/keywords). `data/kappa_pilot/pilot_metadata.csv` has `document_type`. Decide with the user whether
+  to pass `document_type` into the prompt (or pre-exclude Book/Book chapter deterministically in code).
 
 ## 2. How the pipeline works
 
@@ -48,6 +52,8 @@ File map: `src/{config,models,prompts,io_csv,llm_client,evaluator,consensus,main
   with the expected type (inclusion list vs exclusion list). Invalid IDs are dropped, noted in `rationale`
   (`[Invalid rule IDs ignored: ...]`), and force `manual review` unless a valid exclusion also matched.
 - **No agreement/kappa analysis code yet** - the user explicitly deferred it. Do not build it unless asked.
+- **Kappa mapping (decided):** human labels are Include/Exclude. When the AI says `manual review` (= unclear), it is
+  counted as **Exclude** for kappa. AI label for kappa: `include` -> Include; `exclude`/`manual review` -> Exclude.
 - Rules are shared by all filters; a future `--stage` option (abstract vs full text) should change input/prompt wording
   but reuse the same `rules.json`.
 
@@ -92,11 +98,12 @@ Expected output in `output/kappa_pilot/`: `results_model_1.csv`, `results_model_
 
 ## 6. Caveats to keep in mind
 
-- **S0395**: human `Exclude` with no exclusion code (note: "book chapter but speaks directly about what I want").
-  Ask the user to confirm that label before computing kappa.
-- The human saw extra metadata (authors, year, document type, DOI); the pipeline sees only title/abstract/keywords.
-- The human used Include/Exclude (`Unclear` was allowed but unused). The pipeline can output `manual review`; how to
-  map it for kappa (e.g. treat as its own category, or as non-include) is **undecided** - ask the user.
+- **S0395** is a book chapter. The user and advisors decided books and book chapters are not valid inputs (kept only for
+  reference), so rule **EC9** was added to `data/rules.json` and S0395's human label is `Exclude / EC9`.
+  Other Book/Book chapter pilot papers (S0189, S0323, S1152) keep their original human codes (EC7, EC1, EC1).
+- Human decisions were based only on title, abstract and keywords (confirmed by the user) - same as the pipeline.
+  But EC9 needs the document type, which is not in the prompt yet (see section 1).
+- Kappa mapping is decided (section 3): AI `manual review` counts as Exclude.
 - Three pilot papers have no author keywords (S0189, S0323, S1152) - empty `keywords` is valid input.
 - `data/papers.csv` is the full filter-1 corpus (1,466 papers, IDs `P00001...`); the pilot uses its own IDs.
 - README does not yet document the new resume/checkpoint behaviour - worth updating.
@@ -104,7 +111,7 @@ Expected output in `output/kappa_pilot/`: `results_model_1.csv`, `results_model_
 ## 7. Suggested next steps
 
 1. Run the pilot on the H200 as in section 5 and inspect the outputs (rationales, invalid-ID notes, error rows).
-2. Discuss with the user: kappa category mapping and the S0395 label, then (only when asked) add the agreement analysis.
+2. Discuss with the user whether to feed `document_type` to the model for EC9; then (only when asked) add the agreement analysis.
 3. Design filter 2 (full-text stage) reusing `rules.json`.
 4. Update README for resume/checkpoint behaviour and the pilot workflow.
 
