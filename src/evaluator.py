@@ -6,7 +6,14 @@ from typing import TypeVar
 
 from .llm_client import LLMClient
 from .models import Decision, LLMRawDecision, ModelDecision, Paper, Rule
-from .prompts import SYSTEM_PROMPT, build_user_prompt
+from .prompts import (
+    FOCUS_TO_EXCLUSION,
+    FOCUS_VALUES,
+    build_user_prompt,
+    prompt_variant,
+    system_prompt,
+    uses_focus,
+)
 
 try:
     from tqdm.auto import tqdm
@@ -35,6 +42,7 @@ def evaluate_model(
     progress_enabled = os.getenv("EVAL_PROGRESS", "true").lower() == "true"
     normalized_batch_size = max(1, batch_size)
     total_batches = (len(papers) + normalized_batch_size - 1) // normalized_batch_size
+    variant = prompt_variant()
 
     for batch_start in range(0, len(papers), normalized_batch_size):
         batch = papers[batch_start : batch_start + normalized_batch_size]
@@ -51,14 +59,16 @@ def evaluate_model(
             desc=f"{model_name} batch {batch_number}/{total_batches}",
             unit="paper",
         ):
-            user_prompt = build_user_prompt(paper, rules)
+            user_prompt = build_user_prompt(paper, rules, variant)
             try:
                 response = client.evaluate(
                     model_name=model_name,
-                    system_prompt=SYSTEM_PROMPT,
+                    system_prompt=system_prompt(variant),
                     user_prompt=user_prompt,
                 )
                 raw = _parse_raw_decision(response, rules)
+                if uses_focus(variant):
+                    raw = apply_primary_focus(raw, response.get("primary_focus"), rules)
                 decision = derive_decision(raw)
                 batch_rows.append(_to_model_decision(paper, model_name, raw, decision))
             except Exception as exc:
@@ -114,6 +124,32 @@ def derive_decision(raw: LLMRawDecision) -> Decision:
     if raw.matched_inclusion_rule_ids:
         return "include"
     return "manual review"
+
+
+def apply_primary_focus(
+    raw: LLMRawDecision, focus: object, rules: list[Rule]
+) -> LLMRawDecision:
+    """Record the model's primary_focus and add the exclusion rule it implies (e.g. AI-for-SE -> EC7).
+
+    An unknown or missing focus adds nothing; it is only noted in the rationale.
+    """
+    by_lower = {value.lower(): value for value in FOCUS_VALUES}
+    canonical = by_lower.get(str(focus or "").strip().lower())
+    exclusion = list(raw.matched_exclusion_rule_ids)
+    note = f"[primary_focus: {canonical or f'invalid {focus!r}'}"
+    rule_id = FOCUS_TO_EXCLUSION.get(canonical or "")
+    known_exclusions = {rule.rule_id for rule in rules if rule.rule_type == "exclusion"}
+    if rule_id in known_exclusions and rule_id not in exclusion:
+        exclusion.append(rule_id)
+        note += f" -> {rule_id} added"
+    note += "]"
+    return LLMRawDecision(
+        matched_inclusion_rule_ids=raw.matched_inclusion_rule_ids,
+        matched_exclusion_rule_ids=exclusion,
+        insufficient_information=raw.insufficient_information,
+        rationale=f"{note} {raw.rationale}".strip(),
+        invalid_rule_ids=raw.invalid_rule_ids,
+    )
 
 
 def _parse_raw_decision(payload: dict, rules: list[Rule] | None = None) -> LLMRawDecision:

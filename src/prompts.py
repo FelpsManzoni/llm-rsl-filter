@@ -1,6 +1,61 @@
 from __future__ import annotations
 
+import os
+
 from .models import Paper, Rule
+
+# PROMPT_VARIANT selects the prompt experiment: baseline (original), guidance (operational rule
+# definitions), focus (primary_focus field mapped to rules in code), both (guidance + focus).
+PROMPT_VARIANTS = ("baseline", "guidance", "focus", "both")
+
+# primary_focus value -> exclusion rule the code adds (SE-for-AI adds nothing).
+FOCUS_TO_EXCLUSION = {
+    "AI-for-SE": "EC7",
+    "AI-application": "EC1",
+    "AI-algorithm": "EC5",
+    "other": "EC1",
+}
+FOCUS_VALUES = ("SE-for-AI", *FOCUS_TO_EXCLUSION)
+
+GUIDANCE_BLOCK = (
+    "How to apply the rules (scope: software engineering FOR AI/ML systems):\n"
+    "- Deciding question: is an AI/ML system the object being engineered or studied (in scope), or is AI/ML "
+    "a tool applied to a software engineering task such as defect or fault prediction, test generation or "
+    "prioritization, code smell detection, effort or size estimation, vulnerability detection, code generation "
+    "or program repair (EC7)?\n"
+    "- IC1-IC3 match only when the contribution concerns how AI/ML systems or models are engineered: their "
+    "requirements, design or architecture, development process, testing or verification, deployment or MLOps, "
+    "quality, documentation or maintenance. Merely using ML, or building an ML-based tool, does not match.\n"
+    "- A paper that builds or applies an AI/ML solution to a domain problem (e.g. a medical image classifier, an "
+    "e-commerce recommender) without studying how it is engineered meets no inclusion rule (EC1).\n"
+    "- A paper about model architectures, learning algorithms or training techniques themselves matches EC5.\n"
+    "- Teaching or education papers that use AI tools, and software engineering papers where no AI/ML system "
+    "is the object, meet no inclusion rule (EC1).\n"
+    "- If no inclusion rule clearly applies, match EC1. Do not include by default.\n"
+)
+
+FOCUS_BLOCK = (
+    "Also classify the paper's primary_focus as exactly one of:\n"
+    "- SE-for-AI: the paper is about engineering AI/ML systems or models (process, requirements, design, "
+    "testing, deployment, quality, maintenance of the AI/ML system).\n"
+    "- AI-for-SE: AI/ML is used as a tool to support a software engineering task.\n"
+    "- AI-application: the paper builds or applies an AI/ML solution to a domain problem, without studying "
+    "how it is engineered.\n"
+    "- AI-algorithm: the paper is about models, algorithms or learning techniques themselves.\n"
+    "- other: none of the above.\n"
+    "Decide primary_focus first, then match the rules consistently with it.\n"
+)
+
+
+def prompt_variant() -> str:
+    variant = os.getenv("PROMPT_VARIANT", "baseline").strip().lower() or "baseline"
+    if variant not in PROMPT_VARIANTS:
+        raise ValueError(f"PROMPT_VARIANT must be one of {PROMPT_VARIANTS}, got {variant!r}.")
+    return variant
+
+
+def uses_focus(variant: str) -> bool:
+    return variant in ("focus", "both")
 
 SYSTEM_PROMPT = (
     "You are a strict SLR pre-evaluation assistant. "
@@ -12,8 +67,17 @@ SYSTEM_PROMPT = (
     "Rule IDs must come only from the rules provided in the prompt."
 )
 
+SYSTEM_PROMPT_FOCUS = SYSTEM_PROMPT.replace(
+    '"insufficient_information": boolean, "rationale": string}',
+    '"primary_focus": string, "insufficient_information": boolean, "rationale": string}',
+)
 
-def build_user_prompt(paper: Paper, rules: list[Rule]) -> str:
+
+def system_prompt(variant: str) -> str:
+    return SYSTEM_PROMPT_FOCUS if uses_focus(variant) else SYSTEM_PROMPT
+
+
+def build_user_prompt(paper: Paper, rules: list[Rule], variant: str = "baseline") -> str:
     inclusion_lines = [
         f"- {rule.rule_id}: {rule.text}" for rule in rules if rule.rule_type == "inclusion"
     ]
@@ -35,7 +99,9 @@ def build_user_prompt(paper: Paper, rules: list[Rule]) -> str:
         f"{inclusion_block}\n\n"
         "Exclusion Rules:\n"
         f"{exclusion_block}\n\n"
-        "Decision semantics for matched rules:\n"
+        + (GUIDANCE_BLOCK + "\n" if variant in ("guidance", "both") else "")
+        + (FOCUS_BLOCK + "\n" if uses_focus(variant) else "")
+        + "Decision semantics for matched rules:\n"
         "1) If any exclusion rule is matched, the paper is excluded.\n"
         "2) Otherwise, if one or more inclusion rules are matched, the paper is included.\n"
         "3) If information is insufficient to evaluate the rules, set insufficient_information=true.\n"

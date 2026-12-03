@@ -87,3 +87,47 @@ def test_valid_exclusion_still_excludes_despite_invalid_id() -> None:
         _RULES,
     )
     assert derive_decision(raw) == "exclude"
+
+
+def _rules():
+    from src.models import Rule
+
+    return [Rule("IC1", "inclusion", "x"), Rule("EC1", "exclusion", "x"), Rule("EC7", "exclusion", "x")]
+
+
+def test_primary_focus_ai_for_se_adds_ec7_and_excludes() -> None:
+    from src.evaluator import apply_primary_focus
+
+    raw = LLMRawDecision(["IC1"], [], False, "why")
+    out = apply_primary_focus(raw, "ai-for-se", _rules())
+    assert out.matched_exclusion_rule_ids == ["EC7"]
+    assert out.rationale.startswith("[primary_focus: AI-for-SE -> EC7 added]")
+    assert derive_decision(out) == "exclude"
+
+
+def test_primary_focus_se_for_ai_or_invalid_adds_nothing() -> None:
+    from src.evaluator import apply_primary_focus
+
+    raw = LLMRawDecision(["IC1"], [], False, "why")
+    assert derive_decision(apply_primary_focus(raw, "SE-for-AI", _rules())) == "include"
+    bad = apply_primary_focus(raw, "banana", _rules())
+    assert bad.matched_exclusion_rule_ids == [] and "invalid 'banana'" in bad.rationale
+    # a mapped rule missing from rules.json (EC5 here) is not invented
+    assert apply_primary_focus(raw, "AI-algorithm", _rules()).matched_exclusion_rule_ids == []
+
+
+def test_prompt_variants(monkeypatch) -> None:
+    from src.models import Paper
+    from src.prompts import GUIDANCE_BLOCK, FOCUS_BLOCK, build_user_prompt, prompt_variant, system_prompt
+
+    p = Paper("P1", "t", "a", "k")
+    base = build_user_prompt(p, _rules())
+    assert GUIDANCE_BLOCK not in base and FOCUS_BLOCK not in base
+    both = build_user_prompt(p, _rules(), "both")
+    assert GUIDANCE_BLOCK in both and FOCUS_BLOCK in both
+    assert "primary_focus" in system_prompt("focus") and "primary_focus" not in system_prompt("guidance")
+    monkeypatch.setenv("PROMPT_VARIANT", "nope")
+    import pytest
+
+    with pytest.raises(ValueError):
+        prompt_variant()
