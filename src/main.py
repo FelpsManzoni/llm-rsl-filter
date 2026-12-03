@@ -4,10 +4,11 @@ from pathlib import Path
 
 from .config import parse_args
 from .consensus import build_final_decisions
-from .evaluator import evaluate_model
+from .evaluator import LLM_ERROR_PREFIX, evaluate_model
 from .io_csv import (
     load_papers,
     load_rules,
+    append_model_results,
     read_model_results,
     write_final_results,
     write_model_results,
@@ -121,13 +122,24 @@ def _run_one_model(
     batch_size: int,
 ) -> list[ModelDecision]:
     existing_rows = read_model_results(output_path) if resume else []
-    done_ids = {row.paper_id for row in existing_rows}
+
+    # Papers that previously failed with an LLM/parsing error are retried on resume.
+    good_rows = [r for r in existing_rows if not r.rationale.startswith(LLM_ERROR_PREFIX)]
+    retried = len(existing_rows) - len(good_rows)
+    done_ids = {row.paper_id for row in good_rows}
 
     if done_ids:
         print(f"[{model_name}] Resume mode: skipping {len(done_ids)} already processed paper(s).")
+    if retried:
+        print(f"[{model_name}] Resume mode: retrying {retried} paper(s) that previously failed.")
+
+    # Start the checkpoint file from a clean state: empty on a fresh run, or
+    # containing only the good rows on resume (drops error rows and torn writes).
+    write_model_results(output_path, good_rows)
 
     pending_papers = [paper for paper in papers if paper.paper_id not in done_ids]
 
+    new_rows: list[ModelDecision] = []
     if pending_papers:
         new_rows = evaluate_model(
             papers=pending_papers,
@@ -135,12 +147,11 @@ def _run_one_model(
             client=client,
             model_name=model_name,
             batch_size=batch_size,
+            on_batch_complete=lambda rows: append_model_results(output_path, rows),
         )
-    else:
-        new_rows = []
 
-    merged = _merge_rows(existing_rows, new_rows)
-    write_model_results(output_path, merged)
+    merged = _merge_rows(good_rows, new_rows)
+    write_model_results(output_path, merged)  # final pass: sorted, atomic
     return merged
 
 

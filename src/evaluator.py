@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 import os
-from collections.abc import Iterable, Iterator
+from collections.abc import Callable, Iterable, Iterator
 from typing import TypeVar
 
 from .llm_client import LLMClient
@@ -15,6 +15,8 @@ except ImportError:  # pragma: no cover - dependency is optional for library use
 
 T = TypeVar("T")
 
+LLM_ERROR_PREFIX = "LLM error: "
+
 
 def evaluate_model(
     papers: list[Paper],
@@ -22,7 +24,13 @@ def evaluate_model(
     client: LLMClient,
     model_name: str,
     batch_size: int = 20,
+    on_batch_complete: Callable[[list[ModelDecision]], None] | None = None,
 ) -> list[ModelDecision]:
+    """Evaluate papers one stateless LLM call each (no context shared between papers).
+
+    Papers are processed in batches; after each batch, `on_batch_complete` receives
+    that batch's decisions so the caller can checkpoint them to disk.
+    """
     out: list[ModelDecision] = []
     progress_enabled = os.getenv("EVAL_PROGRESS", "true").lower() == "true"
     normalized_batch_size = max(1, batch_size)
@@ -36,6 +44,7 @@ def evaluate_model(
             f"{len(batch)} paper(s)."
         )
 
+        batch_rows: list[ModelDecision] = []
         for paper in _progress_iter(
             batch,
             enabled=progress_enabled,
@@ -51,10 +60,10 @@ def evaluate_model(
                 )
                 raw = _parse_raw_decision(response, rules)
                 decision = derive_decision(raw)
-                out.append(_to_model_decision(paper, model_name, raw, decision))
+                batch_rows.append(_to_model_decision(paper, model_name, raw, decision))
             except Exception as exc:
                 # Parsing/API failures should not break the full run; mark for human validation.
-                out.append(
+                batch_rows.append(
                     ModelDecision(
                         paper_id=paper.paper_id,
                         title=paper.title,
@@ -63,9 +72,13 @@ def evaluate_model(
                         matched_rule_ids=[],
                         matched_inclusion_rule_ids=[],
                         matched_exclusion_rule_ids=[],
-                        rationale=f"LLM error: {exc}",
+                        rationale=f"{LLM_ERROR_PREFIX}{exc}",
                     )
                 )
+
+        out.extend(batch_rows)
+        if on_batch_complete is not None:
+            on_batch_complete(batch_rows)
 
     return out
 
@@ -92,6 +105,10 @@ def _progress_log(message: str) -> None:
 def derive_decision(raw: LLMRawDecision) -> Decision:
     if raw.matched_exclusion_rule_ids:
         return "exclude"
+    if raw.invalid_rule_ids:
+        # The model cited rule IDs that are not valid for this run, so its
+        # answer cannot be trusted to support an include; send it to a human.
+        return "manual review"
     if raw.insufficient_information:
         return "manual review"
     if raw.matched_inclusion_rule_ids:
@@ -104,23 +121,6 @@ def _parse_raw_decision(payload: dict, rules: list[Rule] | None = None) -> LLMRa
     exclusion = _as_string_list(payload.get("matched_exclusion_rule_ids", []))
     insufficient_information = bool(payload.get("insufficient_information", False))
     rationale = str(payload.get("rationale", "")).strip()
-
-    if raw.invalid_rule_ids:
-        # The model cited rule IDs that are not valid for this run, so its
-        # answer cannot be trusted to support an include; send it to a human.
-        return "manual review"
-    return LLMRawDecision(
-        matched_inclusion_rule_ids=inclusion,
-        matched_exclusion_rule_ids=exclusion,
-        insufficient_information=insufficient_information,
-        rationale=rationale,
-    )
-
-
-def _as_string_list(value: object) -> list[str]:
-    if isinstance(value, list):
-        return [str(item).strip() for item in value if str(item).strip()]
-    return []
     invalid: list[str] = []
 
     if rules is not None:
@@ -130,15 +130,15 @@ def _as_string_list(value: object) -> list[str]:
         if invalid:
             rationale = f"[Invalid rule IDs ignored: {', '.join(invalid)}] {rationale}".strip()
 
-
-def _to_model_decision(
-    paper: Paper,
-    model_name: str,
-    raw: LLMRawDecision,
+    return LLMRawDecision(
+        matched_inclusion_rule_ids=inclusion,
+        matched_exclusion_rule_ids=exclusion,
+        insufficient_information=insufficient_information,
+        rationale=rationale,
         invalid_rule_ids=invalid,
-    decision: Decision,
-) -> ModelDecision:
-    matched_rule_ids = []
+    )
+
+
 def _validate_rule_ids(
     rule_ids: list[str],
     rules: list[Rule],
@@ -165,6 +165,19 @@ def _validate_rule_ids(
     return valid, invalid
 
 
+def _as_string_list(value: object) -> list[str]:
+    if isinstance(value, list):
+        return [str(item).strip() for item in value if str(item).strip()]
+    return []
+
+
+def _to_model_decision(
+    paper: Paper,
+    model_name: str,
+    raw: LLMRawDecision,
+    decision: Decision,
+) -> ModelDecision:
+    matched_rule_ids = []
     seen: set[str] = set()
     for rule_id in raw.matched_inclusion_rule_ids + raw.matched_exclusion_rule_ids:
         if rule_id not in seen:
