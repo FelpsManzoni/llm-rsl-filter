@@ -24,6 +24,9 @@ INFERENCE_FILE_PATTERNS = [
     "merges.txt",
     "added_tokens.json",
     "chat_template.jinja",
+    "preprocessor_config.json",
+    "processor_config.json",
+    "video_preprocessor_config.json",
 ]
 
 UNSAFE_OR_UNUSED_WEIGHT_PATTERNS = [
