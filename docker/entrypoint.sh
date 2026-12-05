@@ -44,8 +44,8 @@ if [[ -z "${OPENAI_API_KEY:-}" ]]; then
   export OPENAI_API_KEY="dummy"
 fi
 
-if [[ -z "${MODEL_1}" || -z "${MODEL_2}" ]]; then
-  echo "MODEL_1 and MODEL_2 must be set." >&2
+if [[ -z "${MODEL_1}" ]]; then
+  echo "MODEL_1 must be set (MODEL_2 may be empty for a single-model run)." >&2
   exit 1
 fi
 
@@ -212,6 +212,12 @@ start_vllm() {
     cmd+=(--quantization "${quantization}")
   fi
 
+  # Extra vLLM flags, e.g. VLLM_EXTRA_ARGS="--reasoning-parser qwen3" (word-split on purpose).
+  if [[ -n "${VLLM_EXTRA_ARGS:-}" ]]; then
+    # shellcheck disable=SC2206
+    cmd+=(${VLLM_EXTRA_ARGS})
+  fi
+
   section "Start vLLM"
   log "Model: ${model_id}"
   log "Serve target: ${serve_target}"
@@ -291,6 +297,11 @@ log "Rules JSON: ${RULES_JSON}"
 log "Output dir: ${OUTPUT_DIR}"
 log "Batch size: ${BATCH_SIZE:-20}"
 run_model_round "model1" "${MODEL_1}" "${MODEL_1_FALLBACK}" "${MODEL_1_PATH}" "${MODEL_1_FALLBACK_PATH}"
+if [[ -z "${MODEL_2}" ]]; then
+  # Single-model experiment: no model 2 round and nothing to merge.
+  log "MODEL_2 is empty: single-model run, skipping model 2 and the merge."
+  exit 0
+fi
 run_model_round "model2" "${MODEL_2}" "${MODEL_2_FALLBACK}" "${MODEL_2_PATH}" "${MODEL_2_FALLBACK_PATH}"
 section "Merge Results"
 python3 -m src.main --run-mode merge-only

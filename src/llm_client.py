@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import json
+import os
+import re
 from dataclasses import dataclass
 
 from openai import OpenAI
@@ -23,6 +25,9 @@ class LLMClient:
             api_key=config.api_key or "not-required",
             timeout=config.timeout_seconds,
         )
+        # Per-model request options as JSON, e.g. '{"chat_template_kwargs": {"enable_thinking": false}}'
+        # or '{"reasoning_effort": "low"}'. Empty means none.
+        self.extra_body = json.loads(os.getenv("LLM_EXTRA_BODY") or "{}")
 
     def evaluate(self, model_name: str, system_prompt: str, user_prompt: str) -> dict:
         @retry(
@@ -39,6 +44,7 @@ class LLMClient:
                 ],
                 temperature=0,
                 response_format={"type": "json_object"},
+                extra_body=self.extra_body or None,
             )
             message = response.choices[0].message.content
             if not message:
@@ -50,6 +56,8 @@ class LLMClient:
 
 
 def _safe_load_json(text: str) -> dict:
+    # Reasoning models served without a reasoning parser may prefix the answer with a think block.
+    text = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL)
     try:
         payload = json.loads(text)
         if not isinstance(payload, dict):

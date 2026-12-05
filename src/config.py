@@ -86,7 +86,7 @@ def parse_args() -> RunConfig:
     parser.add_argument(
         "--timeout-seconds",
         type=float,
-        default=90.0,
+        default=float(os.getenv("LLM_TIMEOUT_SECONDS", "90")),
         help="Per-request timeout in seconds.",
     )
     parser.add_argument(

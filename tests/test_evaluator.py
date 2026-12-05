@@ -165,3 +165,10 @@ def test_resume_refuses_other_variant(tmp_path) -> None:
     with pytest.raises(SystemExit):
         _check_variant_marker(tmp_path, "baseline", resume=True)
 BASELINE_SHA256 = "1c377f575df00b5bdd898b25130cc9785d326b68e6308d357c85d60b84cc4adb"
+
+
+def test_safe_load_json_strips_think_block() -> None:
+    from src.llm_client import _safe_load_json
+
+    out = _safe_load_json('<think>maybe {"x": 1} is it?</think>\n{"matched_inclusion_rule_ids": ["IC1"]}')
+    assert out == {"matched_inclusion_rule_ids": ["IC1"]}
