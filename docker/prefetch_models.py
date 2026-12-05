@@ -35,6 +35,9 @@ UNSAFE_OR_UNUSED_WEIGHT_PATTERNS = [
     "*.msgpack",
     "*.onnx",
     "*.gguf",
+    # duplicate weight formats in subfolders vLLM never reads (e.g. gpt-oss original/ and metal/)
+    "original/*",
+    "metal/*",
     "pytorch_model*",
     "tf_model*",
     "flax_model*",
