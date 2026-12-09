@@ -183,7 +183,7 @@ def test_worked_examples_block(monkeypatch, tmp_path) -> None:
     from src.prompts import build_user_prompt, worked_examples
 
     monkeypatch.delenv("WORKED_EXAMPLES", raising=False)
-    assert worked_examples() == []
+    assert worked_examples(_rules()) == []
     f = tmp_path / "ex.csv"
     f.write_text(
         "paper_id,suggested_focus,title,abstract,keywords,human_decision,human_rule_codes,human_explanation\n"
@@ -192,7 +192,7 @@ def test_worked_examples_block(monkeypatch, tmp_path) -> None:
         encoding="utf-8",
     )
     monkeypatch.setenv("WORKED_EXAMPLES", str(f))
-    ex = worked_examples()
+    ex = worked_examples(_rules())
     assert [r["paper_id"] for r in ex] == ["X1"]  # unlabelled rows are skipped
     p = Paper("P1", "t", "a", "k")
     expected = {"matched_inclusion_rule_ids": ["IC1"], "matched_exclusion_rule_ids": [],
@@ -203,6 +203,12 @@ def test_worked_examples_block(monkeypatch, tmp_path) -> None:
                                    "insufficient_information", "rationale"]}
     assert json.dumps(focus) in build_user_prompt(p, _rules(), "both", ex)
     assert "Worked examples" not in build_user_prompt(p, _rules(), "both")
-    f.write_text("paper_id,human_decision\nX9,\n", encoding="utf-8")
-    with pytest.raises(ValueError):
-        worked_examples()
+    header = "suggested_focus,title,abstract,keywords,human_decision,human_rule_codes,human_explanation\n"
+    for bad in ["paper_id,human_decision\nX9,Include\n",  # missing columns
+                header + "SE-for-AI,T,A,K,Include,IC99,why\n",  # unknown rule
+                header + "SE-for-AI,T,A,K,Include,EC1x,why\n",
+                header + "ML-for-SE,T,A,K,Include,IC1,why\n",  # focus not allowed
+                header + "SE-for-AI,T,A,K,,,\n"]:  # nothing labelled
+        f.write_text(bad, encoding="utf-8")
+        with pytest.raises(ValueError):
+            worked_examples(_rules())

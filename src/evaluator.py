@@ -11,7 +11,6 @@ from .prompts import (
     FOCUS_VALUES,
     build_user_prompt,
     prompt_variant,
-    worked_examples,
     system_prompt,
     uses_focus,
 )
@@ -33,6 +32,7 @@ def evaluate_model(
     model_name: str,
     batch_size: int = 20,
     on_batch_complete: Callable[[list[ModelDecision]], None] | None = None,
+    examples: list[dict] | None = None,
 ) -> list[ModelDecision]:
     """Evaluate papers one stateless LLM call each (no context shared between papers).
 
@@ -44,7 +44,6 @@ def evaluate_model(
     normalized_batch_size = max(1, batch_size)
     total_batches = (len(papers) + normalized_batch_size - 1) // normalized_batch_size
     variant = prompt_variant()
-    examples = worked_examples()
 
     for batch_start in range(0, len(papers), normalized_batch_size):
         batch = papers[batch_start : batch_start + normalized_batch_size]

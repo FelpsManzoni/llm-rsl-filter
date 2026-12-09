@@ -56,15 +56,36 @@ def prompt_variant() -> str:
     return variant
 
 
-def worked_examples() -> list[dict]:
-    """Labelled papers from WORKED_EXAMPLES (CSV path; empty = off). Rows without human_decision are skipped."""
+EXAMPLE_COLUMNS = ("suggested_focus", "title", "abstract", "keywords", "human_decision", "human_rule_codes",
+                   "human_explanation")
+
+
+def _example_codes(ex: dict) -> list[str]:
+    return [c.strip().upper() for c in ex["human_rule_codes"].replace(";", ",").split(",") if c.strip()]
+
+
+def worked_examples(rules: list[Rule]) -> list[dict]:
+    """Labelled papers from WORKED_EXAMPLES (CSV path; empty = off). Rows without human_decision are skipped.
+    Every labelled row is validated so the prompt never shows an expected output the schema forbids."""
     path = os.getenv("WORKED_EXAMPLES", "").strip()
     if not path:
         return []
     with open(path, newline="", encoding="utf-8") as f:
-        rows = [r for r in csv.DictReader(f) if (r.get("human_decision") or "").strip()]
+        reader = csv.DictReader(f)
+        missing = [c for c in EXAMPLE_COLUMNS if c not in (reader.fieldnames or [])]
+        if missing:
+            raise ValueError(f"WORKED_EXAMPLES={path} lacks columns {missing}.")
+        rows = [r for r in reader if (r.get("human_decision") or "").strip()]
     if not rows:
         raise ValueError(f"WORKED_EXAMPLES={path} has no labelled rows.")
+    kinds = {r.rule_id.upper(): r.rule_type for r in rules}
+    for i, ex in enumerate(rows, 1):
+        codes = _example_codes(ex)
+        bad = [c for c in codes if kinds.get(c) != ("inclusion" if c.startswith("IC") else "exclusion")]
+        focus = ex["suggested_focus"].split(" (")[0].strip()
+        if not codes or bad or focus not in FOCUS_VALUES or not ex["human_explanation"].strip():
+            raise ValueError(f"WORKED_EXAMPLES row {i}: invalid codes {bad or codes}, focus {focus!r} "
+                             "or empty explanation.")
     return rows
 
 
@@ -73,7 +94,7 @@ def examples_block(examples: list[dict], variant: str) -> str:
     parts = ["Worked examples screened by the human reviewer (title, abstract and keywords only), "
              "with the expected output:\n"]
     for i, ex in enumerate(examples, 1):
-        codes = [c.strip().upper() for c in ex["human_rule_codes"].replace(";", ",").split(",") if c.strip()]
+        codes = _example_codes(ex)
         out = {
             "matched_inclusion_rule_ids": [c for c in codes if c.startswith("IC")],
             "matched_exclusion_rule_ids": [c for c in codes if c.startswith("EC")],

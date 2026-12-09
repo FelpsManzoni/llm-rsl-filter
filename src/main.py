@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 from pathlib import Path
 
 from .config import parse_args
@@ -15,7 +16,7 @@ from .io_csv import (
 )
 from .llm_client import LLMClient, LLMClientConfig
 from .models import ModelDecision, Paper
-from .prompts import prompt_variant, worked_examples
+from .prompts import examples_block, prompt_variant, worked_examples
 
 
 def _result_path(output_dir: Path, model_index: int) -> Path:
@@ -40,11 +41,12 @@ def main() -> None:
         return
 
     variant = prompt_variant()  # fail fast on a bad PROMPT_VARIANT, before touching checkpoints
-    examples = worked_examples()  # fail fast on a missing/empty WORKED_EXAMPLES file
-    if examples:
-        variant += f"+examples({len(examples)})"  # recorded in the resume marker
     papers = load_papers(config.input_csv, max_papers=config.max_papers)
     rules = load_rules(config.rules_json)
+    examples = worked_examples(rules)  # loaded and validated once; every model round gets the same rows
+    if examples:  # marker carries a hash of the rendered examples, so an edited CSV can't be mixed on resume
+        digest = hashlib.sha256(examples_block(examples, variant).encode()).hexdigest()[:12]
+        variant += f"+examples({len(examples)},{digest})"
 
     batches = (len(papers) + max(1, config.batch_size) - 1) // max(1, config.batch_size)
 
@@ -85,6 +87,7 @@ def main() -> None:
             output_path=model_1_path,
             resume=config.resume,
             batch_size=config.batch_size,
+            examples=examples,
         )
 
     if config.run_mode in {"full", "model2"}:
@@ -97,6 +100,7 @@ def main() -> None:
             output_path=model_2_path,
             resume=config.resume,
             batch_size=config.batch_size,
+            examples=examples,
         )
 
     if config.run_mode == "full":
@@ -139,6 +143,7 @@ def _run_one_model(
     output_path: Path,
     resume: bool,
     batch_size: int,
+    examples: list[dict] | None = None,
 ) -> list[ModelDecision]:
     existing_rows = read_model_results(output_path) if resume else []
 
@@ -167,6 +172,7 @@ def _run_one_model(
             model_name=model_name,
             batch_size=batch_size,
             on_batch_complete=lambda rows: append_model_results(output_path, rows),
+            examples=examples,
         )
 
     merged = _merge_rows(good_rows, new_rows)
