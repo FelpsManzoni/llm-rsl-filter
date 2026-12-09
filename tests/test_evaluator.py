@@ -172,3 +172,37 @@ def test_safe_load_json_strips_think_block() -> None:
 
     out = _safe_load_json('<think>maybe {"x": 1} is it?</think>\n{"matched_inclusion_rule_ids": ["IC1"]}')
     assert out == {"matched_inclusion_rule_ids": ["IC1"]}
+
+
+def test_worked_examples_block(monkeypatch, tmp_path) -> None:
+    import json
+
+    import pytest
+
+    from src.models import Paper
+    from src.prompts import build_user_prompt, worked_examples
+
+    monkeypatch.delenv("WORKED_EXAMPLES", raising=False)
+    assert worked_examples() == []
+    f = tmp_path / "ex.csv"
+    f.write_text(
+        "paper_id,suggested_focus,title,abstract,keywords,human_decision,human_rule_codes,human_explanation\n"
+        "X1,SE-for-AI (boundary),T1,A1,K1,Include,ic1,why one\n"
+        "X2,AI-for-SE,T2,A2,K2,,,\n",
+        encoding="utf-8",
+    )
+    monkeypatch.setenv("WORKED_EXAMPLES", str(f))
+    ex = worked_examples()
+    assert [r["paper_id"] for r in ex] == ["X1"]  # unlabelled rows are skipped
+    p = Paper("P1", "t", "a", "k")
+    expected = {"matched_inclusion_rule_ids": ["IC1"], "matched_exclusion_rule_ids": [],
+                "insufficient_information": False, "rationale": "why one"}
+    assert json.dumps(expected) in build_user_prompt(p, _rules(), "guidance", ex)
+    focus = dict(expected, primary_focus="SE-for-AI")
+    focus = {k: focus[k] for k in ["matched_inclusion_rule_ids", "matched_exclusion_rule_ids", "primary_focus",
+                                   "insufficient_information", "rationale"]}
+    assert json.dumps(focus) in build_user_prompt(p, _rules(), "both", ex)
+    assert "Worked examples" not in build_user_prompt(p, _rules(), "both")
+    f.write_text("paper_id,human_decision\nX9,\n", encoding="utf-8")
+    with pytest.raises(ValueError):
+        worked_examples()

@@ -15,7 +15,7 @@ from .io_csv import (
 )
 from .llm_client import LLMClient, LLMClientConfig
 from .models import ModelDecision, Paper
-from .prompts import prompt_variant
+from .prompts import prompt_variant, worked_examples
 
 
 def _result_path(output_dir: Path, model_index: int) -> Path:
@@ -40,6 +40,9 @@ def main() -> None:
         return
 
     variant = prompt_variant()  # fail fast on a bad PROMPT_VARIANT, before touching checkpoints
+    examples = worked_examples()  # fail fast on a missing/empty WORKED_EXAMPLES file
+    if examples:
+        variant += f"+examples({len(examples)})"  # recorded in the resume marker
     papers = load_papers(config.input_csv, max_papers=config.max_papers)
     rules = load_rules(config.rules_json)
 

@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import csv
+import json
 import os
 
 from .models import Paper, Rule
@@ -54,6 +56,40 @@ def prompt_variant() -> str:
     return variant
 
 
+def worked_examples() -> list[dict]:
+    """Labelled papers from WORKED_EXAMPLES (CSV path; empty = off). Rows without human_decision are skipped."""
+    path = os.getenv("WORKED_EXAMPLES", "").strip()
+    if not path:
+        return []
+    with open(path, newline="", encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f) if (r.get("human_decision") or "").strip()]
+    if not rows:
+        raise ValueError(f"WORKED_EXAMPLES={path} has no labelled rows.")
+    return rows
+
+
+def examples_block(examples: list[dict], variant: str) -> str:
+    """Few-shot block: each example paper with the output the reviewer's labels imply."""
+    parts = ["Worked examples screened by the human reviewer (title, abstract and keywords only), "
+             "with the expected output:\n"]
+    for i, ex in enumerate(examples, 1):
+        codes = [c.strip().upper() for c in ex["human_rule_codes"].replace(";", ",").split(",") if c.strip()]
+        out = {
+            "matched_inclusion_rule_ids": [c for c in codes if c.startswith("IC")],
+            "matched_exclusion_rule_ids": [c for c in codes if c.startswith("EC")],
+        }
+        if uses_focus(variant):
+            out["primary_focus"] = ex["suggested_focus"].split(" (")[0].strip()
+        out["insufficient_information"] = False
+        out["rationale"] = ex["human_explanation"].strip()
+        parts.append(
+            f"Example {i} (reviewer decision: {ex['human_decision'].strip()}):\n"
+            f"- title: {ex['title']}\n- abstract: {ex['abstract']}\n- keywords: {ex['keywords']}\n"
+            f"Expected output: {json.dumps(out, ensure_ascii=False)}\n"
+        )
+    return "\n".join(parts)
+
+
 def uses_focus(variant: str) -> bool:
     return variant in ("focus", "both")
 
@@ -77,7 +113,9 @@ def system_prompt(variant: str) -> str:
     return SYSTEM_PROMPT_FOCUS if uses_focus(variant) else SYSTEM_PROMPT
 
 
-def build_user_prompt(paper: Paper, rules: list[Rule], variant: str = "baseline") -> str:
+def build_user_prompt(
+    paper: Paper, rules: list[Rule], variant: str = "baseline", examples: list[dict] | None = None
+) -> str:
     inclusion_lines = [
         f"- {rule.rule_id}: {rule.text}" for rule in rules if rule.rule_type == "inclusion"
     ]
@@ -101,6 +139,7 @@ def build_user_prompt(paper: Paper, rules: list[Rule], variant: str = "baseline"
         f"{exclusion_block}\n\n"
         + (GUIDANCE_BLOCK + "\n" if variant in ("guidance", "both") else "")
         + (FOCUS_BLOCK + "\n" if uses_focus(variant) else "")
+        + (examples_block(examples, variant) + "\n" if examples else "")
         + "Decision semantics for matched rules:\n"
         "1) If any exclusion rule is matched, the paper is excluded.\n"
         "2) Otherwise, if one or more inclusion rules are matched, the paper is included.\n"

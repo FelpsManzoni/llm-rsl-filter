@@ -11,6 +11,7 @@ from .prompts import (
     FOCUS_VALUES,
     build_user_prompt,
     prompt_variant,
+    worked_examples,
     system_prompt,
     uses_focus,
 )
@@ -43,6 +44,7 @@ def evaluate_model(
     normalized_batch_size = max(1, batch_size)
     total_batches = (len(papers) + normalized_batch_size - 1) // normalized_batch_size
     variant = prompt_variant()
+    examples = worked_examples()
 
     for batch_start in range(0, len(papers), normalized_batch_size):
         batch = papers[batch_start : batch_start + normalized_batch_size]
@@ -59,7 +61,7 @@ def evaluate_model(
             desc=f"{model_name} batch {batch_number}/{total_batches}",
             unit="paper",
         ):
-            user_prompt = build_user_prompt(paper, rules, variant)
+            user_prompt = build_user_prompt(paper, rules, variant, examples)
             try:
                 response = client.evaluate(
                     model_name=model_name,
