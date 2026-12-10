@@ -50,6 +50,23 @@ Protocol notes from the reviewer sheets:
 Full run: **three models (gpt-oss-120b, Gemma-4-31B, Qwen3.8-27B thinking off), 2-of-3 majority, prompt
 `focus`, no worked examples**, with the scope clarification added to the focus block.
 
+## Experiment 6: confirmation runs of the final pipeline (2026-12-10)
+The final pipeline was run as code (one container, three model rounds, majority merge) on the pilot, twice:
+
+| Focus-block scope clarification | Include recall | Exclude recall | Kappa | Forwarded | vs any reviewer |
+|---|---|---|---|---|---|
+| Before clarification (Experiment 5, offline majority) | 5/6 | 22/24 | 0.71 | 7 | 7/9, 21/21 |
+| A: testing/verification of AI is SE-for-AI when presented as an SE method; "if unsure, SE-for-AI"; surveys not excluded for being reviews (`46c11bd`) | 5/6 | 21/24 | 0.63 | 8 | 6/9, 19/21 |
+| B (adopted): same, without the "if unsure" tie-break, and EC6 still applies to surveys without empirical validation (`5c92e05`) | 5/6 | 23/24 | 0.79 | 6 | 6/9, 21/21 |
+
+- A: all three models included S1230 and S1490 (all three reviewers excluded them), citing the new sentences.
+- B: all three models classify S1230 and S1490 as SE-for-AI but exclude them with EC6, as Reviewer 1 did.
+  Every paper B forwards was included by at least one reviewer. Missed: S0112 (2/3 human Includes), S0800 and
+  S1206 (1/3 each; Gemma alone includes S1206 and is outvoted).
+- 30/30 rows per model, no LLM errors, no invalid IDs; the three rounds took about 9-10 minutes on one H200 GPU.
+- Open question for the protocol: whether EC6 should exclude surveys and position papers without empirical
+  validation (B does this; it matches the pilot labels).
+
 ## Full tables
 ### Reviewers
 
