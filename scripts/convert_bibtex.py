@@ -11,7 +11,7 @@ import re
 import unicodedata
 from pathlib import Path
 
-from scripts.corpus import DUPLICATE_COLUMNS, PAPER_COLUMNS, build_corpus, write_csv
+from scripts.corpus import DUPLICATE_COLUMNS, NO_ABSTRACT_COLUMNS, PAPER_COLUMNS, build_corpus, write_csv
 
 METADATA_COLUMNS = ["source_id", "doi", "year", "document_type", "source_title", "publisher"]
 _ACCENTS = {'"': "̈", "'": "́", "`": "̀", "^": "̂", "~": "̃", "=": "̄",
@@ -85,11 +85,12 @@ def convert_bibtex(
         }
         for e in entries
     ]
-    papers, metadata, duplicates = build_corpus(records, id_prefix, against=against)
+    papers, metadata, duplicates, no_abstract = build_corpus(records, id_prefix, against=against)
     write_csv(output_dir / "papers.csv", PAPER_COLUMNS, papers)
     write_csv(output_dir / "metadata.csv", ["paper_id", *METADATA_COLUMNS], metadata)
     write_csv(output_dir / "duplicates.csv", DUPLICATE_COLUMNS, duplicates)
-    return len(entries), len(papers)
+    write_csv(output_dir / "no_abstract.csv", NO_ABSTRACT_COLUMNS, no_abstract)
+    return len(entries), len(duplicates), len(no_abstract), len(papers)
 
 
 def main() -> None:
@@ -100,10 +101,12 @@ def main() -> None:
     parser.add_argument("--against", nargs="*", default=[],
                         help="Corpus folders of databases already screened; their papers are dropped here.")
     args = parser.parse_args()
-    read, written = convert_bibtex(Path(args.input_bib), Path(args.output_dir), args.id_prefix,
+    read, dups, no_abs, written = convert_bibtex(Path(args.input_bib), Path(args.output_dir), args.id_prefix,
                                    [Path(p) for p in args.against])
-    print(f"BibTeX conversion completed.\n- Entries read: {read}\n- Papers written: {written}\n"
-          f"- Duplicates dropped: {read - written} (see {args.output_dir}/duplicates.csv)")
+    print(f"BibTeX conversion completed.\n- Entries read: {read}\n"
+          f"- Duplicates dropped: {dups} (see {args.output_dir}/duplicates.csv)\n"
+          f"- Excluded, no abstract: {no_abs} (see {args.output_dir}/no_abstract.csv)\n"
+          f"- Papers to screen: {written}")
 
 
 if __name__ == "__main__":

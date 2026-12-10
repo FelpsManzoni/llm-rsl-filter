@@ -6,7 +6,7 @@ import csv
 import sys
 from pathlib import Path
 
-from scripts.corpus import DUPLICATE_COLUMNS, PAPER_COLUMNS, build_corpus, write_csv
+from scripts.corpus import DUPLICATE_COLUMNS, NO_ABSTRACT_COLUMNS, PAPER_COLUMNS, build_corpus, write_csv
 
 # Scopus exports carry very long fields (References, Funding Texts).
 csv.field_size_limit(sys.maxsize)
@@ -75,7 +75,7 @@ def convert_scopus_csv(
         | {out: _normalize(row.get(col)) for out, col in METADATA_COLUMNS.items()}
         for row in rows
     ]
-    papers, metadata, duplicates = build_corpus(
+    papers, metadata, duplicates, no_abstract = build_corpus(
         records, id_prefix, id_width, start_id, drop_duplicates=duplicates_csv is not None, against=against
     )
     write_csv(output_csv, PAPER_COLUMNS, papers)
@@ -83,6 +83,7 @@ def convert_scopus_csv(
         write_csv(metadata_csv, ["paper_id", *METADATA_COLUMNS], metadata)
     if duplicates_csv is not None:
         write_csv(duplicates_csv, DUPLICATE_COLUMNS, duplicates)
+    write_csv(output_csv.with_name("no_abstract.csv"), NO_ABSTRACT_COLUMNS, no_abstract)
     return len(rows), len(papers)
 
 
@@ -102,7 +103,8 @@ def main() -> None:
     print(f"- Rows read: {rows_read}")
     print(f"- Rows written: {rows_written}")
     if args.duplicates_csv:
-        print(f"- Duplicates dropped: {rows_read - rows_written} (see {args.duplicates_csv})")
+        print(f"- Duplicates dropped: {sum(1 for _ in open(args.duplicates_csv)) - 1} (see {args.duplicates_csv})")
+    print(f"- Excluded, no abstract: {sum(1 for _ in open(Path(args.output_csv).with_name('no_abstract.csv'))) - 1}")
     print(f"- Output: {args.output_csv}")
 
 

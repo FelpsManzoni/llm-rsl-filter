@@ -7,6 +7,12 @@ from pathlib import Path
 
 PAPER_COLUMNS = ["paper_id", "title", "abstract", "keywords"]
 DUPLICATE_COLUMNS = ["duplicate_of", "matched_on", "source_id", "doi", "year", "title"]
+NO_ABSTRACT_COLUMNS = ["paper_id", "source_id", "doi", "year", "document_type", "title"]
+
+
+def has_abstract(abstract: str) -> bool:
+    text = abstract.strip()
+    return bool(text) and not text.lower().startswith("[no abstract")
 
 
 def norm(value: str | None) -> str:
@@ -25,12 +31,16 @@ def load_existing(corpus_dirs: list[Path]) -> tuple[dict[str, str], dict[str, li
     for corpus in corpus_dirs:
         with (corpus / "metadata.csv").open(encoding="utf-8", newline="") as handle:
             meta = {row["paper_id"]: row for row in csv.DictReader(handle)}
-        with (corpus / "papers.csv").open(encoding="utf-8", newline="") as handle:
-            for row in csv.DictReader(handle):
-                info = meta.get(row["paper_id"], {})
-                if info.get("doi"):
-                    dois.setdefault(info["doi"].lower(), row["paper_id"])
-                titles.setdefault(norm(row["title"]), []).append((_year(info.get("year")), row["paper_id"]))
+        # Papers set aside for having no abstract still count: they were found in that database.
+        for name in ("papers.csv", "no_abstract.csv"):
+            if not (corpus / name).exists():
+                continue
+            with (corpus / name).open(encoding="utf-8", newline="") as handle:
+                for row in csv.DictReader(handle):
+                    info = meta.get(row["paper_id"], {})
+                    if info.get("doi"):
+                        dois.setdefault(info["doi"].lower(), row["paper_id"])
+                    titles.setdefault(norm(row["title"]), []).append((_year(info.get("year")), row["paper_id"]))
     return dois, titles
 
 
@@ -41,8 +51,12 @@ def build_corpus(
     start_id: int = 1,
     drop_duplicates: bool = True,
     against: list[Path] | None = None,
-) -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str, str]]]:
-    """Assign IDs and drop exact duplicates.
+) -> tuple[list[dict[str, str]], list[dict[str, str]], list[dict[str, str]], list[dict[str, str]]]:
+    """Assign IDs, drop exact duplicates and set aside papers without an abstract.
+
+    Returns (papers, metadata, duplicates, no_abstract). A paper without an abstract (empty or
+    "[No abstract available]") keeps its ID and metadata but is not screened: it is excluded and
+    listed in no_abstract so the count can be reported. Duplicates are checked first.
 
     Each record has title, abstract, keywords, doi, year, source_id plus any metadata fields.
     Inside one database a duplicate has the same DOI, or the same title and abstract.
@@ -54,6 +68,8 @@ def build_corpus(
     papers: list[dict[str, str]] = []
     metadata: list[dict[str, str]] = []
     duplicates: list[dict[str, str]] = []
+    no_abstract: list[dict[str, str]] = []
+    next_id = start_id
 
     for record in records:
         doi = record.get("doi", "").strip().lower()
@@ -79,15 +95,19 @@ def build_corpus(
             )
             continue
 
-        paper_id = f"{id_prefix}{start_id + len(papers):0{id_width}d}"
+        paper_id = f"{id_prefix}{next_id:0{id_width}d}"
+        next_id += 1
         for key in keys:
             seen[key] = paper_id
-        papers.append({"paper_id": paper_id} | {k: record[k] for k in ("title", "abstract", "keywords")})
         metadata.append(
             {"paper_id": paper_id}
             | {k: v for k, v in record.items() if k not in ("title", "abstract", "keywords")}
         )
-    return papers, metadata, duplicates
+        if not has_abstract(record["abstract"]):
+            no_abstract.append({"paper_id": paper_id} | {k: record.get(k, "") for k in NO_ABSTRACT_COLUMNS[1:]})
+            continue
+        papers.append({"paper_id": paper_id} | {k: record[k] for k in ("title", "abstract", "keywords")})
+    return papers, metadata, duplicates, no_abstract
 
 
 def write_csv(path: Path, columns: list[str], rows: list[dict[str, str]]) -> None:

@@ -1,0 +1,20 @@
+paper_id,source_id,doi,year,document_type,title
+AC00001,10.1145/3281070,,2018,proceedings,AI-SEPS 2018: Proceedings of the 5th ACM SIGPLAN International Workshop on Artificial Intelligence and Empirical Methods for Software Engineering and Parallel Computing Systems
+AC00004,10.1016/j.infsof.2025.107805,10.1016/j.infsof.2025.107805,2025,article,Still just personal assistants? – A multiple case study of generative AI adoption in software organizations
+AC00015,10.1016/j.asoc.2023.110421,10.1016/j.asoc.2023.110421,2023,article,Requirements practices and gaps when engineering human-centered Artificial Intelligence systems
+AC00016,10.1016/j.infsof.2025.108009,10.1016/j.infsof.2025.108009,2026,article,Pythonic vs Refactorable Pythonic: On the relationship between Pythonic idioms and code quality in machine learning projects
+AC00017,10.1016/j.asoc.2023.110455,10.1016/j.asoc.2023.110455,2023,article,Requirements engineering framework for human-centered artificial intelligence software systems
+AC00019,10.1016/j.jss.2026.112925,10.1016/j.jss.2026.112925,2026,article,Understanding Machine Learning testing in practice
+AC00027,10.1007/s10664-024-10521-0,10.1007/s10664-024-10521-0,2024,article,Challenges and practices of deep learning model reengineering: A case study on computer vision
+AC00030,10.1007/s10664-026-10865-9,10.1007/s10664-026-10865-9,2026,article,Green architectural tactics in ML-enabled systems: an LLM-based repository mining study
+AC00032,10.1016/j.jss.2025.112343,10.1016/j.jss.2025.112343,2025,article,On the understandability of machine learning practices in deep learning and reinforcement learning based systems
+AC00043,10.1016/j.eswa.2024.124948,10.1016/j.eswa.2024.124948,2024,article,An intelligent option trading system based on heatmap analysis via PON/POD yields
+AC00045,10.1016/j.eswa.2023.121640,10.1016/j.eswa.2023.121640,2024,article,Aligning XAI explanations with software developers’ expectations: A case study with code smell prioritization
+AC00052,10.1016/j.infsof.2022.107066,10.1016/j.infsof.2022.107066,2023,article,Memorization and generalization in neural code intelligence models
+AC00054,10.1016/j.tele.2025.102299,10.1016/j.tele.2025.102299,2025,article,From interface to inference: mapping the impact of generative artificial intelligence affordances on user risk perception
+AC00058,10.1016/j.jss.2025.112691,10.1016/j.jss.2025.112691,2026,article,Causal models for specifying requirements in industrial ML-based software: A case study
+AC00065,10.1016/j.scico.2023.102994,10.1016/j.scico.2023.102994,2023,article,TABASCO: A transformer based contextualization toolkit
+AC00075,10.1016/j.envsoft.2022.105505,10.1016/j.envsoft.2022.105505,2022,article,SMETool: A web-based tool for soil moisture estimation based on Eo-Learn framework and Machine Learning methods
+AC00083,10.1016/j.jss.2023.111836,10.1016/j.jss.2023.111836,2023,article,Automatic prediction of developers’ resolutions for software merge conflicts
+AC00099,10.1016/j.jss.2021.111046,10.1016/j.jss.2021.111046,2021,article,Automated identification of security discussions in microservices systems: Industrial surveys and experiments
+AC00103,10.1016/j.jss.2018.06.025,10.1016/j.jss.2018.06.025,2018,article,Early software defect prediction: A systematic map and review

@@ -52,9 +52,19 @@ def test_drops_papers_already_in_an_earlier_database(tmp_path):
     bib = tmp_path / "acm.bib"
     bib.write_text(BIB, encoding="utf-8")
 
-    assert convert_bibtex(bib, tmp_path / "acm", "AC", [scopus]) == (3, 1)
+    assert convert_bibtex(bib, tmp_path / "acm", "AC", [scopus]) == (3, 2, 0, 1)
     assert _rows(tmp_path / "acm" / "papers.csv")[0]["paper_id"] == "AC00001"
     assert [(r["duplicate_of"], r["matched_on"]) for r in _rows(tmp_path / "acm" / "duplicates.csv")] == [
         ("SC00001", "doi (other database)"),
         ("SC00002", "title (other database)"),
     ]
+
+
+def test_paper_without_abstract_keeps_its_id_but_is_not_screened(tmp_path):
+    bib = tmp_path / "x.bib"
+    bib.write_text("@article{a, title={One}, abstract={}}\n@article{b, title={Two}, abstract={Text}}\n"
+                   "@article{c, title={Three}, abstract={[No abstract available]}}\n", encoding="utf-8")
+    assert convert_bibtex(bib, tmp_path / "out", "AC") == (3, 0, 2, 1)
+    assert [r["paper_id"] for r in _rows(tmp_path / "out" / "papers.csv")] == ["AC00002"]
+    assert [r["paper_id"] for r in _rows(tmp_path / "out" / "no_abstract.csv")] == ["AC00001", "AC00003"]
+    assert len(_rows(tmp_path / "out" / "metadata.csv")) == 3

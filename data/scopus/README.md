@@ -12,8 +12,11 @@ python -m scripts.convert_scopus_csv --input-csv Scopus_Export_Dec.csv \
   --duplicates-csv data/scopus/duplicates.csv --id-prefix SC
 ```
 
-- `papers.csv`: pipeline input, 2,146 papers (`SC00001`...), title + abstract + author keywords only.
-- `metadata.csv`: `source_id` (Scopus EID), DOI, year, document type, language and source title for each `paper_id`.
+- `papers.csv`: pipeline input, 2,145 papers (`SC00001`...), title + abstract + author keywords only.
+- `no_abstract.csv`: 1 paper excluded before screening because Scopus has no abstract for it (SC01203,
+  an EMSE special-issue editorial, "[No abstract available]"). It keeps its ID and metadata. The Scopus
+  run on the H200 had already started with it included, so its votes are dropped from the final results.
+- `metadata.csv` (every ID, screened or not): `source_id` (Scopus EID), DOI, year, document type, language and source title for each `paper_id`.
 - `duplicates.csv`: 40 rows dropped as exact duplicates (EC4) of an earlier row, with `duplicate_of`:
   37 with the same title and abstract (mostly repeated proceedings front-matter, "Conference review")
   and 3 with the same DOI. The first occurrence is kept: for DOI 10.1007/s10664-019-09769-8 that is the
