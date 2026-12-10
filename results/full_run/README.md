@@ -32,3 +32,20 @@ Prompt hash `fc41d7ee41dd`. No LLM errors, no invalid rule IDs.
 - The three models agree on 62 of the 70 papers decided by consensus; 8 are 2-to-1 votes.
 - Per model on the 89 screened papers: gpt-oss-120b 31 include, Gemma-4-31B 30, Qwen3.8-27B 27.
 - EC9 by document type overrode 10 papers the models would have included (all theses).
+
+## IEEE Xplore (2026-12-10, H200 GPU 5, about 10 minutes)
+
+533 rows exported, 497 already in Scopus or ACM (469 same DOI as Scopus, 27 same title as Scopus, 1 same title
+as ACM), no rows without an abstract, 36 screened. Prompt hash `fc41d7ee41dd`. No LLM errors, no invalid rule IDs.
+
+| | Count |
+|---|---|
+| Not screened, no abstract | 0 |
+| EC9 by document type | 0 (no books or theses) |
+| Model consensus: include | 4 |
+| Model consensus: exclude | 32 (most cited: EC1 17, EC7 11, EC6 4) |
+| Model consensus: manual review | 0 |
+| **Final: include / exclude** | **4 / 32** |
+
+- The three models agree on 34 of 36 papers (2-to-1 votes: IE00005, IE00030); the 4 includes are unanimous.
+- Per model: gpt-oss-120b 5 include, Gemma-4-31B 5, Qwen3.8-27B 4.
