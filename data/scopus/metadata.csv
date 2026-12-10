@@ -1,4 +1,4 @@
-paper_id,eid,doi,year,document_type,language,source_title
+paper_id,source_id,doi,year,document_type,language,source_title
 SC00001,2-s2.0-105029030114,10.2478/czoto-2025-0032,2025,Conference paper,English,System Safety: Human - Technical Facility - Environment
 SC00002,2-s2.0-105052435232,10.1145/3793653.3793783,2026,Conference paper,English,"Proceedings - 2026 IEEE/ACM 5th International Conference on AI Engineering - Software Engineering for AI, CAIN 2026"
 SC00003,2-s2.0-105051603326,10.14569/ijacsa.2026.0170828,2026,Review,English,International Journal of Advanced Computer Science and Applications

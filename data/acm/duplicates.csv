@@ -1,0 +1,332 @@
+duplicate_of,matched_on,source_id,doi,year,title
+SC00382,doi (other database),10.1007/978-3-032-04207-1_15,10.1007/978-3-032-04207-1_15,2025,Teaching Software Engineering for Artificial Intelligence: An Experience Report
+SC00199,doi (other database),10.1145/3805760.3814907,10.1145/3805760.3814907,2026,Is Artificial Intelligence an Elixir to the Software Engineering Community? An Empirical Study among Managers
+SC00107,title (other database),10.1145/3803437.3805207,,2026,Adoption of Generative Artificial Intelligence in the German Software Engineering Industry: An Empirical Study
+SC01203,doi (other database),10.1007/s10664-023-10326-7,10.1007/s10664-023-10326-7,2023,Software testing in the machine learning era: Special issue of the empirical Software Engineering (EMSE) journal
+SC00671,doi (other database),10.1145/3686852.3686881,10.1145/3686852.3686881,2024,Enhancing Software Engineering Education through AI: An Empirical Study of Tree-Based Machine Learning for Defect Prediction
+SC01669,doi (other database),10.1109/ICSE-SEIP.2019.00042,10.1109/ICSE-SEIP.2019.00042,2019,Software engineering for machine learning: a case study
+SC00283,doi (other database),10.1007/978-3-032-04403-7_30,10.1007/978-3-032-04403-7_30,2025,Making a Pipeline Production-Ready: Challenges and Lessons Learned in the Healthcare Domain
+SC00294,doi (other database),10.1016/j.infsof.2026.108234,10.1016/j.infsof.2026.108234,2026,A Qualitative Study on XAI Techniques for Software Defect Prediction
+SC02035,doi (other database),10.1007/s11334-017-0288-z,10.1007/s11334-017-0288-z,2017,Empirical assessment of machine learning models for agile software development effort estimation using story points
+SC00052,doi (other database),10.1145/3793655.3793728,10.1145/3793655.3793728,2026,Impacts of Generative AI on Agile Teams' Productivity: A Multi-Case Longitudinal Study
+SC00423,doi (other database),10.1016/j.jss.2025.112471,10.1016/j.jss.2025.112471,2025,Into the ML-Universe: An improved classification and characterization of machine-learning projects
+SC00834,doi (other database),10.1145/3639477.3643648,10.1145/3639477.3643648,2024,An Industry Case Study on Adoption of AI-based Programming Assistants
+SC00412,doi (other database),10.1145/3777553,10.1145/3777553,2026,Sustainability of Machine Learning-Enabled Systems: The Machine Learning Practitioner’s Perspective
+SC00428,doi (other database),10.1016/j.jss.2025.112751,10.1016/j.jss.2025.112751,2026,"AI in GUI-based testing: A survey of techniques, tools, and perceived advantages and limitations"
+SC00396,doi (other database),10.1016/j.infsof.2025.107980,10.1016/j.infsof.2025.107980,2026,Fair and square? Evaluating fairness of LLM-generated synthetic datasets
+SC00731,doi (other database),10.1016/j.infsof.2025.107710,10.1016/j.infsof.2025.107710,2025,Fairness-aware practices from developers’ perspective: A survey
+SC00442,doi (other database),10.1016/j.infsof.2025.107858,10.1016/j.infsof.2025.107858,2026,"Fairness on a budget, across the board: A cost-effective evaluation of fairness-aware practices across contexts, tasks, and sensitive attributes"
+SC00880,doi (other database),10.1007/s10664-023-10402-y,10.1007/s10664-023-10402-y,2023,Fairness-aware machine learning engineering: how far are we?
+SC00252,doi (other database),10.1007/s10664-026-10845-z,10.1007/s10664-026-10845-z,2026,No silver bullet in software analytics: Understanding the impact of model tuning metrics on the performance of software defects prediction models
+SC00855,doi (other database),10.1145/3731597,10.1145/3731597,2025,State-of-the-Art and Challenges of Engineering ML- Enabled Software Systems in the Deep Learning Era
+SC00450,doi (other database),10.1145/3775073.3775152,10.1145/3775073.3775152,2025,Research on the Construction and Application of a Precision Teaching Model Based on Knowledge Graphs: A Case Study of Software Engineering Courses
+SC00869,doi (other database),10.1016/j.jss.2024.112151,10.1016/j.jss.2024.112151,2024,"Technical debt in AI-enabled systems: On the prevalence, severity, impact, and management strategies for code and architecture"
+SC01362,doi (other database),10.1145/3613372.3614199,10.1145/3613372.3614199,2023,Hyacinth macaw: a project-based learning program to develop talents in Software Engineering for Artificial Intelligence
+SC00474,doi (other database),10.1145/3736181.3747130,10.1145/3736181.3747130,2025,Integrating AI Tools in Advanced Computer Science Curricula: A Case Study of Course Redesign
+SC00191,doi (other database),10.1145/3756681.3757021,10.1145/3756681.3757021,2025,Benchmarking Large Language Models for Autonomous Run-time Error Repair: Toward Self-Healing Software Systems
+SC01655,doi (other database),10.1109/CESSER-IP.2019.00009,10.1109/CESSER-IP.2019.00009,2019,How do engineers perceive difficulties in engineering of machine-learning systems? questionnaire survey
+SC00269,doi (other database),10.1145/3786149.3788300,10.1145/3786149.3788300,2026,Multivocal Literature Reviews in Emergent Research Areas: An Experience Report
+SC01410,doi (other database),10.1007/s10664-023-10320-z,10.1007/s10664-023-10320-z,2023,What kinds of contracts do ML APIs need?
+SC00831,doi (other database),10.1007/s42979-024-03608-4,10.1007/s42979-024-03608-4,2025,Perceived Impact of AI-Based Tooling on Software Development Code Quality
+SC00184,doi (other database),10.1007/s10515-026-00621-0,10.1007/s10515-026-00621-0,2026,Advancing research software engineering with AI: a research framework
+SC00608,doi (other database),10.1145/3663529.3663831,10.1145/3663529.3663831,2024,Costs and Benefits of Machine Learning Software Defect Prediction: Industrial Case Study
+SC00086,doi (other database),10.1145/3770762.3772631,10.1145/3770762.3772631,2026,A Research Course to Develop AI Tools for K–12 Learning
+SC00291,doi (other database),10.1134/S0361768825010037,10.1134/s0361768825010037,2025,Integrating Document AI and Vision-Language Models for Automated Electronic Manifest Generation
+SC00144,doi (other database),10.1007/978-3-032-06167-6_12,10.1007/978-3-032-06167-6_12,2025,AI and Data Science in Sports Education
+SC00177,doi (other database),10.1002/smr.70162,10.1002/smr.70162,2026,Motivation and Psychological Well‐Being of Software Engineers in the Generative AI Era: An Analysis of the Online Discourse
+SC00176,title (other database),10.1145/3774748.3787639,,2026,An Empirical Perspective on the Lifecycle and Quality Attributes of AI Artifacts
+SC00743,doi (other database),10.1109/BotSE67031.2025.00013,10.1109/botse67031.2025.00013,2025,Supporting Brainstorming Activities with Bots in Software Engineering Education
+SC00105,doi (other database),10.1145/3828792.3828796,10.1145/3828792.3828796,2026,"Bringing Social Consciousness into the Computing Classroom: Design, Implementation, and Reflections"
+SC00951,doi (other database),10.1145/3701625.3701657,10.1145/3701625.3701657,2024,AI in Service of Software Quality: How ChatGPT and Personas Are Transforming Exploratory Testing
+SC00020,doi (other database),10.1145/3837062.3838914,10.1145/3837062.3838914,2026,"Teaching UML Modeling in the Age of Generative AI: Combining Manual Modeling, Prompt Engineering and Model Evaluation"
+SC00680,doi (other database),10.1109/ESEM64174.2025.00041,10.1109/esem64174.2025.00041,2025,Exploring the Evidence-Based SE Beliefs of Generative AI Tools
+SC00074,doi (other database),10.1145/3786149.3788302,10.1145/3786149.3788302,2026,Towards AI Agents Supported Research Problem Formulation
+SC00055,doi (other database),10.1007/s11334-026-00652-6,10.1007/s11334-026-00652-6,2026,Augmenting software engineering with AI. The ai4se taxonomy and its use: Augmenting software engineering with AI
+SC01019,doi (other database),10.1016/j.jss.2022.111573,10.1016/j.jss.2022.111573,2023,Automated data validation: An industrial experience report
+SC00623,doi (other database),10.1007/s10586-024-04362-1,10.1007/s10586-024-04362-1,2024,Quantum software engineering and quantum software development lifecycle: a survey
+SC00050,doi (other database),10.1145/3805029.3818286,10.1145/3805029.3818286,2026,Exploring the Impact of Artificial Intelligence on Complex Software System Developers’ Work: A Self-Determination Theory Perspective
+SC00559,doi (other database),10.1145/3701625.3701640,10.1145/3701625.3701640,2024,sAIfe: Towards a Lightweight Threat Modeling Approach to Support Machine Learning Application Development
+SC00164,title (other database),10.1145/3774748.3787651,,2026,Plan4code: Planning Code Changes with Chain-of-Thought and Ontologies
+SC01303,doi (other database),10.1145/3629479.3629514,10.1145/3629479.3629514,2023,A Case Study on Data Science Processes in an Academia-Industry Collaboration
+SC00004,doi (other database),10.1016/j.jss.2025.112597,10.1016/j.jss.2025.112597,2026,Preparing an R package for open-source contributions: An experience report on the World Wildlife Fund’s Forest Foresight
+SC00221,doi (other database),10.1145/3696630.3731668,10.1145/3696630.3731668,2025,Clash of Requirements: Users First vs. Model First
+SC00573,doi (other database),10.1145/3663529.3663857,10.1145/3663529.3663857,2024,Decoding Anomalies! Unraveling Operational Challenges in Human-in-the-Loop Anomaly Validation
+SC00357,doi (other database),10.1016/j.im.2026.104306,10.1016/j.im.2026.104306,2026,The impact of generative artificial intelligence on software development performance: a study based on the theory of technology dominance
+SC01556,doi (other database),10.1007/978-3-031-21388-5_48,10.1007/978-3-031-21388-5_48,2022,"Ethical Tools, Methods and Principles in Software Engineering and Development: Case Ethical User Stories"
+SC00278,doi (other database),10.1145/3793653.3793774,10.1145/3793653.3793774,2026,"Engineering AI Agents for Clinical Workflows: A Case Study in Architecture, MLOps, and Governance"
+SC01382,doi (other database),10.1016/j.eswa.2022.119265,10.1016/j.eswa.2022.119265,2023,"Machine driven classification of open-ended responses (MDCOR): An analytic framework and no-code, free software application to classify longitudinal and cross-sectional text responses in survey and social media research ▪"
+SC00295,doi (other database),10.1145/3793302.3793310,10.1145/3793302.3793310,2026,DBSecQA: A Curated Dataset of Developer Discussions on Database Security from Stack Exchange
+SC01664,doi (other database),10.1145/3522664.3528610,10.1145/3522664.3528610,2022,Preliminary insights to enable automation of the software development process in software StartUps: an investigation study from the use of artificial intelligence and machine learning
+SC00417,doi (other database),10.1007/s11219-025-09736-1,10.1007/s11219-025-09736-1,2026,Software code defect prediction from requirements: a study based on COSMIC sizing data movements
+SC01649,doi (other database),10.1007/s10664-021-09993-1,10.1007/s10664-021-09993-1,2021,AI lifecycle models need to be revised: An exploratory study in Fintech
+SC00149,doi (other database),10.1007/978-3-032-00828-2_24,10.1007/978-3-032-00828-2_24,2025,CONTAST: Graph Embedding Based Fault Localization Integrating AST and Context-Awareness
+SC00565,doi (other database),10.1016/j.jss.2023.111944,10.1016/j.jss.2023.111944,2024,A survey of energy concerns for software engineering
+SC00957,doi (other database),10.1145/3678172,10.1145/3678172,2024,A Disruptive Research Playbook for Studying Disruptive Innovations
+SC00696,doi (other database),10.1109/ICSE55347.2025.00185,10.1109/icse55347.2025.00185,2025,A Large-Scale Study of Model Integration in ML-Enabled Software Systems
+SC00477,doi (other database),10.1007/s10664-026-10876-6,10.1007/s10664-026-10876-6,2026,Key AI features to support scrum software engineering: practitioners’ perspective
+SC00403,doi (other database),10.1145/3841636,10.1145/3841636,2026,Large Language Model for Verilog Code Generation: Literature Review and the Road Ahead
+SC00718,doi (other database),10.1145/3644815.3644947,10.1145/3644815.3644947,2024,POLARIS: A Framework to Guide the Development of Trustworthy AI Systems
+SC01456,doi (other database),10.1109/ICSE48619.2023.00206,10.1109/icse48619.2023.00206,2023,An Empirical Study of Pre-Trained Model Reuse in the Hugging Face Deep Learning Model Registry
+SC01307,doi (other database),10.1007/s10270-021-00967-x,10.1007/s10270-021-00967-x,2022,A model-driven approach to machine learning and software modeling for the IoT: Generating full source code for smart Internet of Things (IoT) services and cyber-physical systems (CPS)
+SC00214,doi (other database),10.1145/3794860.3794889,10.1145/3794860.3794889,2026,"“I like using GenAI as a tool, but with the feeling that I’m better than it”: Exploring How Students Negotiate Computing Identity in the Age of GenAI"
+SC00843,doi (other database),10.1109/SEiGS66664.2025.00015,10.1109/seigs66664.2025.00015,2025,Artificial Intelligence in Software Startups and Special Challenges in Least Developed Countries: A Case Study of Uganda
+SC00128,doi (other database),10.1007/s10270-024-01251-4,10.1007/s10270-024-01251-4,2025,Can explainable artificial intelligence support software modelers in model comprehension? Can explainable artificial intelligence...
+SC00430,doi (other database),10.1007/s10664-026-10813-7,10.1007/s10664-026-10813-7,2026,Can generative AI bridge the gap? A quasi-experimental study of non-programmers with AI vs. programmers without AI
+SC00986,doi (other database),10.1145/3571473.3571488,10.1145/3571473.3571488,2023,Teaching software processes from different application domains
+SC00694,doi (other database),10.1145/3701625.3701661,10.1145/3701625.3701661,2024,Towards Role Definition in Agile AI-based System Development: Perspectives and Reflections
+SC00217,doi (other database),10.1145/3793655.3793718,10.1145/3793655.3793718,2026,CodeViz: Collaborative Multi-Agent System for Analytical and Visualization Tasks in Data Science
+SC01337,doi (other database),10.1007/s11219-023-09621-9,10.1007/s11219-023-09621-9,2023,Machine learning application development: practitioners’ insights
+SC00574,doi (other database),10.1145/3644815.3644986,10.1145/3644815.3644986,2024,Evaluation of The Generality of Multi-view Modeling Framework for ML Systems
+SC00483,doi (other database),10.1007/978-3-032-14107-1_31,10.1007/978-3-032-14107-1_31,2025,Code Reviews on a Budget: Memory-Efficient Fine-Tuning with QLoRA and RAG for Big Code Applications
+SC00116,doi (other database),10.1145/3797552.3797655,10.1145/3797552.3797655,2026,Towards a CDIO Teaching Model for Software Testing Courses under the Bidirectional Empowerment of Artificial Intelligence
+SC00566,doi (other database),10.1145/3674805.3695391,10.1145/3674805.3695391,2024,Edge-AI Assurance in the REBECCA Project
+SC00471,doi (other database),10.1007/s10994-026-07006-0,10.1007/s10994-026-07006-0,2026,A software architecture for verifiable and explainable classification
+SC00174,doi (other database),10.1145/3727967.3756824,10.1145/3727967.3756824,2025,A Catalog of Fairness-Aware Practices in Machine Learning Engineering
+SC01934,doi (other database),10.1002/smr.2247,10.1002/smr.2247,2020,A proposed framework for improved software requirements elicitation process in SCRUM: Implementation by a real‐life Norway‐based IT project
+SC00436,doi (other database),10.1016/j.jss.2025.112723,10.1016/j.jss.2025.112723,2026,Applying generative artificial intelligence for vulnerability fixing in a proprietary software ecosystem
+SC00489,doi (other database),10.1145/3793657.3793896,10.1145/3793657.3793896,2026,Positioning Vibe Researching in Software Engineering: Dual Perspectives from Junior and Senior Researchers
+SC00663,doi (other database),10.1109/CHASE66643.2025.00026,10.1109/chase66643.2025.00026,2025,Unpacking Organizational Change in AI Transformations of Software Engineering
+SC00017,doi (other database),10.1145/3801619.3801651,10.1145/3801619.3801651,2026,The CARLWIN Framework: A Learner-Centered Pedagogical Methodology for Human-AI Collaboration in Software Engineering Capstone Projects
+SC00329,doi (other database),10.1145/3748522.3779979,10.1145/3748522.3779979,2026,Online Classification of Software Change Requests in a Data Stream Environment
+SC00063,doi (other database),10.65109/SAXG2906,10.65109/SAXG2906,2026,Macro-Programming Multi-Agent Systems: A Framework for Artificial Collective Intelligence
+SC01124,doi (other database),10.1016/j.jss.2021.111135,10.1016/j.jss.2021.111135,2022,Breaking the vicious circle: A case study on why AI for software analytics and business intelligence does not take off in practice
+SC00775,doi (other database),10.1016/j.jss.2024.112204,10.1016/j.jss.2024.112204,2025,"Exploring the problems, their causes and solutions of AI pair programming: A study on GitHub and Stack Overflow"
+SC00780,doi (other database),10.1145/3644815.3644973,10.1145/3644815.3644973,2024,Continuous Quality Assurance and ML Pipelines under the AI Act
+SC00226,doi (other database),10.1016/j.infsof.2025.107971,10.1016/j.infsof.2025.107971,2026,Sentiment analysis for software engineering: How far can zero-shot learning (ZSL) go?
+SC00536,doi (other database),10.1016/j.engappai.2024.108378,10.1016/j.engappai.2024.108378,2024,Exploring the adoption of the metaverse and chat generative pre-trained transformer: A single-valued neutrosophic Dombi Bonferroni-based method for the selection of software development strategies
+SC00308,doi (other database),10.1145/3735554,10.1145/3735554,2026,Security of Language Models for Code: A Systematic Literature Review
+SC00084,doi (other database),10.1007/978-3-032-30846-7_25,10.1007/978-3-032-30846-7_25,2026,Utilize Service Design in AI-Enabled SaaS Development: Case Studies
+SC01228,doi (other database),10.1145/3564721.3565946,10.1145/3564721.3565946,2022,With a Rise in Computing Disciplines Comes a Greater Choice of Computing Degrees in Higher Education
+SC01847,doi (other database),10.1007/978-3-030-64148-1_10,10.1007/978-3-030-64148-1_10,2020,Demystifying Data Science Projects: A Look on the People and Process of Data Science Today
+SC00087,doi (other database),10.1016/j.jss.2026.112845,10.1016/j.jss.2026.112845,2026,Requirements prioritization in the software industry: Insights from a practitioner survey
+SC00352,doi (other database),10.1145/3744916.3787781,10.1145/3744916.3787781,2026,Software Vulnerability Management in the Era of Artificial Intelligence: An Industry Perspective
+SC00560,doi (other database),10.1007/978-3-031-93536-7_16,10.1007/978-3-031-93536-7_16,2025,Generative Artificial Intelligence in Agile Software Development Processes: A Literature Review Focused on User eXperience
+SC00035,doi (other database),10.1145/3777911.3800625,10.1145/3777911.3800625,2026,We Optimized the Models and Broke the Community: Social Awareness as a Missing Requirement in ML-Enabled Software Engineering
+SC00630,doi (other database),10.1145/3652154,10.1145/3652154,2024,Navigating the Complexity of Generative AI Adoption in Software Engineering
+SC02071,doi (other database),10.1109/ICSE-C.2017.62,10.1109/ICSE-C.2017.62,2017,Teaching predictive modeling to junior software engineers---seminar format and its evaluation: poster
+SC00263,doi (other database),10.1145/3786580.3786986,10.1145/3786580.3786986,2026,Exploring the Community of Inquiry in Online Computing Education: Student Perceptions and Opportunities for Generative AI
+SC00209,title (other database),10.1145/3793302.3793578,,2026,Mining Type Constructs Using Patterns in AI-Generated Code
+SC01502,doi (other database),10.1145/3382494.3410680,10.1145/3382494.3410680,2020,A large-scale comparative analysis of Coding Standard conformance in Open-Source Data Science projects
+SC00484,doi (other database),10.1016/j.jss.2026.112999,10.1016/j.jss.2026.112999,2026,SemuFuzz: An efficient fuzzing approach for deep learning libraries based on semantic representation
+SC00781,doi (other database),10.1109/ESEM64174.2025.00015,10.1109/esem64174.2025.00015,2025,Toward Real-Time Intrusion Detection for Autonomous Vehicles: A Vision for Deep Learning-Based Security Frameworks
+SC00890,doi (other database),10.1007/978-3-031-74353-5_4,10.1007/978-3-031-74353-5_4,2024,Prototypical – A Framework for Board Game Creation
+SC00046,doi (other database),10.1016/j.csi.2026.104137,10.1016/j.csi.2026.104137,2026,Fuzzy-based security requirements quality assessing: Comparison of security experts and generative AI
+SC01827,doi (other database),10.1145/3522664.3528598,10.1145/3522664.3528598,2022,AI governance in the system development life cycle: insights on responsible machine learning engineering
+SC01455,doi (other database),10.1109/ICSE-Companion58688.2023.00098,10.1109/icse-companion58688.2023.00098,2023,The Landscape of Source Code Representation Learning in AI-Driven Software Engineering Tasks
+SC00576,doi (other database),10.1145/3701625.3701695,10.1145/3701625.3701695,2024,Investigating the Impact of SOLID Design Principles on Machine Learning Code Understanding
+SC00275,doi (other database),10.1016/j.jss.2025.112545,10.1016/j.jss.2025.112545,2025,Evaluating time-dependent methods and seasonal effects in code technical debt prediction
+SC00320,doi (other database),10.1016/j.infsof.2025.107942,10.1016/j.infsof.2025.107942,2026,UF-CDDFM: A unified framework for code defect detection using multi-modal inputs and few-shot learning
+SC01943,doi (other database),10.1109/WAIN52551.2021.00028,10.1109/wain52551.2021.00028,2021,Characterizing and Detecting Mismatch in Machine-Learning-Enabled Systems
+SC00332,doi (other database),10.1145/3749984,10.1145/3749984,2026,Enhancing Task In-Progress Time Predictions through Affective and Personality Factors
+SC00753,doi (other database),10.1145/3597503.3639223,10.1145/3597503.3639223,2024,Uncovering the Causes of Emotions in Software Developer Communication Using Zero-shot LLMs
+SC01252,doi (other database),10.4018/IJOSSP.318400,10.4018/ijossp.318400,2023,Organizational Influencers in Open-Source Software Projects
+SC00953,doi (other database),10.1007/s11219-025-09722-7,10.1007/s11219-025-09722-7,2025,Comparative analysis of text mining and clustering techniques for assessing functional dependency between manual test cases
+SC00839,doi (other database),10.1016/j.infsof.2024.107520,10.1016/j.infsof.2024.107520,2024,CausalOps — Towards an industrial lifecycle for causal probabilistic graphical models
+SC00279,doi (other database),10.1016/j.neucom.2026.132809,10.1016/j.neucom.2026.132809,2026,"A systematic exploration of quantum software engineering in the NISQ era: Methods, lifecycle practices, and a taxonomy of challenges"
+SC00846,doi (other database),10.1145/3644815.3644965,10.1145/3644815.3644965,2024,DVC in Open Source ML-development: The Action and the Reaction
+SC01797,doi (other database),10.1016/j.jss.2021.111031,10.1016/j.jss.2021.111031,2021,A software engineering perspective on engineering machine learning systems: State of the art and challenges
+SC01100,doi (other database),10.1145/3593434.3593458,10.1145/3593434.3593458,2023,Psychological Aspects of Pair Programming: A Mixed-methods Experimental Study
+SC00517,doi (other database),10.1109/ICSR66718.2025.00009,10.1109/icsr66718.2025.00009,2025,Exploiting Vision-Language Models in GUI Reuse
+SC00919,doi (other database),10.1145/3644815.3644957,10.1145/3644815.3644957,2024,Investigating the Impact of SOLID Design Principles on Machine Learning Code Understanding
+SC00299,doi (other database),10.1145/3786583.3786909,10.1145/3786583.3786909,2026,Opportunities and Barriers for AI-Supported Quality Planning in the Automotive Domain: An Interview Survey at Volkswagen
+SC00239,doi (other database),10.1007/978-981-95-2379-5_50,10.1007/978-981-95-2379-5_50,2025,HRI-Based Interview Training Using the FurHat Robot
+SC00658,doi (other database),10.1145/3643991.3645079,10.1145/3643991.3645079,2024,Does Generative AI Generate Smells Related to Container Orchestration?: An Exploratory Study with Kubernetes Manifests
+SC00681,doi (other database),10.1002/smr.2741,10.1002/smr.2741,2025,AI‐Augmented Software Engineering: Revolutionizing or Challenging Software Quality and Testing?
+SC00167,doi (other database),10.1145/3712198,10.1145/3712198,2025,"Uncovering Community Smells in Machine Learning-Enabled Systems: Causes, Effects, and Mitigation Strategies"
+SC01860,doi (other database),10.1007/s42979-021-00726-1,10.1007/s42979-021-00726-1,2021,Towards Regulatory-Compliant MLOps: Oravizio’s Journey from a Machine Learning Experiment to a Deployed Certified Medical Product
+SC00917,doi (other database),10.1002/smr.2699,10.1002/smr.2699,2024,Two sides of the same coin: A study on developers' perception of defects
+SC01477,doi (other database),10.1007/978-3-030-64148-1_12,10.1007/978-3-030-64148-1_12,2020,From a Data Science Driven Process to a Continuous Delivery Process for Machine Learning Systems
+SC01164,doi (other database),10.1145/3540250.3560883,10.1145/3540250.3560883,2022,Exploring the under-explored terrain of non-open source data for software engineering through the lens of federated learning
+SC00265,doi (other database),10.1145/3803437.3807521,10.1145/3803437.3807521,2026,"Hybrid Quantum-Classical Image Classification: Installation, Evaluation and Software Engineering Lessons"
+SC00998,doi (other database),10.1145/3543847,10.1145/3543847,2022,Asset Management in Machine Learning: State-of-research and State-of-practice
+SC00989,doi (other database),10.1007/978-3-031-17618-0_26,10.1007/978-3-031-17618-0_26,2022,Methodology Design of the Correlation Between EEG Signals and Brain Regions Mapping in Panic Attacks
+SC00906,doi (other database),10.1109/CHASE66643.2025.00016,10.1109/chase66643.2025.00016,2025,Human and Machine: How Software Engineers Perceive and Engage with AI-Assisted Code Reviews Compared to Their Peers
+SC01175,title (other database),10.1145/3510457.3513084,10.1145/3510457.3513084,2022,On the effectiveness of machine learning experiment management tools
+SC00238,doi (other database),10.1007/978-3-032-04207-1_8,10.1007/978-3-032-04207-1_8,2025,An Evidence-Based Study on the Relationship of Software Engineering Practices on Code Smells in Python ML Projects
+SC00146,doi (other database),10.1145/3734867,10.1145/3734867,2026,AutoAdapt: On the Application of AutoML for Parameter-Efficient Fine-Tuning of Pre-Trained Code Models
+SC01697,doi (other database),10.1109/IRI51335.2021.00028,10.1109/iri51335.2021.00028,2021,Predicting Vulnerability for Requirements
+SC00585,doi (other database),10.1145/3643678,10.1145/3643678,2024,Test Optimization in DNN Testing: A Survey
+SC01560,doi (other database),10.1007/978-3-030-79463-7_10,10.1007/978-3-030-79463-7_10,2021,Consistency Assessment of Datasets in the Context of a Problem Domain
+SC00734,doi (other database),10.1007/978-981-96-4656-2_5,10.1007/978-981-96-4656-2_5,2024,Testing and Design of Uniform CNF Samplers: A Virtuous Cycle Enabled by Distribution Testing
+SC01595,doi (other database),10.1145/3479575,10.1145/3479575,2021,Enabling Collaborative Data Science Development with the Ballet Framework
+SC00395,doi (other database),10.1007/s11219-026-09754-7,10.1007/s11219-026-09754-7,2026,Generative AI solutions for software quality: Assessing industrial readiness
+SC02055,doi (other database),10.1109/IVS.2018.8500679,10.1109/ivs.2018.8500679,2018,Taming Functional Deficiencies of Automated Driving Systems: a Methodology Framework toward Safety Validation
+SC01158,doi (other database),10.1145/3583131.3590379,10.1145/3583131.3590379,2023,Searching for Quality: Genetic Algorithms and Metamorphic Testing for Software Engineering ML
+SC00805,doi (other database),10.1145/3643690.3648238,10.1145/3643690.3648238,2024,Researchers’ Concerns on Artificial Intelligence Ethics: Results from a Scenario-Based Survey
+SC01519,doi (other database),10.1145/3379597.3387473,10.1145/3379597.3387473,2020,The State of the ML-universe: 10 Years of Artificial Intelligence & Machine Learning Software Development on GitHub
+SC00879,doi (other database),10.1145/3678719.3685691,10.1145/3678719.3685691,2024,Use of ChatGPT as an Assistant in the End-to-End Test Script Generation for Android Apps
+SC02033,doi (other database),10.1049/iet-sen.2017.0148,10.1049/iet-sen.2017.0148,2018,Progress on approaches to software defect prediction
+SC01662,doi (other database),10.1145/3472673.3473966,10.1145/3472673.3473966,2021,Towards authentic undergraduate research experiences in software engineering and machine learning
+SC00507,doi (other database),10.1016/j.ins.2024.120759,10.1016/j.ins.2024.120759,2024,VIRTSI: A novel trust dynamics model enhancing Artificial Intelligence collaboration with human users – Insights from a ChatGPT evaluation study
+SC00916,doi (other database),10.1145/3643795.3648394,10.1145/3643795.3648394,2024,Learn to Code Sustainably: An Empirical Study on Green Code Generation
+SC01325,doi (other database),10.1007/s00778-022-00775-9,10.1007/s00778-022-00775-9,2023,Data collection and quality challenges in deep learning: a data-centric AI perspective
+SC00911,doi (other database),10.1109/Forge66646.2025.00029,10.1109/forge66646.2025.00029,2025,CodeFlow: Program Behavior Prediction with Dynamic Dependencies Learning
+SC00833,doi (other database),10.1016/j.scico.2024.103111,10.1016/j.scico.2024.103111,2024,“Will I be replaced?” Assessing ChatGPT's effect on software development and programmer perceptions of AI tools
+SC00885,doi (other database),10.1145/3605098.3636056,10.1145/3605098.3636056,2024,A Large-Scale Study of ML-Related Python Projects
+SC00508,doi (other database),10.1145/3691620.3695468,10.1145/3691620.3695468,2024,An Empirical Study to Evaluate AIGC Detectors on Code Content
+SC01322,doi (other database),10.1016/j.scico.2023.102929,10.1016/j.scico.2023.102929,2023,Measurement of key performance indicators of user experience based on software requirements
+SC01311,title (other database),10.1145/3510455.3512788,10.1145/3510455.3512788,2022,Towards a reference software architecture for human-AI teaming in smart manufacturing
+SC01064,doi (other database),10.1007/978-3-031-21388-5_34,10.1007/978-3-031-21388-5_34,2022,Early Identification of Invalid Bug Reports in Industrial Settings – A Case Study
+SC00791,doi (other database),10.1109/ASE63991.2025.00286,10.1109/ase63991.2025.00286,2025,From Technical Excellence to Practical Adoption: Lessons Learned Building an ML-Enhanced Trace Analysis Tool
+SC00568,doi (other database),10.1109/CAIN66642.2025.00014,10.1109/cain66642.2025.00014,2025,How Do Model Export Formats Impact the Development of ML-Enabled Systems? A Case Study on Model Integration
+SC01050,doi (other database),10.1007/978-3-030-98464-9_16,10.1007/978-3-030-98464-9_16,2022,Setting AI in Context: A Case Study on Defining the Context and Operational Design Domain for Automated Driving
+SC00186,doi (other database),10.1145/3755881.3755921,10.1145/3755881.3755921,2025,Exploring Typo Squatting Threats in the Hugging Face Ecosystem
+SC00543,doi (other database),10.1109/ICSE-Companion66252.2025.00062,10.1109/icse-companion66252.2025.00062,2025,Intelligent Automation for Accelerating the Repair of Software Build Failures
+SC01432,doi (other database),10.1109/TSE.2024.3431445,10.1109/tse.2024.3431445,2024,FairBalance: How to Achieve Equalized Odds With Data Pre-Processing
+SC00002,doi (other database),10.1145/3793653.3793783,10.1145/3793653.3793783,2026,Quality Model for Machine Learning Components
+SC00365,doi (other database),10.1007/s10664-026-10902-7,10.1007/s10664-026-10902-7,2026,From values to adoption: on the role of individual cultural values on fairness toolkit adoption in software development
+SC01054,doi (other database),10.1109/ICSE-SEET58685.2023.00032,10.1109/icse-seet58685.2023.00032,2023,A Metric for Measuring Software Engineering Post-Graduate Outcomes
+SC01805,doi (other database),10.1007/978-3-030-29983-5_13,10.1007/978-3-030-29983-5_13,2019,A Survey on Big Data Analytics Solutions Deployment
+SC00324,doi (other database),10.1016/j.cosrev.2025.100749,10.1016/j.cosrev.2025.100749,2025,Traffic load balancing in data center networks: A comprehensive survey
+SC00194,doi (other database),10.1016/j.infsof.2025.107866,10.1016/j.infsof.2025.107866,2025,Naming the Pain in machine learning-enabled systems engineering
+SC01757,doi (other database),10.1007/s10462-018-09679-z,10.1007/s10462-018-09679-z,2019,Machine Learning and Deep Learning frameworks and libraries for large-scale data mining: a survey
+SC00016,doi (other database),10.1007/s10664-025-10797-w,10.1007/s10664-025-10797-w,2026,An audit of machine learning experiments on software defect prediction
+SC00967,doi (other database),10.1002/smr.2764,10.1002/smr.2764,2025,Quality‐in‐Use in Practice: A Study for Context‐Aware Software Systems in Pervasive Environments
+SC01364,doi (other database),10.1007/978-3-031-47765-2_3,10.1007/978-3-031-47765-2_3,2023,Hand Gesture Recognition Applied to the Interaction with Video Games
+SC00398,doi (other database),10.1016/j.cose.2026.105026,10.1016/j.cose.2026.105026,2026,"Cybersecurity risks, DevSecOps challenges, and emerging security priorities: An empirical study across Brazilian organizations"
+SC01390,doi (other database),10.1109/TSE.2023.3308952,10.1109/tse.2023.3308952,2023,Do Pretrained Language Models Indeed Understand Software Engineering Tasks?
+SC01212,doi (other database),10.1145/3492762,10.1145/3492762,2022,Continuous and Proactive Software Architecture Evaluation: An IoT Case
+SC01260,doi (other database),10.1109/TSE.2023.3279774,10.1109/tse.2023.3279774,2023,Function Call Graph Context Encoding for Neural Source Code Summarization
+SC01146,doi (other database),10.1109/TITS.2023.3235911,10.1109/tits.2023.3235911,2023,Survey of Deep Learning for Autonomous Surface Vehicles in Marine Environments
+SC00499,doi (other database),10.1145/3614424,10.1145/3614424,2024,Exploiting Blockchain to Make AI Trustworthy: A Software Development Lifecycle View
+SC01330,doi (other database),10.4018/JCIT.296715,10.4018/jcit.296715,2022,Software Effort Estimation Development From Neural Networks to Deep Learning Approaches
+SC01127,doi (other database),10.1109/ASE56229.2023.00096,10.1109/ase56229.2023.00096,2024,A Closer Look at Different Difficulty Levels Code Generation Abilities of ChatGPT
+SC01044,doi (other database),10.1007/978-3-031-50040-4_2,10.1007/978-3-031-50040-4_2,2023,Investigating Developers’ Perception on Success Factors for Research Software Development
+SC01919,doi (other database),10.1016/j.procs.2023.01.159,10.1016/j.procs.2023.01.159,2023,Software Fault Prediction for Imbalanced Data: A Survey on Recent Developments
+SC01118,doi (other database),10.1016/j.infsof.2022.106853,10.1016/j.infsof.2022.106853,2022,Detecting privacy requirements from User Stories with NLP transfer learning models
+SC01003,doi (other database),10.1145/3572905,10.1145/3572905,2023,Machine Learning for Software Engineering: A Tertiary Study
+SC00758,doi (other database),10.1007/978-3-031-88531-0_27,10.1007/978-3-031-88531-0_27,2025,Requirements Traceability Link Recovery via Retrieval-Augmented Generation
+SC01988,doi (other database),10.1145/3183440.3183458,10.1145/3183440.3183458,2018,Big data software analytics with Apache Spark
+SC00983,doi (other database),10.1109/TLT.2023.3268282,10.1109/tlt.2023.3268282,2024,Digital Game-Based Technology for English Language Learning in Preschools and Primary Schools: A Systematic Analysis
+SC01563,doi (other database),10.1145/3475716.3484488,10.1145/3475716.3484488,2021,How Empirical Research Supports Tool Development: A Retrospective Analysis and new Horizons
+SC00461,doi (other database),10.1007/s10664-026-10829-z,10.1007/s10664-026-10829-z,2026,Predicting Post-release Defects with Knowledge Units (KUs) of Programming Languages: An Empirical Study
+SC01063,title (other database),10.1145/3510457.3513042,10.1145/3510457.3513042,2022,Strategies for reuse and sharing among data scientists in software teams
+SC00708,doi (other database),10.1007/s10664-023-10346-3,10.1007/s10664-023-10346-3,2023,"AIBugHunter: A Practical tool for predicting, classifying and repairing software vulnerabilities"
+SC01023,doi (other database),10.1007/s10515-022-00340-2,10.1007/s10515-022-00340-2,2022,Machine learning approach for software defect prediction using multi-core parallel computing
+SC00943,doi (other database),10.1007/s10723-024-09760-8,10.1007/s10723-024-09760-8,2024,Micro Frontend Based Performance Improvement and Prediction for Microservices Using Machine Learning
+SC01769,doi (other database),10.1145/3379177.3388905,10.1145/3379177.3388905,2020,Emerging and Changing Tasks in the Development Process for Machine Learning Systems
+SC00866,doi (other database),10.1016/j.infsof.2025.107678,10.1016/j.infsof.2025.107678,2025,Classification and challenges of non-functional requirements in ML-enabled systems: A systematic literature review
+SC02078,doi (other database),10.14778/3352063.3352110,10.14778/3352063.3352110,2019,Ease.ml/ci and Ease.ml/meter in action: towards data management for statistical generalization
+SC00930,doi (other database),10.1007/s10664-024-10608-8,10.1007/s10664-024-10608-8,2025,On the suitability of hugging face hub for empirical studies
+SC00672,doi (other database),10.1145/3658321.3658367,10.1145/3658321.3658367,2024,How Do Information Technology Professionals Use Generative Artificial Intelligence?
+SC01214,doi (other database),10.1007/s10664-022-10273-9,10.1007/s10664-022-10273-9,2023,Differential testing for machine learning: an analysis for classification algorithms beyond deep learning
+SC00400,doi (other database),10.1016/j.infsof.2025.107799,10.1016/j.infsof.2025.107799,2025,A multi-year grey literature review on AI-assisted test automation
+SC01473,doi (other database),10.1145/3324884.3416587,10.1145/3324884.3416587,2021,Patching as translation: the data and the metaphor
+SC00938,doi (other database),10.1145/3717383.3717401,10.1145/3717383.3717401,2025,"An empirical evaluation of the effectiveness of various ML, DL, and CodeBERT models to enhance the quality of software with the application of AST and Embedding techniques"
+SC00803,doi (other database),10.1007/s10515-024-00435-y,10.1007/s10515-024-00435-y,2024,Mitigating the impact of mislabeled data on deep predictive models: an empirical study of learning with noise approaches in software engineering tasks
+SC01480,doi (other database),10.1109/ICSE-SEIP52600.2021.00034,10.1109/icse-seip52600.2021.00034,2021,On the experiences of adopting automated data validation in an industrial machine learning project
+SC00592,doi (other database),10.1109/ICSE-SEIP66354.2025.00020,10.1109/icse-seip66354.2025.00020,2025,Automating ML Model Development at Scale
+SC01372,doi (other database),10.1145/3583133.3595850,10.1145/3583133.3595850,2023,MEG: Multi-objective Ensemble Generation for Software Defect Prediction (HOP GECCO'23)
+SC00090,doi (other database),10.1145/3763132,10.1145/3763132,2025,AccelerQ: Accelerating Quantum Eigensolvers with Machine Learning on Quantum Simulators
+SC00498,doi (other database),10.1007/s11219-024-09703-2,10.1007/s11219-024-09703-2,2024,Issue detection and prioritization based on mobile application reviews
+SC00853,doi (other database),10.1109/ICSE-SEIS66351.2025.00015,10.1109/ICSE-SEIS66351.2025.00015,2025,From Expectation to Habit: Why do Software Practitioners Adopt Fairness Toolkits?
+SC00923,doi (other database),10.1016/j.infsof.2024.107450,10.1016/j.infsof.2024.107450,2024,Studying logging practice in machine learning-based applications
+SC01753,doi (other database),10.1007/s00500-019-04540-z,10.1007/s00500-019-04540-z,2020,A data-driven risk measurement model of software developer turnover
+SC01365,doi (other database),10.1007/978-981-99-8073-4_19,10.1007/978-981-99-8073-4_19,2023,Empirical Analysis of Multi-label Classification on GitterCom Using BERT and ML Classifiers
+SC00314,doi (other database),10.1007/s10489-026-07259-1,10.1007/s10489-026-07259-1,2026,Identification and empirical investigation of factors influencing cost estimation in Agile development
+SC01056,doi (other database),10.1007/s10664-019-09769-8,10.1007/s10664-019-09769-8,2020,Recognizing lines of code violating company-specific coding guidelines using machine learning: A Method and Its Evaluation
+SC01071,doi (other database),10.1007/s11042-021-10819-x,10.1007/s11042-021-10819-x,2022,An offline parallel architecture for forensic multimedia classification
+SC01163,doi (other database),10.1109/TSE.2022.3214764,10.1109/tse.2022.3214764,2023,Managing Technical Debt Using Intelligent Techniques - A Systematic Mapping Study
+SC01928,doi (other database),10.1016/j.infsof.2019.106241,10.1016/j.infsof.2019.106241,2020,Intelligent software engineering in the context of agile software development: A systematic literature review
+SC01577,doi (other database),10.1016/j.compeleceng.2021.107362,10.1016/j.compeleceng.2021.107362,2021,Prediction of Risk Percentage in Software Projects by Training Machine Learning Classifiers
+SC01960,doi (other database),10.1007/978-3-030-64330-0_5,10.1007/978-3-030-64330-0_5,2020,Cybersecurity Awareness Platform with Virtual Coach and Automated Challenge Assessment
+SC01222,doi (other database),10.1145/3551349.3559510,10.1145/3551349.3559510,2023,Automatically Tagging the “AAA” Pattern in Unit Test Cases Using Machine Learning Models
+SC01300,doi (other database),10.1016/j.jss.2022.111542,10.1016/j.jss.2022.111542,2023,Ensemble Effort Estimation: An updated and extended systematic literature review
+SC01428,doi (other database),10.1145/3528227.3528565,10.1145/3528227.3528565,2023,"""If security is required"": engineering and security practices for machine learning-based IoT devices"
+SC01718,doi (other database),10.1145/3315002.3317555,10.1145/3315002.3317555,2019,Automatic Identification of Widgets and their Subcomponents Based on a Classification Pipeline for DOM Mutation Records
+SC01814,doi (other database),10.1016/j.jss.2019.110424,10.1016/j.jss.2019.110424,2020,Game-theoretic analysis of development practices: Challenges and opportunities
+SC00736,doi (other database),10.1134/S036176882470066X,10.1134/s036176882470066x,2024,Class Balancing Approaches to Improve for Software Defect Prediction Estimations: A Comparative Study
+SC01267,doi (other database),10.1002/joom.1270,10.1002/joom.1270,2023,Vulnerability diffusions in software product networks
+SC00884,doi (other database),10.1016/j.dss.2023.114085,10.1016/j.dss.2023.114085,2024,A method framework for identifying digital resource clusters in software ecosystems
+SC00786,doi (other database),10.1109/MSR66628.2025.00043,10.1109/msr66628.2025.00043,2025,Too Noisy To Learn: Enhancing Data Quality for Code Review Comment Generation
+SC01945,doi (other database),10.1007/978-3-031-21686-2_2,10.1007/978-3-031-21686-2_2,2022,Requirements Elicitation Techniques and Tools in the Context of Artificial Intelligence
+SC01917,doi (other database),10.1016/j.scico.2021.102715,10.1016/j.scico.2021.102715,2022,Evaluating the impact of feature selection consistency in software prediction
+SC01621,doi (other database),10.1145/3311957.3361858,10.1145/3311957.3361858,2019,Investigating the Role of Moral Decision-Making in Emerging Artificial Intelligence Technologies
+SC01977,doi (other database),10.1145/2950290.2983988,10.1145/2950290.2983988,2016,Studying developer gaze to empower software engineering research and practice
+SC00620,doi (other database),10.1109/TSE.2024.3376964,10.1109/tse.2024.3376964,2024,Active Code Learning: Benchmarking Sample-Efficient Training of Code Models
+SC01404,doi (other database),10.1145/3591867,10.1145/3591867,2023,"Tiny, Always-on, and Fragile: Bias Propagation through Design Choices in On-device Machine Learning Workflows"
+SC02064,doi (other database),10.1109/ICSE-SEET.2017.7,10.1109/icse-seet.2017.7,2017,DataLab: introducing software engineering thinking into data science education at scale
+SC01142,doi (other database),10.1145/3524501.3527605,10.1145/3524501.3527605,2022,An exploration of intersectionality in software development and use
+SC00614,doi (other database),10.1007/s00766-023-00410-1,10.1007/s00766-023-00410-1,2024,Requirements and software engineering for automotive perception systems: an interview study
+SC00907,doi (other database),10.1145/3644815.3644974,10.1145/3644815.3644974,2024,Energy-Efficient Development of ML-Enabled Systems: A Data-Centric Approach
+SC01802,doi (other database),10.1145/3468264.3468565,10.1145/3468264.3468565,2021,Fairea: a model behaviour mutation approach to benchmarking bias mitigation methods
+SC01682,doi (other database),10.1109/ICSE43902.2021.00120,10.1109/icse43902.2021.00120,2021,Enhancing Genetic Improvement of Software with Regression Test Selection
+SC01253,doi (other database),10.1007/s10664-023-10361-4,10.1007/s10664-023-10361-4,2023,"Automated detection, categorisation and developers’ experience with the violations of honesty in mobile apps"
+SC00698,doi (other database),10.1145/3674805.3686670,10.1145/3674805.3686670,2024,Automated Code-centric Software Vulnerability Assessment: How Far Are We? An Empirical Study in C/C++
+SC00664,doi (other database),10.1016/j.procs.2025.04.263,10.1016/j.procs.2025.04.263,2025,A Survey of Computer Science Academics Relational to Early Introduction of Version Control Systems
+SC01478,title (other database),10.1109/AST.2019.000-2,10.1109/AST.2019.000-2,2019,Software metrics artifacts making web quality measurable: AST 2019 invited paper
+SC01713,doi (other database),10.1145/3416508.3417114,10.1145/3416508.3417114,2020,Software defect prediction using tree-based ensembles
+SC01589,doi (other database),10.1145/3377813.3381365,10.1145/3377813.3381365,2020,Using a context-aware approach to recommend code reviewers: findings from an industrial case study
+SC00254,doi (other database),10.1145/3749994,10.1145/3749994,2025,A Qualitative Field Study of Computing Professionals’ Dispositions for Lifelong Learning in the Workplace
+SC02051,doi (other database),10.1016/j.jss.2015.09.001,10.1016/j.jss.2015.09.001,2016,Qualitative optimization in software engineering
+SC01792,doi (other database),10.1007/s11704-020-9441-1,10.1007/s11704-020-9441-1,2021,Experience report: investigating bug fixes in machine learning frameworks/libraries
+SC01838,doi (other database),10.1109/FIE44824.2020.9274144,10.1109/fie44824.2020.9274144,2020,Computing degree apprenticeships: An opportunity to address gender imbalance in the IT sector?
+SC00700,doi (other database),10.1002/smr.2639,10.1002/smr.2639,2024,A catalog of metrics at source code level for vulnerability prediction: A systematic mapping study
+SC02074,title (other database),3313216,,2018,Logics for Computer Science: Classical and Non-Classical
+SC00669,doi (other database),10.1007/s10664-023-10374-z,10.1007/s10664-023-10374-z,2023,Assessing the utility of text-to-SQL approaches for satisfying software developer information needs
+SC01241,doi (other database),10.1016/j.jisa.2022.103121,10.1016/j.jisa.2022.103121,2022,Towards a robust and trustworthy machine learning system development: An engineering perspective
+SC01500,doi (other database),10.1007/s11219-020-09525-y,10.1007/s11219-020-09525-y,2020,An empirical study on predictability of software maintainability using imbalanced data
+SC01596,doi (other database),10.1145/3428658.3430965,10.1145/3428658.3430965,2020,FakeNewsSetGen: a Process to Build Datasets that Support Comparison Among Fake News Detection Methods
+SC02139,doi (other database),10.1145/3190645.3190689,10.1145/3190645.3190689,2018,Towards reproducible research: automatic classification of empirical requirements engineering papers
+SC01803,doi (other database),10.1145/3368089.3409704,10.1145/3368089.3409704,2020,Do the machine learning models on a crowd sourced platform exhibit bias? an empirical study on model fairness
+SC02009,doi (other database),10.1109/RAMS.2019.8768923,10.1109/rams.2019.8768923,2019,A Novel Feature Selection Method for Software Fault Prediction Model
+SC00660,doi (other database),10.1007/s10489-024-05930-z,10.1007/s10489-024-05930-z,2025,A comparative study of handling imbalanced data using generative adversarial networks for machine learning based software fault prediction: A comparative study of handling imbalanced data...
+SC01812,doi (other database),10.1109/ASE51524.2021.9678946,10.1109/ase51524.2021.9678946,2022,Adversarial attacks to API recommender systems: time to wake up and smell the coffee?
+SC01716,doi (other database),10.1007/s10664-021-10063-9,10.1007/s10664-021-10063-9,2022,Enjoy your observability: an industrial survey of microservice tracing and analysis
+SC00431,doi (other database),10.1007/s11334-024-00584-z,10.1007/s11334-024-00584-z,2024,An empirical evaluation of stacked generalization models for binary bug report classification
+SC00985,doi (other database),10.1145/3487569,10.1145/3487569,2022,In-IDE Code Generation from Natural Language: Promise and Challenges
+SC01030,doi (other database),10.1109/TSE.2020.3040793,10.1109/tse.2020.3040793,2022,Learning From Mistakes: Machine Learning Enhanced Human Expert Effort Estimates
+SC01721,doi (other database),10.1145/3324884.3416545,10.1145/3324884.3416545,2021,Problems and opportunities in training deep learning software systems: an analysis of variance
+SC02096,doi (other database),10.1145/3021460.3021491,10.1145/3021460.3021491,2017,Software Quality Predictive Modeling: An Effective Assessment of Experimental Data
+SC01096,doi (other database),10.1007/s10664-023-10396-7,10.1007/s10664-023-10396-7,2023,An empirical study on software understandability and its dependence on code characteristics
+SC01840,doi (other database),10.1145/3212695,10.1145/3212695,2018,A Survey of Machine Learning for Big Code and Naturalness
+SC00964,doi (other database),10.1109/TSE.2024.3504286,10.1109/tse.2024.3504286,2025,On Inter-Dataset Code Duplication and Data Leakage in Large Language Models
+SC02090,doi (other database),10.1145/3183440.3183468,10.1145/3183440.3183468,2018,Metamorphic testing 20 years later: a hands-on introduction
+SC01825,doi (other database),10.1155/2021/7318891,10.1155/2021/7318891,2021,Design and Implementation of Web Multimedia Teaching Evaluation System Based on Artificial Intelligence and jQuery
+SC01737,title (other database),10.1007/978-3-030-72013-1_16,10.1007/978-3-030-72013-1_16,2021,MachSMT: A Machine Learning-based Algorithm Selector for SMT Solvers
+SC01182,doi (other database),10.1109/TSE.2020.3032986,10.1109/tse.2020.3032986,2022,A Survey on the Use of Computer Vision to Improve Software Engineering Tasks
+SC02004,doi (other database),10.1145/3197231.3197251,10.1145/3197231.3197251,2018,Self-reported activities of Android developers
+SC02077,doi (other database),10.1145/3216723.3216729,10.1145/3216723.3216729,2018,Can we predict stressful technical interview settings through eye-tracking?
+SC01495,doi (other database),10.1145/3399715.3399820,10.1145/3399715.3399820,2020,DELEX: a DEep Learning Emotive eXperience: Investigating empathic HCI
+SC01844,doi (other database),10.1145/3379597.3387496,10.1145/3379597.3387496,2020,A Dataset for GitHub Repository Deduplication
+SC01762,doi (other database),10.1016/j.eswa.2020.114176,10.1016/j.eswa.2020.114176,2021,How we refactor and how we document it? On the use of supervised machine learning algorithms to classify refactoring documentation
+SC02057,title (other database),3278906,,2018,Knowledge-Driven Board-Level Functional Fault Diagnosis
+SC01306,doi (other database),10.1145/3564719.3568697,10.1145/3564719.3568697,2022,Data Types as a More Ergonomic Frontend for Grammar-Guided Genetic Programming
+SC00822,doi (other database),10.1007/s10664-023-10431-7,10.1007/s10664-023-10431-7,2023,A multi-objective effort-aware approach for early code review prediction and prioritization
+SC01939,doi (other database),10.1145/3410352.3410747,10.1145/3410352.3410747,2020,Machine Learning Techniques for Automated Software Fault Detection via Dynamic Execution Data: Empirical Evaluation Study
+SC01884,doi (other database),10.1007/978-3-030-58802-1_70,10.1007/978-3-030-58802-1_70,2020,Industry 4.0 Briefcase: An Innovative Engineering Outreach Project for Professions of the Future
+SC01671,doi (other database),10.1007/s11390-020-9668-1,10.1007/s11390-020-9668-1,2020,Machine Learning Techniques for Software Maintainability Prediction: Accuracy Analysis
+SC01774,doi (other database),10.1007/s00778-021-00671-8,10.1007/s00778-021-00671-8,2021,Managing bias and unfairness in data for decision support: a survey of machine learning and data engineering approaches to identify and mitigate bias and unfairness within data management and analytics systems
+SC02082,doi (other database),10.1016/j.procs.2018.08.033,10.1016/j.procs.2018.08.033,2018,Obtaining Exhaustive Answer Set for Q&A-based Inquiry System using Customer Behavior and Service Function Modeling
+SC02014,title (other database),10.1145/3180155.3182515,10.1145/3180155.3182515,2018,Data scientists in software teams: state of the art and challenges
+SC01557,doi (other database),10.1109/MSR.2019.00054,10.1109/MSR.2019.00054,2019,Identifying experts in software libraries and frameworks among GitHub users
+SC01993,doi (other database),10.1145/3021460.3021463,10.1145/3021460.3021463,2017,An Exploratory Study for Predicting Maintenance Effort using Hybridized Techniques
+SC01678,doi (other database),10.1109/ICSE-SEIP52600.2021.00014,10.1109/icse-seip52600.2021.00014,2021,Asset management in machine learning: a survey
+SC01798,doi (other database),10.1109/WAIN52551.2021.00024,10.1109/wain52551.2021.00024,2021,Who Needs MLOps: What Data Scientists Seek to Accomplish and How Can MLOps Help?
+SC01619,doi (other database),10.1145/3382494.3410681,10.1145/3382494.3410681,2020,Adoption and Effects of Software Engineering Best Practices in Machine Learning
+SC02050,doi (other database),10.1016/j.procs.2016.08.155,10.1016/j.procs.2016.08.155,2016,Construction of the Collaboration Skills Knowledge in Software Development
+SC02057,title (other database),3008644,,2016,Knowledge-Driven Board-Level Functional Fault Diagnosis
+SC01246,doi (other database),10.1007/s00521-023-08404-4,10.1007/s00521-023-08404-4,2023,Application of ANN and traditional ML algorithms in modelling compost production under different climatic conditions
+SC02046,doi (other database),10.1007/978-3-319-92639-1_35,10.1007/978-3-319-92639-1_35,2018,Using Nonlinear Quantile Regression for the Estimation of Software Cost
+SC02120,doi (other database),10.1145/2972958.2972959,10.1145/2972958.2972959,2016,Estimating Story Points from Issue Reports
+SC01841,doi (other database),10.1007/s10664-020-09881-0,10.1007/s10664-020-09881-0,2020,Testing machine learning based systems: a systematic mapping
+SC02054,doi (other database),10.1145/3036290.3036323,10.1145/3036290.3036323,2017,Investigating the Accuracy of Test Code Size Prediction using Use Case Metrics and Machine Learning Algorithms: An Empirical Study
+SC01483,doi (other database),10.1002/smr.2211,10.1002/smr.2211,2019,A systematic literature review of software effort prediction using machine learning methods
+SC02013,doi (other database),10.1145/3183440.3195012,10.1145/3183440.3195012,2018,ACONA: active online model adaptation for predicting continuous integration build failures
+SC01915,doi (other database),10.1007/978-3-030-58802-1_25,10.1007/978-3-030-58802-1_25,2020,Software Defect Prediction on Unlabelled Datasets: A Comparative Study
+SC02127,doi (other database),10.1007/978-3-030-04212-7_24,10.1007/978-3-030-04212-7_24,2018,Cross-Project Issue Classification Based on Ensemble Modeling in a Social Coding World
+SC02021,doi (other database),10.1016/j.cl.2016.10.001,10.1016/j.cl.2016.10.001,2017,Empirical analysis of search based algorithms to identify change prone classes of open source software
+SC01867,doi (other database),10.1007/s11219-019-09460-7,10.1007/s11219-019-09460-7,2020,An empirical study of factors affecting cross-project aging-related bug prediction with TLAP
+SC01610,doi (other database),10.1007/978-3-030-77857-6_12,10.1007/978-3-030-77857-6_12,2021,Formal Methods in Human-Computer Interaction and Adaptive Instructional Systems
+SC02052,doi (other database),10.1007/s10515-016-0200-3,10.1007/s10515-016-0200-3,2017,An Architecture based on interactive optimization and machine learning applied to the next release problem
+SC02076,doi (other database),10.1145/2989238.2989244,10.1145/2989238.2989244,2016,FourD: do developers discuss design? revisited
+SC01883,doi (other database),10.1016/j.infsof.2019.106214,10.1016/j.infsof.2019.106214,2020,A systematic literature review of machine learning techniques for software maintainability prediction
+SC01411,doi (other database),10.1007/s10772-021-09876-2,10.1007/s10772-021-09876-2,2022,Automatic speaker verification systems and spoof detection techniques: review and analysis
+SC02056,doi (other database),10.1145/3143434.3143456,10.1145/3143434.3143456,2017,Investigating heterogeneous ensembles with filter feature selection for software effort estimation
+SC02138,doi (other database),10.1145/3178212.3178221,10.1145/3178212.3178221,2017,Empirical Study on Software Bug Prediction
+SC01542,doi (other database),10.1007/s10664-020-09834-7,10.1007/s10664-020-09834-7,2020,Standing on shoulders or feet? An extended study on the usage of the MSR data papers
+SC02086,doi (other database),10.1016/j.jss.2017.07.012,10.1016/j.jss.2017.07.012,2017,Cross-validation based K nearest neighbor imputation for software quality datasets
+SC01002,doi (other database),10.1016/j.infsof.2021.106756,10.1016/j.infsof.2021.106756,2022,Early prediction for merged vs abandoned code changes in modern code reviews
+SC01985,doi (other database),10.1007/s10515-016-0203-0,10.1007/s10515-016-0203-0,2017,An exploratory study for software change prediction in object-oriented systems using hybridized techniques
+SC01991,doi (other database),10.1007/s11334-016-0285-7,10.1007/s11334-016-0285-7,2017,Source code size prediction using use case metrics: an empirical comparison with use case points
+SC01751,doi (other database),10.1145/3383219.3383264,10.1145/3383219.3383264,2020,MLCQ: Industry-Relevant Code Smell Data Set
