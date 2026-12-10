@@ -50,7 +50,7 @@ as ACM), no rows without an abstract, 36 screened. Prompt hash `fc41d7ee41dd`. N
 - The three models agree on 34 of 36 papers (2-to-1 votes: IE00005, IE00030); the 4 includes are unanimous.
 - Per model: gpt-oss-120b 5 include, Gemma-4-31B 5, Qwen3.8-27B 4.
 
-## Scopus (2026-12-10, H200 GPU 1, about 5.5 hours)
+## Scopus (2026-12-10, H200 GPU 1, about 5 h 45 min)
 
 2,186 rows exported, 40 exact duplicates within Scopus, 1 without an abstract (SC01203, an editorial), 2,145
 screened. Scopus is the first database, so nothing was dropped against other databases. Prompt hash
