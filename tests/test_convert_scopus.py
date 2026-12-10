@@ -26,8 +26,8 @@ def test_drops_exact_duplicates_and_keeps_proceedings_with_different_abstracts(t
 
     assert (read, written) == (5, 3)
     assert [r["paper_id"] for r in _rows(out)] == ["SC00001", "SC00002", "SC00003"]
-    assert [(r["eid"], r["document_type"]) for r in _rows(meta)][0] == ("e1", "Article")
-    assert [(r["duplicate_of"], r["matched_on"], r["eid"]) for r in _rows(dups)] == [
+    assert [(r["source_id"], r["document_type"]) for r in _rows(meta)][0] == ("e1", "Article")
+    assert [(r["duplicate_of"], r["matched_on"], r["source_id"]) for r in _rows(dups)] == [
         ("SC00001", "doi", "e2"),
         ("SC00001", "title+abstract", "e3"),
     ]
