@@ -49,3 +49,26 @@ as ACM), no rows without an abstract, 36 screened. Prompt hash `fc41d7ee41dd`. N
 
 - The three models agree on 34 of 36 papers (2-to-1 votes: IE00005, IE00030); the 4 includes are unanimous.
 - Per model: gpt-oss-120b 5 include, Gemma-4-31B 5, Qwen3.8-27B 4.
+
+## Scopus (2026-12-10, H200 GPU 1, about 5.5 hours)
+
+2,186 rows exported, 40 exact duplicates within Scopus, 1 without an abstract (SC01203, an editorial), 2,145
+screened. Scopus is the first database, so nothing was dropped against other databases. Prompt hash
+`fc41d7ee41dd`. No LLM errors, no invalid rule IDs. The run started before SC01203 was moved to
+`no_abstract.csv`, so the models also voted on it (2,146 rows per model); its votes are ignored and its final
+reason is "no abstract (not screened)".
+
+| | Count |
+|---|---|
+| Not screened, no abstract | 1 |
+| EC9 by document type (106 book chapters, 39 books) | 145 |
+| Model consensus: include | 365 |
+| Model consensus: exclude | 1,634 (papers where an excluding model cited: EC1 1,561, EC7 888, EC5 463, EC9 294, EC6 292, EC8 22) |
+| Model consensus: manual review | 1 (SC01236: gpt-oss manual review, Gemma include, Qwen exclude) |
+| **Final: include / exclude / manual review** | **365 / 1,780 / 1** |
+
+- The three models agree on 1,775 of the 2,000 papers decided by consensus; 225 are split votes.
+- Per model on the 2,145 screened papers: gpt-oss-120b 390 include (4 manual review), Gemma-4-31B 417,
+  Qwen3.8-27B 311.
+- EC9 by document type overrode 5 book or book-chapter papers the models would have included.
+- Included by document type: 245 conference papers, 113 articles, 7 reviews.
