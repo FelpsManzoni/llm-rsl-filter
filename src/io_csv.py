@@ -199,30 +199,14 @@ def read_model_results(path: Path) -> list[ModelDecision]:
     return list(by_id.values())
 
 
-def write_final_results(path: Path, rows: list[FinalDecision]) -> None:
+def write_final_results(path: Path, rows: list[FinalDecision], model_count: int) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    model_fields = [f"model_{index}_decision" for index in range(1, model_count + 1)]
     with path.open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(
-            csv_file,
-            fieldnames=[
-                "paper_id",
-                "title",
-                "model_1_decision",
-                "model_2_decision",
-                "final_decision",
-            ],
-        )
-        writer.writeheader()
+        writer = csv.writer(csv_file)
+        writer.writerow(["paper_id", "title", *model_fields, "final_decision"])
         for row in rows:
-            writer.writerow(
-                {
-                    "paper_id": row.paper_id,
-                    "title": row.title,
-                    "model_1_decision": row.model_1_decision,
-                    "model_2_decision": row.model_2_decision,
-                    "final_decision": row.final_decision,
-                }
-            )
+            writer.writerow([row.paper_id, row.title, *row.model_decisions, row.final_decision])
 
 
 def _split_csv_list(raw_value: str) -> list[str]:

@@ -121,7 +121,7 @@ def _write_final_results(
 ) -> None:
     final_rows = build_final_decisions(model_1_rows, model_2_rows)
     final_path = output_dir / "results_final.csv"
-    write_final_results(final_path, final_rows)
+    write_final_results(final_path, final_rows, model_count=2)
 
 
 def _check_variant_marker(output_dir: Path, variant: str, resume: bool) -> None:

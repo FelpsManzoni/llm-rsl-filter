@@ -3,41 +3,32 @@ from __future__ import annotations
 from .models import Decision, FinalDecision, ModelDecision
 
 
-def combine_decisions(decision_a: Decision, decision_b: Decision) -> Decision:
-    if "exclude" in {decision_a, decision_b}:
+def combine_decisions(*decisions: Decision) -> Decision:
+    if 2 * decisions.count("exclude") >= len(decisions):
         return "exclude"
-    if "manual review" in {decision_a, decision_b}:
-        return "manual review"
-    return "include"
+    if 2 * decisions.count("include") > len(decisions):
+        return "include"
+    return "manual review"
 
 
 def build_final_decisions(
-    model_1_rows: list[ModelDecision],
-    model_2_rows: list[ModelDecision],
+    *model_rows: list[ModelDecision],
 ) -> list[FinalDecision]:
-    by_id_1 = {row.paper_id: row for row in model_1_rows}
-    by_id_2 = {row.paper_id: row for row in model_2_rows}
-
-    all_ids = sorted(set(by_id_1) | set(by_id_2))
+    by_model = [{row.paper_id: row for row in rows} for rows in model_rows]
+    all_ids = sorted({paper_id for rows in by_model for paper_id in rows})
     final_rows: list[FinalDecision] = []
 
     for paper_id in all_ids:
-        row_1 = by_id_1.get(paper_id)
-        row_2 = by_id_2.get(paper_id)
-
-        decision_1: Decision = row_1.decision if row_1 else "manual review"
-        decision_2: Decision = row_2.decision if row_2 else "manual review"
-        final_decision = combine_decisions(decision_1, decision_2)
-
-        title = row_1.title if row_1 else (row_2.title if row_2 else "")
+        rows = [by_id.get(paper_id) for by_id in by_model]
+        decisions: list[Decision] = [row.decision if row else "manual review" for row in rows]
+        title = next(row.title for row in rows if row is not None)
 
         final_rows.append(
             FinalDecision(
                 paper_id=paper_id,
                 title=title,
-                model_1_decision=decision_1,
-                model_2_decision=decision_2,
-                final_decision=final_decision,
+                model_decisions=decisions,
+                final_decision=combine_decisions(*decisions),
             )
         )
 
