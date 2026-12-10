@@ -1,0 +1,31 @@
+paper_id,title,model_1_decision,model_2_decision,final_decision
+S0071,"Mobile Application Security: A Case Study of Bank of Ayudhya PCL. (KMA), Thailand",exclude,exclude,exclude
+S0112,CodeSense: A Static Analysis Tool for Detecting Code Smells,exclude,exclude,exclude
+S0136,Detection of Vulnerabilities in AI-Generated Java Code using Random Forest Algorithm,include,include,include
+S0189,AI for Decision Intelligence in Critical Systems,exclude,exclude,exclude
+S0238,A Framework for Evaluating GenAI Adoption and Use in Software Engineering,include,include,include
+S0323,Case Studies Within Smart and Secure Software Development,exclude,exclude,exclude
+S0382,Applying generative artificial intelligence for vulnerability fixing in a proprietary software ecosystem,exclude,exclude,exclude
+S0395,Articulating machine and deep learning models for next-generation software development,exclude,exclude,exclude
+S0406,Predicting Post-release Defects with Knowledge Units (KUs) of Programming Languages: An Empirical Study,exclude,exclude,exclude
+S0409,"An empirical evaluation of the effectiveness of various ML, DL, and CodeBERT models to enhance the quality of software with the application of AST and Embedding techniques",include,exclude,exclude
+S0463,Teachers' and Students' Perceptions of Google Gemini Integration in Basic Programming Instruction: A Case Study at SMKN 7 Tangerang Regency,exclude,exclude,exclude
+S0465,"Brief State of the Art on Human-AI in Software Engineering: Impact, Ethical Challenges, and Academic Evolution",exclude,exclude,exclude
+S0486,Incorporating Technical Interview Training into an HBCU Pre-Freshman Programming Bootcamp,exclude,exclude,exclude
+S0571,Detecting and resolving feature envy through automated machine learning and move method refactoring,exclude,exclude,exclude
+S0678,One Documentation Does Not Fit All : Case study of TensorFlow Documentation,include,include,include
+S0800,DEFECT SEVERITY CODE PREDICTION BASED ON ENSEMBLE LEARNING; [PRZEWIDYWANIE WAGI DEFEKTU KODU NA PODSTAWIE UCZENIA ZESPOŁOWEGO],include,exclude,exclude
+S0916,Implementing AI Ethics: Making Sense of the Ethical Requirements,include,include,include
+S0964,Replay-Based Continual Learning for Test Case Prioritization,include,include,include
+S1138,Enhancing Software Reliability and Fault Detection Using Hybrid Brainstorm Optimization-Based LSTM Model,include,exclude,exclude
+S1152,Machine Learning Fundamentals,exclude,exclude,exclude
+S1206,A Novel Conceptual Chatbot Architecture for the Sinhala Language - A Case Study on Food Ordering Scenario,include,include,include
+S1230,Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective,include,include,include
+S1245,Development of artificial intelligence systems in terms of people-process-data-technology (2PDT),include,include,include
+S1264,'If security is required': Engineering and Security Practices for Machine Learning-based IoT Devices,include,include,include
+S1296,Challenges in Machine Learning Application Development: An Industrial Experience Report,include,include,include
+S1318,Survey on test generation using machine learning technique,include,exclude,exclude
+S1442,ABET Cybersecurity Continual Course Improvements for Secure Software Development,exclude,exclude,exclude
+S1484,Aspect-based sentiment analysis of reviews in the domain of higher education,exclude,exclude,exclude
+S1490,"Towards formal methods and software engineering for deep learning: Security, safety and productivity for dl systems development",include,include,include
+S1707,Source code size prediction using use case metrics: an empirical comparison with use case points,exclude,exclude,exclude

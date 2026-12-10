@@ -1,12 +1,16 @@
 # Kappa pilot dataset (30 papers)
 
-Manual screening pilot used to compare the human reviewer (Felipe Sonntag Manzoni, "Reviewer 3")
-against the automated dual-LLM filter 1 run of this repo.
+Manual screening pilot (Cohen's kappa) by three reviewers - two supervisors ("Reviewer 1", "Reviewer 2")
+and Felipe Sonntag Manzoni ("Reviewer 3") - to check that the
+inclusion/exclusion criteria hold for the SLR questions, then used to tune the automated filter 1 of this repo.
+The reviewers' 2-of-3 majority equals Manzoni's labels on all 30 papers. Score runs with
+`python3 scripts/score_pilot.py` (see `results/evaluations/2026-12-10_reviewers-and-consensus.md`).
 
 | File | Purpose |
 | --- | --- |
 | `papers.csv` | Pipeline input (`paper_id,title,abstract,keywords`). `paper_id` is the pilot `Study_ID` (S0071 ... S1707). |
 | `human_reviewer_manzoni.csv` | Human labels: `decision` (Include/Exclude), `inclusion_codes`, `exclusion_codes` (`;`-separated, no trailing dot), `notes`. Joins to pipeline output on `paper_id`. |
+| `human_reviewer_1.csv`, `human_reviewer_2.csv` | Supervisors' labels (Reviewer 1, Reviewer 2), same columns (converted from their screening sheets; notes kept verbatim). |
 | `pilot_metadata.csv` | Provenance per paper: Scopus EID, DOI, year, document type, language, source title. |
 
 Provenance: titles/abstracts/keywords were taken from the Scopus export `export_Sep_18-2026.csv`

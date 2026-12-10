@@ -1,18 +1,17 @@
 # llm-rsl-filter
 
-Dual-LLM pre-evaluation pipeline for SLR papers.
+LLM pre-evaluation pipeline for SLR papers.
 
 This repository now supports an all-in-one Docker workflow where the same container:
 - Hosts local vLLM for one model at a time.
-- Runs model 1 evaluation round.
-- Restarts local vLLM for model 2 evaluation round.
+- Runs model 1, then model 2, then the optional model 3, restarting vLLM between rounds.
 - Produces per-model outputs and final consensus output.
 
 The pipeline:
 - Reads papers from CSV (paper id, title, abstract, keywords)
-- Evaluates papers in batches of 20 with two models in sequential rounds (never simultaneously)
+- Evaluates papers in batches of 20 by default, one model at a time
 - Writes one CSV per model with per-paper decision and matched rule IDs
-- Writes a final consensus CSV applying your precedence rules
+- Writes a final consensus CSV using model votes
 
 ## Decision Rules
 
@@ -22,10 +21,10 @@ Per model decision:
 - Else if inclusion rules are matched: `include`
 - Else: `manual review`
 
-Final consensus decision:
-- If any model is `exclude`: `exclude`
-- Else if any model is `manual review`: `manual review`
-- Else: `include`
+The final decision is `exclude` if at least half of the models vote to exclude.
+Otherwise it is `include` if more than half vote to include, or `manual review`.
+A paper missing from a model's CSV counts as `manual review` for that model.
+Three models therefore require two votes for an inclusion or exclusion.
 
 ## Input Formats
 
@@ -95,6 +94,7 @@ Example:
 Generated in `--output-dir`:
 - `results_model_1.csv`
 - `results_model_2.csv`
+- `results_model_3.csv` when `MODEL_3` is set
 - `results_final.csv`
 
 Per-model CSV includes:
@@ -109,6 +109,7 @@ Final CSV includes:
 - `title`
 - `model_1_decision`
 - `model_2_decision`
+- `model_3_decision` when three models are used
 - `final_decision`
 
 ## Local Run
@@ -151,6 +152,9 @@ Useful flags:
 - `--dry-run`: validate inputs and planned batches without model calls
 - `--resume`: continue from existing per-model CSV files
 - `--max-papers N`: run only first N papers
+- `--model-3` or `MODEL_3` enables a third model. Set both `MODEL_2` and `MODEL_3` for a three-model run.
+- `--run-mode full|model1|model2|model3|merge-only` runs the whole pipeline by default or selects one round or the merge. With `MODEL_3` set, `merge-only` requires `results_model_3.csv`.
+- Leave `MODEL_2` and `MODEL_3` empty to run only model 1 and skip the merge.
 
 ## Docker / RunPod
 
@@ -211,7 +215,7 @@ Expected local model paths:
 - `./models/Qwen__Qwen2.5-14B-Instruct`
 - `./models/mistralai__Mistral-Nemo-Instruct-2407`
 
-To use a custom local model directory, set `MODEL_1_PATH` or `MODEL_2_PATH`
+To use a custom local model directory, set `MODEL_1_PATH`, `MODEL_2_PATH`, or `MODEL_3_PATH`
 to the mounted container path, for example `/models/my-model`.
 
 Optional bootstrap without creating .env first:
@@ -223,6 +227,18 @@ ENV_FILE=.env.example docker compose run --rm llm-rsl-filter
 
 This avoids passing build args, volume mounts, and working directory flags manually.
 
+Use `ENV_FILE=configs/kappa_pilot.env` for the 30-paper pilot or
+`ENV_FILE=configs/full_run.env` for the full corpus. Use the same env file for prefetch and evaluation.
+For build-time prefetch, also pass the file to `docker compose --env-file` so Compose can resolve the build arguments.
+
+For each Docker round, a non-empty override replaces the corresponding global setting. Set `N` to `1`, `2`, or `3`.
+
+| Round override | Global setting |
+| --- | --- |
+| `MODEL_N_VLLM_EXTRA_ARGS` | `VLLM_EXTRA_ARGS` (space-separated vLLM flags) |
+| `MODEL_N_LLM_EXTRA_BODY` | `LLM_EXTRA_BODY` (JSON request options) |
+| `MODEL_N_TIMEOUT_SECONDS` | `LLM_TIMEOUT_SECONDS` (per-request timeout, default 90) |
+
 Direct Docker (still supported):
 
 Build image:
@@ -233,7 +249,8 @@ docker build -t llm-rsl-filter:latest .
 
 Optional build args:
 - HF_TOKEN: Hugging Face token for private/gated model repos.
-- MODEL_1_FALLBACK, MODEL_2_FALLBACK: optional lower-memory fallback models used when VLLM_PRECISION_POLICY=auto.
+- `MODEL_3` adds an optional third model to build-time prefetch.
+- `MODEL_1_FALLBACK`, `MODEL_2_FALLBACK`, and `MODEL_3_FALLBACK` add optional fallback models to build-time prefetch.
 - PRELOAD_MODELS=false: skip model prefetch at build time.
 
 The image prepares /work, /work/data, /work/output, and /models-cache.
@@ -253,26 +270,12 @@ docker run --rm \
 	llm-rsl-filter:latest
 ```
 
-Inside the container execution, the entrypoint performs:
-1. Start local vLLM for MODEL_1.
-2. Run model 1 evaluation round.
-3. Stop local vLLM.
-4. Start local vLLM for MODEL_2.
-5. Run model 2 evaluation round.
-6. Merge outputs into results_final.csv.
-
-Outputs:
-- output/results_model_1.csv
-- output/results_model_2.csv
-- output/results_final.csv
-
 For RunPod pods, clone repo, build image, and run this same command in the pod.
 
 ### Notes About GPU Fit and Fallback
 
-If MODEL_1 or MODEL_2 fail to start due to memory pressure and VLLM_PRECISION_POLICY=auto, the container tries MODEL_1_FALLBACK and MODEL_2_FALLBACK with VLLM_FALLBACK_QUANTIZATION.
-
-Set fallback models in .env if you want automatic recovery behavior.
+If a model fails to start and `VLLM_PRECISION_POLICY=auto`, the container tries that round's `MODEL_N_FALLBACK` with
+`VLLM_FALLBACK_QUANTIZATION`. Use `MODEL_N_FALLBACK_PATH` to provide a custom local directory for the fallback.
 
 ## Tests
 

@@ -24,6 +24,9 @@ INFERENCE_FILE_PATTERNS = [
     "merges.txt",
     "added_tokens.json",
     "chat_template.jinja",
+    "preprocessor_config.json",
+    "processor_config.json",
+    "video_preprocessor_config.json",
 ]
 
 UNSAFE_OR_UNUSED_WEIGHT_PATTERNS = [
@@ -35,6 +38,9 @@ UNSAFE_OR_UNUSED_WEIGHT_PATTERNS = [
     "*.msgpack",
     "*.onnx",
     "*.gguf",
+    # duplicate weight formats in subfolders vLLM never reads (e.g. gpt-oss original/ and metal/)
+    "original/*",
+    "metal/*",
     "pytorch_model*",
     "tf_model*",
     "flax_model*",
@@ -42,7 +48,10 @@ UNSAFE_OR_UNUSED_WEIGHT_PATTERNS = [
 
 
 def _collect_models() -> list[str]:
-    model_vars = ["MODEL_1", "MODEL_2", "MODEL_1_FALLBACK", "MODEL_2_FALLBACK"]
+    model_vars = [
+        "MODEL_1", "MODEL_2", "MODEL_3",
+        "MODEL_1_FALLBACK", "MODEL_2_FALLBACK", "MODEL_3_FALLBACK",
+    ]
     models: list[str] = []
     for var in model_vars:
         value = (os.getenv(var) or "").strip()

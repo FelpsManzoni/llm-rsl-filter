@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 from pathlib import Path
 
 from .config import parse_args
@@ -15,6 +16,7 @@ from .io_csv import (
 )
 from .llm_client import LLMClient, LLMClientConfig
 from .models import ModelDecision, Paper
+from .prompts import build_user_prompt, examples_block, prompt_variant, system_prompt, worked_examples
 
 
 def _result_path(output_dir: Path, model_index: int) -> Path:
@@ -26,20 +28,40 @@ def main() -> None:
 
     config.output_dir.mkdir(parents=True, exist_ok=True)
 
-    model_1_path = _result_path(config.output_dir, 1)
-    model_2_path = _result_path(config.output_dir, 2)
+    model_names = (config.model_1, config.model_2, config.model_3)
+    model_count = 3 if config.model_3 else 2
 
     if config.run_mode == "merge-only":
-        model_1_rows = read_model_results(model_1_path)
-        model_2_rows = read_model_results(model_2_path)
-        _write_final_results(config.output_dir, model_1_rows, model_2_rows)
-        print(f"Model 1 CSV: {model_1_path}")
-        print(f"Model 2 CSV: {model_2_path}")
-        print(f"Final CSV: {config.output_dir / 'results_final.csv'}")
+        paths = [_result_path(config.output_dir, index) for index in range(1, model_count + 1)]
+        missing = [str(path) for path in paths if not path.is_file()]
+        if missing:  # a whole absent round would silently turn into manual-review votes
+            raise SystemExit(f"Cannot merge results. Model CSV not found: {', '.join(missing)}")
+        model_rows = [read_model_results(path) for path in paths]
+        for index, (path, rows) in enumerate(zip(paths, model_rows), start=1):
+            print(f"Model {index} CSV: {path} ({len(rows)} papers)")
+        if len({len(rows) for rows in model_rows}) > 1:
+            print("WARNING: the model CSVs cover different numbers of papers; a missing paper counts as manual review.")
+        _write_final_results(config.output_dir, *model_rows)
         return
 
+    if config.run_mode == "full" and not config.model_2:
+        model_count = 1
+    model_rounds = [
+        (index, name)
+        for index, name in enumerate(model_names[:model_count], start=1)
+        if config.run_mode in {"full", f"model{index}"}
+    ]
+
+    variant = prompt_variant()  # fail fast on a bad PROMPT_VARIANT, before touching checkpoints
     papers = load_papers(config.input_csv, max_papers=config.max_papers)
     rules = load_rules(config.rules_json)
+    examples = worked_examples(rules)  # loaded and validated once; every model round gets the same rows
+    if examples:  # marker carries a hash of the rendered examples, so an edited CSV can't be mixed on resume
+        digest = hashlib.sha256(examples_block(examples, variant).encode()).hexdigest()[:12]
+        variant += f"+examples({len(examples)},{digest})"
+    # The marker also carries a hash of the prompt template and rules, so a resume after editing either is refused.
+    template = system_prompt(variant.split("+")[0]) + build_user_prompt(Paper("", "", "", ""), rules, variant.split("+")[0])
+    variant += f"+prompt({hashlib.sha256(template.encode()).hexdigest()[:12]})"
 
     batches = (len(papers) + max(1, config.batch_size) - 1) // max(1, config.batch_size)
 
@@ -48,12 +70,16 @@ def main() -> None:
     print(f"- Rules: {len(rules)}")
     print(f"- Batch size: {max(1, config.batch_size)}")
     print(f"- Total batches/model: {batches}")
-    print("- Execution mode: sequential (model 1 round, then model 2 round)")
+    print("- Execution mode: sequential")
+    print("- Model rounds: " + ", ".join(f"model {index}" for index, _ in model_rounds))
     print(f"- Run mode: {config.run_mode}")
+    print(f"- Prompt variant: {variant}")
 
     if config.dry_run:
         print("Dry run completed. No model calls were made.")
         return
+
+    _check_variant_marker(config.output_dir, variant, config.resume)
 
     client = LLMClient(
         LLMClientConfig(
@@ -64,52 +90,46 @@ def main() -> None:
         )
     )
 
-    model_1_rows: list[ModelDecision] | None = None
-    model_2_rows: list[ModelDecision] | None = None
-
-    if config.run_mode in {"full", "model1"}:
-        print("Starting round 1/2 with model 1.")
-        model_1_rows = _run_one_model(
-            model_name=config.model_1,
+    model_rows = []
+    for index, name in model_rounds:
+        output_path = _result_path(config.output_dir, index)
+        print(f"Starting round for model {index}.")
+        rows = _run_one_model(
+            model_name=name,
             papers=papers,
             rules=rules,
             client=client,
-            output_path=model_1_path,
+            output_path=output_path,
             resume=config.resume,
             batch_size=config.batch_size,
+            examples=examples,
         )
+        model_rows.append(rows)
+        print(f"Model {index} CSV: {output_path}")
 
-    if config.run_mode in {"full", "model2"}:
-        print("Starting round 2/2 with model 2.")
-        model_2_rows = _run_one_model(
-            model_name=config.model_2,
-            papers=papers,
-            rules=rules,
-            client=client,
-            output_path=model_2_path,
-            resume=config.resume,
-            batch_size=config.batch_size,
-        )
-
-    if config.run_mode == "full":
-        model_1_rows = model_1_rows if model_1_rows is not None else read_model_results(model_1_path)
-        model_2_rows = model_2_rows if model_2_rows is not None else read_model_results(model_2_path)
-        _write_final_results(config.output_dir, model_1_rows, model_2_rows)
-
-    print(f"Model 1 CSV: {model_1_path}")
-    print(f"Model 2 CSV: {model_2_path}")
-    if config.run_mode in {"full", "merge-only"}:
-        print(f"Final CSV: {config.output_dir / 'results_final.csv'}")
+    if len(model_rows) > 1:
+        _write_final_results(config.output_dir, *model_rows)
 
 
 def _write_final_results(
     output_dir: Path,
-    model_1_rows: list[ModelDecision],
-    model_2_rows: list[ModelDecision],
+    *model_rows: list[ModelDecision],
 ) -> None:
-    final_rows = build_final_decisions(model_1_rows, model_2_rows)
+    final_rows = build_final_decisions(*model_rows)
     final_path = output_dir / "results_final.csv"
-    write_final_results(final_path, final_rows)
+    write_final_results(final_path, final_rows, model_count=len(model_rows))
+    print(f"Final CSV: {final_path}")
+
+
+def _check_variant_marker(output_dir: Path, variant: str, resume: bool) -> None:
+    """Keep one prompt variant per output dir: a resume must not mix rows from different variants."""
+    marker = output_dir / "prompt_variant.txt"
+    previous = marker.read_text(encoding="utf-8").strip() if marker.exists() else None
+    if resume and previous is not None and previous != variant:
+        raise SystemExit(
+            f"{output_dir} holds results from PROMPT_VARIANT={previous}; refusing to resume with {variant}."
+        )
+    marker.write_text(variant + "\n", encoding="utf-8")
 
 
 def _run_one_model(
@@ -120,6 +140,7 @@ def _run_one_model(
     output_path: Path,
     resume: bool,
     batch_size: int,
+    examples: list[dict] | None = None,
 ) -> list[ModelDecision]:
     existing_rows = read_model_results(output_path) if resume else []
 
@@ -148,6 +169,7 @@ def _run_one_model(
             model_name=model_name,
             batch_size=batch_size,
             on_batch_complete=lambda rows: append_model_results(output_path, rows),
+            examples=examples,
         )
 
     merged = _merge_rows(good_rows, new_rows)

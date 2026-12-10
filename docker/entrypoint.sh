@@ -3,14 +3,18 @@ set -euo pipefail
 
 MODEL_1="${MODEL_1:-}"
 MODEL_2="${MODEL_2:-}"
+MODEL_3="${MODEL_3:-}"
 MODEL_1_FALLBACK="${MODEL_1_FALLBACK:-}"
 MODEL_2_FALLBACK="${MODEL_2_FALLBACK:-}"
+MODEL_3_FALLBACK="${MODEL_3_FALLBACK:-}"
 MODEL_CACHE_DIR="${MODEL_CACHE_DIR:-/models-cache}"
 MODEL_STORE_DIR="${MODEL_STORE_DIR:-/models}"
 MODEL_1_PATH="${MODEL_1_PATH:-}"
 MODEL_2_PATH="${MODEL_2_PATH:-}"
+MODEL_3_PATH="${MODEL_3_PATH:-}"
 MODEL_1_FALLBACK_PATH="${MODEL_1_FALLBACK_PATH:-}"
 MODEL_2_FALLBACK_PATH="${MODEL_2_FALLBACK_PATH:-}"
+MODEL_3_FALLBACK_PATH="${MODEL_3_FALLBACK_PATH:-}"
 LOCAL_ONLY="${LOCAL_ONLY:-true}"
 CONTAINER_TASK="${CONTAINER_TASK:-evaluate}"
 VLLM_HOST="${VLLM_HOST:-0.0.0.0}"
@@ -44,8 +48,8 @@ if [[ -z "${OPENAI_API_KEY:-}" ]]; then
   export OPENAI_API_KEY="dummy"
 fi
 
-if [[ -z "${MODEL_1}" || -z "${MODEL_2}" ]]; then
-  echo "MODEL_1 and MODEL_2 must be set." >&2
+if [[ -z "${MODEL_1}" ]]; then
+  echo "MODEL_1 must be set (MODEL_2 may be empty for a single-model run)." >&2
   exit 1
 fi
 
@@ -65,6 +69,11 @@ fi
 
 if [[ "${CONTAINER_TASK}" != "evaluate" ]]; then
   echo "Unsupported CONTAINER_TASK=${CONTAINER_TASK}. Expected 'evaluate' or 'prefetch'." >&2
+  exit 1
+fi
+
+if [[ -n "${MODEL_3}" && -z "${MODEL_2}" ]]; then
+  echo "A full run with MODEL_3 also requires MODEL_2." >&2
   exit 1
 fi
 
@@ -190,6 +199,7 @@ start_vllm() {
   local model_id="$1"
   local quantization="$2"
   local model_path="$3"
+  local extra_args="$4"
   local serve_target="${model_id}"
 
   if [[ "${LOCAL_ONLY}" == "true" ]]; then
@@ -210,6 +220,12 @@ start_vllm() {
 
   if [[ -n "${quantization}" ]]; then
     cmd+=(--quantization "${quantization}")
+  fi
+
+  # Extra vLLM flags, e.g. VLLM_EXTRA_ARGS="--reasoning-parser qwen3" (word-split on purpose).
+  if [[ -n "${extra_args}" ]]; then
+    # shellcheck disable=SC2206
+    cmd+=(${extra_args})
   fi
 
   section "Start vLLM"
@@ -245,40 +261,41 @@ start_vllm() {
 }
 
 run_model_round() {
-  local run_mode="$1"
+  local model_index="$1"
+  local run_mode="model${model_index}"
   local primary_model="$2"
   local fallback_model="$3"
   local primary_model_path="$4"
   local fallback_model_path="$5"
   local active_model="${primary_model}"
   local active_model_path
-  local model_arg_name
+  local extra_args_var="MODEL_${model_index}_VLLM_EXTRA_ARGS"
+  local extra_body_var="MODEL_${model_index}_LLM_EXTRA_BODY"
+  local timeout_var="MODEL_${model_index}_TIMEOUT_SECONDS"
+  local extra_args="${!extra_args_var:-${VLLM_EXTRA_ARGS:-}}"
 
   active_model_path="$(resolve_model_path "${primary_model}" "${primary_model_path}")"
   section "Run ${run_mode}"
   log "Primary model: ${primary_model}"
   log "Resolved local path: ${active_model_path}"
 
-  if ! start_vllm "${primary_model}" "" "${active_model_path}"; then
+  if ! start_vllm "${primary_model}" "" "${active_model_path}" "${extra_args}"; then
     if [[ "${VLLM_PRECISION_POLICY}" == "auto" ]] && [[ -n "${fallback_model}" ]]; then
       log "Retrying with fallback model ${fallback_model} and quantization ${VLLM_FALLBACK_QUANTIZATION}."
       active_model="${fallback_model}"
       active_model_path="$(resolve_model_path "${fallback_model}" "${fallback_model_path}")"
-      start_vllm "${fallback_model}" "${VLLM_FALLBACK_QUANTIZATION}" "${active_model_path}"
+      start_vllm "${fallback_model}" "${VLLM_FALLBACK_QUANTIZATION}" "${active_model_path}" "${extra_args}"
     else
       echo "No fallback configured for model ${primary_model}; aborting." >&2
       return 1
     fi
   fi
 
-  if [[ "${run_mode}" == "model1" ]]; then
-    model_arg_name="--model-1"
-  else
-    model_arg_name="--model-2"
-  fi
-
   log "Starting paper evaluation for ${run_mode} with active model ${active_model}."
-  VLLM_BASE_URL="${VLLM_BASE_URL}" python3 -m src.main --run-mode "${run_mode}" "${model_arg_name}" "${active_model}" ${RESUME_FLAG}
+  VLLM_BASE_URL="${VLLM_BASE_URL}" \
+    LLM_EXTRA_BODY="${!extra_body_var:-${LLM_EXTRA_BODY:-}}" \
+    LLM_TIMEOUT_SECONDS="${!timeout_var:-${LLM_TIMEOUT_SECONDS-90}}" \
+    python3 -m src.main --run-mode "${run_mode}" "--model-${model_index}" "${active_model}" ${RESUME_FLAG}
   log "Paper evaluation completed for ${run_mode}."
   stop_vllm
 }
@@ -290,9 +307,17 @@ log "Input CSV: ${INPUT_CSV}"
 log "Rules JSON: ${RULES_JSON}"
 log "Output dir: ${OUTPUT_DIR}"
 log "Batch size: ${BATCH_SIZE:-20}"
-run_model_round "model1" "${MODEL_1}" "${MODEL_1_FALLBACK}" "${MODEL_1_PATH}" "${MODEL_1_FALLBACK_PATH}"
-run_model_round "model2" "${MODEL_2}" "${MODEL_2_FALLBACK}" "${MODEL_2_PATH}" "${MODEL_2_FALLBACK_PATH}"
+run_model_round 1 "${MODEL_1}" "${MODEL_1_FALLBACK}" "${MODEL_1_PATH}" "${MODEL_1_FALLBACK_PATH}"
+if [[ -z "${MODEL_2}" ]]; then
+  # Single-model experiment: no model 2 round and nothing to merge.
+  log "MODEL_2 is empty: single-model run, skipping model 2 and the merge."
+  exit 0
+fi
+run_model_round 2 "${MODEL_2}" "${MODEL_2_FALLBACK}" "${MODEL_2_PATH}" "${MODEL_2_FALLBACK_PATH}"
+if [[ -n "${MODEL_3}" ]]; then
+  run_model_round 3 "${MODEL_3}" "${MODEL_3_FALLBACK}" "${MODEL_3_PATH}" "${MODEL_3_FALLBACK_PATH}"
+fi
 section "Merge Results"
 python3 -m src.main --run-mode merge-only
 
-log "Sequential dual-model pipeline completed successfully."
+log "Sequential evaluation pipeline completed successfully."

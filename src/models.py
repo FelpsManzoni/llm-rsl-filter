@@ -47,6 +47,5 @@ class ModelDecision:
 class FinalDecision:
     paper_id: str
     title: str
-    model_1_decision: Decision
-    model_2_decision: Decision
+    model_decisions: list[Decision]
     final_decision: Decision
