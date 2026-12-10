@@ -1,0 +1,25 @@
+# Scopus corpus (filter 1, full run)
+
+Source: Scopus export of December 2026 (`Scopus_Export_Dec.csv`, 2,186 rows, sha256
+`e60282c3a1676a56444a099df5beccb9991e5ad11e4dab42b94c6711ac2f9488`). The raw export (22 MB, with
+references) is not committed.
+
+Built with:
+
+```bash
+python scripts/convert_scopus_csv.py --input-csv Scopus_Export_Dec.csv \
+  --output-csv data/scopus/papers.csv --metadata-csv data/scopus/metadata.csv \
+  --duplicates-csv data/scopus/duplicates.csv --id-prefix SC
+```
+
+- `papers.csv`: pipeline input, 2,146 papers (`SC00001`...), title + abstract + author keywords only.
+- `metadata.csv`: EID, DOI, year, document type, language and source title for each `paper_id`.
+- `duplicates.csv`: 40 rows dropped as exact duplicates (EC4) of an earlier row, with `duplicate_of`:
+  37 with the same title and abstract (mostly repeated proceedings front-matter, "Conference review")
+  and 3 with the same DOI. The first occurrence is kept: for DOI 10.1007/s10664-019-09769-8 that is the
+  2022 book chapter (SC01056), and the 2020 journal article with the same abstract was dropped.
+- Not removed: 14 groups with the same title but a different abstract (other venue or version, e.g.
+  workshop and conference versions). Every one of them is screened; resolve them when deduplicating
+  across databases.
+
+Duplicates across databases (Scopus vs the others) are not handled here.
