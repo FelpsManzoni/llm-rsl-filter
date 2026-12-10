@@ -45,6 +45,12 @@ FOCUS_BLOCK = (
     "how it is engineered.\n"
     "- AI-algorithm: the paper is about models, algorithms or learning techniques themselves.\n"
     "- other: none of the above.\n"
+    "Testing, verification or validation of AI/ML models is SE-for-AI when the paper presents it as a software "
+    "engineering method or process for developing AI/ML models or systems with embedded AI/ML components; when "
+    "the contribution is only an ML technique (e.g. a new robustness or training algorithm), it is AI-algorithm. "
+    "If unsure between the two, choose SE-for-AI.\n"
+    "Surveys and literature reviews are classified by their topic like any other paper; being a review is not "
+    "a reason to exclude.\n"
     "Decide primary_focus first, then match the rules consistently with it.\n"
 )
 
