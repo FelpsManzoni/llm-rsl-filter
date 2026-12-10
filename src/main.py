@@ -16,7 +16,7 @@ from .io_csv import (
 )
 from .llm_client import LLMClient, LLMClientConfig
 from .models import ModelDecision, Paper
-from .prompts import examples_block, prompt_variant, worked_examples
+from .prompts import build_user_prompt, examples_block, prompt_variant, system_prompt, worked_examples
 
 
 def _result_path(output_dir: Path, model_index: int) -> Path:
@@ -33,11 +33,14 @@ def main() -> None:
 
     if config.run_mode == "merge-only":
         paths = [_result_path(config.output_dir, index) for index in range(1, model_count + 1)]
-        if config.model_3 and not paths[-1].is_file():
-            raise SystemExit(f"Cannot merge results. Model 3 CSV not found: {paths[-1]}")
+        missing = [str(path) for path in paths if not path.is_file()]
+        if missing:  # a whole absent round would silently turn into manual-review votes
+            raise SystemExit(f"Cannot merge results. Model CSV not found: {', '.join(missing)}")
         model_rows = [read_model_results(path) for path in paths]
-        for index, path in enumerate(paths, start=1):
-            print(f"Model {index} CSV: {path}")
+        for index, (path, rows) in enumerate(zip(paths, model_rows), start=1):
+            print(f"Model {index} CSV: {path} ({len(rows)} papers)")
+        if len({len(rows) for rows in model_rows}) > 1:
+            print("WARNING: the model CSVs cover different numbers of papers; a missing paper counts as manual review.")
         _write_final_results(config.output_dir, *model_rows)
         return
 
@@ -56,6 +59,9 @@ def main() -> None:
     if examples:  # marker carries a hash of the rendered examples, so an edited CSV can't be mixed on resume
         digest = hashlib.sha256(examples_block(examples, variant).encode()).hexdigest()[:12]
         variant += f"+examples({len(examples)},{digest})"
+    # The marker also carries a hash of the prompt template and rules, so a resume after editing either is refused.
+    template = system_prompt(variant.split("+")[0]) + build_user_prompt(Paper("", "", "", ""), rules, variant.split("+")[0])
+    variant += f"+prompt({hashlib.sha256(template.encode()).hexdigest()[:12]})"
 
     batches = (len(papers) + max(1, config.batch_size) - 1) // max(1, config.batch_size)
 
