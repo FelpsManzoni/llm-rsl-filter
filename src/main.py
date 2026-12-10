@@ -28,17 +28,26 @@ def main() -> None:
 
     config.output_dir.mkdir(parents=True, exist_ok=True)
 
-    model_1_path = _result_path(config.output_dir, 1)
-    model_2_path = _result_path(config.output_dir, 2)
+    model_names = (config.model_1, config.model_2, config.model_3)
+    model_count = 3 if config.model_3 else 2
 
     if config.run_mode == "merge-only":
-        model_1_rows = read_model_results(model_1_path)
-        model_2_rows = read_model_results(model_2_path)
-        _write_final_results(config.output_dir, model_1_rows, model_2_rows)
-        print(f"Model 1 CSV: {model_1_path}")
-        print(f"Model 2 CSV: {model_2_path}")
-        print(f"Final CSV: {config.output_dir / 'results_final.csv'}")
+        paths = [_result_path(config.output_dir, index) for index in range(1, model_count + 1)]
+        if config.model_3 and not paths[-1].is_file():
+            raise SystemExit(f"Cannot merge results. Model 3 CSV not found: {paths[-1]}")
+        model_rows = [read_model_results(path) for path in paths]
+        for index, path in enumerate(paths, start=1):
+            print(f"Model {index} CSV: {path}")
+        _write_final_results(config.output_dir, *model_rows)
         return
+
+    if config.run_mode == "full" and not config.model_2:
+        model_count = 1
+    model_rounds = [
+        (index, name)
+        for index, name in enumerate(model_names[:model_count], start=1)
+        if config.run_mode in {"full", f"model{index}"}
+    ]
 
     variant = prompt_variant()  # fail fast on a bad PROMPT_VARIANT, before touching checkpoints
     papers = load_papers(config.input_csv, max_papers=config.max_papers)
@@ -55,7 +64,8 @@ def main() -> None:
     print(f"- Rules: {len(rules)}")
     print(f"- Batch size: {max(1, config.batch_size)}")
     print(f"- Total batches/model: {batches}")
-    print("- Execution mode: sequential (model 1 round, then model 2 round)")
+    print("- Execution mode: sequential")
+    print("- Model rounds: " + ", ".join(f"model {index}" for index, _ in model_rounds))
     print(f"- Run mode: {config.run_mode}")
     print(f"- Prompt variant: {variant}")
 
@@ -74,54 +84,35 @@ def main() -> None:
         )
     )
 
-    model_1_rows: list[ModelDecision] | None = None
-    model_2_rows: list[ModelDecision] | None = None
-
-    if config.run_mode in {"full", "model1"}:
-        print("Starting round 1/2 with model 1.")
-        model_1_rows = _run_one_model(
-            model_name=config.model_1,
+    model_rows = []
+    for index, name in model_rounds:
+        output_path = _result_path(config.output_dir, index)
+        print(f"Starting round for model {index}.")
+        rows = _run_one_model(
+            model_name=name,
             papers=papers,
             rules=rules,
             client=client,
-            output_path=model_1_path,
+            output_path=output_path,
             resume=config.resume,
             batch_size=config.batch_size,
             examples=examples,
         )
+        model_rows.append(rows)
+        print(f"Model {index} CSV: {output_path}")
 
-    if config.run_mode in {"full", "model2"}:
-        print("Starting round 2/2 with model 2.")
-        model_2_rows = _run_one_model(
-            model_name=config.model_2,
-            papers=papers,
-            rules=rules,
-            client=client,
-            output_path=model_2_path,
-            resume=config.resume,
-            batch_size=config.batch_size,
-            examples=examples,
-        )
-
-    if config.run_mode == "full":
-        model_1_rows = model_1_rows if model_1_rows is not None else read_model_results(model_1_path)
-        model_2_rows = model_2_rows if model_2_rows is not None else read_model_results(model_2_path)
-        _write_final_results(config.output_dir, model_1_rows, model_2_rows)
-
-    print(f"Model 1 CSV: {model_1_path}")
-    print(f"Model 2 CSV: {model_2_path}")
-    if config.run_mode in {"full", "merge-only"}:
-        print(f"Final CSV: {config.output_dir / 'results_final.csv'}")
+    if len(model_rows) > 1:
+        _write_final_results(config.output_dir, *model_rows)
 
 
 def _write_final_results(
     output_dir: Path,
-    model_1_rows: list[ModelDecision],
-    model_2_rows: list[ModelDecision],
+    *model_rows: list[ModelDecision],
 ) -> None:
-    final_rows = build_final_decisions(model_1_rows, model_2_rows)
+    final_rows = build_final_decisions(*model_rows)
     final_path = output_dir / "results_final.csv"
-    write_final_results(final_path, final_rows, model_count=2)
+    write_final_results(final_path, final_rows, model_count=len(model_rows))
+    print(f"Final CSV: {final_path}")
 
 
 def _check_variant_marker(output_dir: Path, variant: str, resume: bool) -> None:

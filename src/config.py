@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Literal
 
 
-RunMode = Literal["full", "model1", "model2", "merge-only"]
+RunMode = Literal["full", "model1", "model2", "model3", "merge-only"]
 
 
 @dataclass(frozen=True)
@@ -19,6 +19,7 @@ class RunConfig:
     api_key: str | None
     model_1: str
     model_2: str
+    model_3: str
     batch_size: int
     timeout_seconds: float
     max_retries: int
@@ -40,7 +41,7 @@ def parse_args() -> RunConfig:
         raise ValueError("BATCH_SIZE must be an integer.") from exc
 
     parser = argparse.ArgumentParser(
-        description="Dual-LLM pre-evaluation pipeline for SLR papers."
+        description="LLM pre-evaluation pipeline for SLR papers."
     )
     parser.add_argument(
         "--input-csv",
@@ -78,6 +79,11 @@ def parse_args() -> RunConfig:
         help="Second LLM model ID.",
     )
     parser.add_argument(
+        "--model-3",
+        default=os.getenv("MODEL_3", ""),
+        help="Optional third LLM model ID.",
+    )
+    parser.add_argument(
         "--batch-size",
         type=int,
         default=batch_size_default,
@@ -113,19 +119,23 @@ def parse_args() -> RunConfig:
     )
     parser.add_argument(
         "--run-mode",
-        choices=["full", "model1", "model2", "merge-only"],
+        choices=["full", "model1", "model2", "model3", "merge-only"],
         default=os.getenv("RUN_MODE", "full"),
-        help="Pipeline run mode: full, model1, model2, or merge-only.",
+        help="Pipeline run mode: full, model1, model2, model3, or merge-only.",
     )
 
     args = parser.parse_args()
     run_mode: RunMode = args.run_mode
 
-    needs_input_files = run_mode in {"full", "model1", "model2"}
+    needs_input_files = run_mode != "merge-only"
     if needs_input_files and not args.input_csv:
         parser.error("Missing input CSV path. Use --input-csv or set INPUT_CSV.")
     if needs_input_files and not args.rules_json:
         parser.error("Missing rules JSON path. Use --rules-json or set RULES_JSON.")
+    if run_mode == "model3" and not args.model_3:
+        parser.error("Missing third model ID. Use --model-3 or set MODEL_3.")
+    if run_mode == "full" and args.model_3 and not args.model_2:
+        parser.error("A full run with MODEL_3 also requires MODEL_2.")
 
     api_key = os.getenv(args.api_key_env)
 
@@ -137,6 +147,7 @@ def parse_args() -> RunConfig:
         api_key=api_key,
         model_1=args.model_1,
         model_2=args.model_2,
+        model_3=args.model_3,
         batch_size=args.batch_size,
         timeout_seconds=args.timeout_seconds,
         max_retries=args.max_retries,

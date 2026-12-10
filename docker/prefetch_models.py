@@ -48,7 +48,10 @@ UNSAFE_OR_UNUSED_WEIGHT_PATTERNS = [
 
 
 def _collect_models() -> list[str]:
-    model_vars = ["MODEL_1", "MODEL_2", "MODEL_1_FALLBACK", "MODEL_2_FALLBACK"]
+    model_vars = [
+        "MODEL_1", "MODEL_2", "MODEL_3",
+        "MODEL_1_FALLBACK", "MODEL_2_FALLBACK", "MODEL_3_FALLBACK",
+    ]
     models: list[str] = []
     for var in model_vars:
         value = (os.getenv(var) or "").strip()

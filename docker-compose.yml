@@ -6,8 +6,10 @@ services:
         PRELOAD_MODELS: ${PRELOAD_MODELS:-false}
         MODEL_1: ${MODEL_1:-Qwen/Qwen2.5-14B-Instruct}
         MODEL_2: ${MODEL_2:-mistralai/Mistral-Nemo-Instruct-2407}
+        MODEL_3: ${MODEL_3:-}
         MODEL_1_FALLBACK: ${MODEL_1_FALLBACK:-}
         MODEL_2_FALLBACK: ${MODEL_2_FALLBACK:-}
+        MODEL_3_FALLBACK: ${MODEL_3_FALLBACK:-}
         HF_TOKEN: ${HF_TOKEN:-}
     image: llm-rsl-filter:latest
     env_file:
