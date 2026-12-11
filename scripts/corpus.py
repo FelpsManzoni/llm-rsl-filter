@@ -31,8 +31,8 @@ def load_existing(corpus_dirs: list[Path]) -> tuple[dict[str, str], dict[str, li
     for corpus in corpus_dirs:
         with (corpus / "metadata.csv").open(encoding="utf-8", newline="") as handle:
             meta = {row["paper_id"]: row for row in csv.DictReader(handle)}
-        # Papers set aside for having no abstract still count: they were found in that database.
-        for name in ("papers.csv", "no_abstract.csv"):
+        # Records set aside before screening (no abstract, not a publication) still count: they were found there.
+        for name in ("papers.csv", "no_abstract.csv", "not_publication.csv"):
             if not (corpus / name).exists():
                 continue
             with (corpus / name).open(encoding="utf-8", newline="") as handle:

@@ -17,7 +17,7 @@ from pathlib import Path
 
 from scripts.corpus import write_csv
 
-EC9_DOCUMENT_TYPES = {"book", "book chapter", "phdthesis", "mastersthesis", "dissertation"}
+EC9_DOCUMENT_TYPES = {"book", "book chapter", "phdthesis", "mastersthesis", "dissertation", "dissertation/thesis"}
 COLUMNS = ["paper_id", "title", "document_type", "model_1_decision", "model_2_decision",
            "model_3_decision", "consensus_decision", "final_decision", "final_reason"]
 
@@ -32,6 +32,7 @@ def _read(path: Path) -> list[dict[str, str]]:
 def finalize(corpus: Path, run_dir: Path) -> list[dict[str, str]]:
     doc_type = {r["paper_id"]: r.get("document_type", "") for r in _read(corpus / "metadata.csv")}
     no_abstract = {r["paper_id"]: r for r in _read(corpus / "no_abstract.csv")}
+    not_publication = {r["paper_id"]: r for r in _read(corpus / "not_publication.csv")}
     results = {r["paper_id"]: r for r in _read(run_dir / "results_final.csv")}
     screened = [r["paper_id"] for r in _read(corpus / "papers.csv")]
     missing = [p for p in screened if p not in results]
@@ -39,18 +40,20 @@ def finalize(corpus: Path, run_dir: Path) -> list[dict[str, str]]:
         raise SystemExit(f"{len(missing)} screened papers have no result in {run_dir}, e.g. {missing[:3]}")
 
     rows = []
-    for paper_id in sorted(set(screened) | set(no_abstract)):
+    for paper_id in sorted(set(screened) | set(no_abstract) | set(not_publication)):
         res = results.get(paper_id, {})
         dtype = doc_type.get(paper_id, "")
         if paper_id in no_abstract:
             final, reason = "exclude", "no abstract (not screened)"
+        elif paper_id in not_publication:
+            final, reason = "exclude", f"not a publication ({dtype}, not screened)"
         elif dtype.lower() in EC9_DOCUMENT_TYPES:
             final, reason = "exclude", f"EC9 by document type ({dtype})"
         else:
             final, reason = res["final_decision"], "model consensus"
         rows.append({
             "paper_id": paper_id,
-            "title": res.get("title") or no_abstract.get(paper_id, {}).get("title", ""),
+            "title": res.get("title") or (no_abstract.get(paper_id) or not_publication.get(paper_id, {})).get("title", ""),
             "document_type": dtype,
             **{f"model_{n}_decision": res.get(f"model_{n}_decision", "") for n in (1, 2, 3)},
             "consensus_decision": res.get("final_decision", ""),
