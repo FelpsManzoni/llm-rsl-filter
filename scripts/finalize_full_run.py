@@ -17,7 +17,8 @@ from pathlib import Path
 
 from scripts.corpus import write_csv
 
-EC9_DOCUMENT_TYPES = {"book", "book chapter", "phdthesis", "mastersthesis", "dissertation", "dissertation/thesis"}
+EC9_DOCUMENT_TYPES = {"book", "book chapter", "phdthesis", "mastersthesis", "dissertation", "dissertation/thesis",
+                      "chapter", "reference work entry", "living reference work entry", "collection"}
 COLUMNS = ["paper_id", "title", "document_type", "model_1_decision", "model_2_decision",
            "model_3_decision", "consensus_decision", "final_decision", "final_reason"]
 
