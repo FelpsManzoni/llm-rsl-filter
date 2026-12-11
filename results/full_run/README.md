@@ -116,3 +116,29 @@ Prompt hash `fc41d7ee41dd`. No LLM errors, no invalid rule IDs.
 - Included by document type: 48 articles, 7 preprints, 4 proceedings papers, 2 research articles, 2 early-access
   articles, 1 review. 42 of the 64 are records whose title came from Crossref.
 - WS00769 (no title, French abstract) was excluded (EC6).
+
+## Springer Nature Link (2026-12-11, H200 GPUs 0, 1 and 6 in parallel, about 3.5 hours)
+
+4,040 rows in five exports (two title searches, see `docs/springer_search_notes.md` and `data/springer/README.md`),
+3,984 unique DOIs, 208 duplicates (48 within Springer, 160 already in an earlier database), 53 without an abstract,
+3,779 screened. Abstracts and keywords come from the Springer Nature Meta API. To finish in one afternoon the
+corpus was split into three parts (`data/springer_p1..p3` on the server: 1,260, 1,260 and 1,259 papers, the same
+models, prompt and settings) run on three GPUs at once; the part results were concatenated here (each part checked
+to hold exactly its papers, together exactly `data/springer/papers.csv`). Prompt hash `fc41d7ee41dd`. No LLM
+errors, no invalid rule IDs.
+
+| | Count |
+|---|---|
+| Not screened, no abstract | 53 |
+| EC9 by document type (149 chapters, 1 reference work entry) | 150 (consensus was exclude for 149, include for SP00362) |
+| Model consensus: include | 237 |
+| Model consensus: exclude | 3,388 (papers where an excluding model cited: EC1 3,311, EC5 2,353, EC6 1,155, EC7 494, EC8 17, EC9 16, EC2 2) |
+| Model consensus: manual review | 4 (SP01764, SP02156, SP02701, SP03237) |
+| **Final: include / exclude / manual review** | **237 / 3,591 / 4** |
+
+- The three models agree on 3,416 of the 3,629 papers that reached consensus; 213 are split votes.
+- Per model (all 3,779 screened): gpt-oss-120b 246 include, 14 manual review; Gemma-4-31B 303 include;
+  Qwen3.8-27B 208 include.
+- The 4 manual-review papers are one include, one exclude and one manual review (gpt-oss-120b) each.
+- Included by document type: 140 conference papers, 97 articles. Only 6.3% of the screened papers are included,
+  against 11-21% in the other databases, as expected from a title search with a broad AI/ML block.
