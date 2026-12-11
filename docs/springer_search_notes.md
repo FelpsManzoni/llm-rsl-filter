@@ -11,9 +11,9 @@ two exports and are estimates to be updated once the exports are fixed.
 - Two complementary searches, 2016-2026, each requiring one core concept in the title; the Springer screening set is
   their union:
   - **Software engineering in the title** (AI/ML and empirical-methods blocks in Keywords): 875 reported on screen,
-    1,000 rows exported (`Springer_Export_Dec_EngTitle.csv`, sha256 `45aaec74...e0922`).
+    1,000 rows exported (`Springer_Export_Dec_EngTitle.csv`, sha256 `45aaec7403c5ad0e69a5e0fdfdf1a346e575d125c854fe1b6af3333db4480922`).
   - **AI/ML in the title** (software engineering and empirical-methods blocks in Keywords): 1,000 rows exported
-    (`Springer_Export_Dec_AITitle.csv`, sha256 `001a6d42...06f89`); on-screen count to be recorded.
+    (`Springer_Export_Dec_AITitle.csv`, sha256 `001a6d42bcddc7e0b84b441c35c6116bc8dd55d83760ef7bdc4f17cda0e06f89`); on-screen count to be recorded.
 - Tested alternative, **both blocks in the title**: 66 records. Not adopted (see recall estimate).
 
 ## Merge of the two exports (first version)
