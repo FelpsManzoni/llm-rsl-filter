@@ -72,3 +72,23 @@ reason is "no abstract (not screened)".
   Qwen3.8-27B 311.
 - EC9 by document type overrode 5 book or book-chapter papers the models would have included.
 - Included by document type: 245 conference papers, 113 articles, 7 reviews.
+
+## Engineering Village / Compendex (2026-12-11, H200 GPU 5, about 1 hour)
+
+2,030 records exported, 1,692 duplicates (1,688 already in Scopus, ACM or IEEE; 4 within Engineering Village),
+none without an abstract, 338 screened. Preprints are screened like any paper (decision 2026-12-11).
+Prompt hash `fc41d7ee41dd`. No LLM errors, no invalid rule IDs.
+
+| | Count |
+|---|---|
+| Not screened, no abstract | 0 |
+| EC9 by document type (74 dissertations, 4 book chapters) | 78 |
+| Model consensus: include | 72 |
+| Model consensus: exclude | 187 (papers where an excluding model cited: EC1 169, EC7 118, EC5 45, EC6 44, EC9 9, EC8 1) |
+| Model consensus: manual review | 1 (EV00275) |
+| **Final: include / exclude / manual review** | **72 / 265 / 1** |
+
+- The three models agree on 218 of the 260 papers decided by consensus; 42 are split votes.
+- Per model on the 338 screened papers: gpt-oss-120b 97 include (1 manual review), Gemma-4-31B 94, Qwen3.8-27B 77.
+- EC9 by document type overrode 12 dissertations or book chapters the models would have included.
+- Included by document type: 65 preprints, 4 conference articles, 3 journal articles.
