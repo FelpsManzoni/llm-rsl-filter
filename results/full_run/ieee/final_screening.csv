@@ -1,0 +1,37 @@
+paper_id,title,document_type,model_1_decision,model_2_decision,model_3_decision,consensus_decision,final_decision,final_reason
+IE00001,AI Agentic Systems with Microservices Architecture: Bridging Software Engineering Lifecycle Gaps in Large-Scale Applications,IEEE Conferences,include,include,include,include,include,model consensus
+IE00002,A detailed survey of Artificial Intelligence and Software Engineering: Emergent Issues,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00003,Organizational Capabilities Model for Generative Artificial Intelligence Adoption in Software Development within Regulated Financial Environments,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00004,Preferences regarding the application of AI in Python programming training,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00005,Reflections on the Reproducibility of Commercial LLM Performance in Empirical Software Engineering Studies,IEEE Conferences,include,exclude,exclude,exclude,exclude,model consensus
+IE00006,Approximating LLM-Based Prompt Quality Evaluation Using Traditional Machine Learning: A Case Study on Code Generation Prompts,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00007,AI-Assisted Software Engineering Education: Student Practices and an Evidence-Informed Instructional Design,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00008,What Future Computer Science Teachers Think About the Use of GenAI in Programming Lessons? A Case Study,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00009,Enabling Cost-Effective UI Automation Testing with Retrieval-Based LLMs: A Case Study in WeChat,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00010,An empirical study of regression test suite reduction using MHBG_TCS tool,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00011,Structured Knowledge for Complex Domains: A Generative AI Pipeline for Software-Defined Vehicle Application Development,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00012,WIP: AI-Supported Learning Environment for Teaching Software Testing,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00013,Examining Software Engineering Practices in the Pre-AI and Post-AI ERA,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00014,"SoK: Generative AI Across the Secure Software Development Lifecycle—Risks, Defenses, and DevSecOps Integration",IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00015,Impact of Code-Generating Artificial Intelligence on Learning and Motivation for User Interface Development in Engineering Students,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00016,FORGE: A Synthesised Framework for Agentic AI in Autonomous Software Engineering,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00017,A Survey of NLP-Based Software Defect Prediction Methods,Additional Conference Content Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00018,The Transitional Computer Science Major in the Era of Artificial Intelligence: A Systems View of Required Course Redesign,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00019,Integrating Machine Learning Classifiers for Automated Release Decision in Kubernetes DevSecOps Pipelines,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00020,A Systematic Literature Review on Improving Software Sustainability through Automated Code Refactoring using Artificial Intelligence: A VS Code Plugin Approach,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00021,Use of Artificial Intelligence Tools in Supervised Professional Practice: an Analysis of Information Systems Engineering Students,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00022,Software Requirements Engineering through Machine Learning Techniques: A Literature Review,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00023,An Exploratory Study of Dataset and Model Management in Open Source Machine Learning Applications,IEEE Conferences,include,include,include,include,include,model consensus
+IE00024,Software Metrics Artifacts Making Web Quality Measurable,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00025,Meaning Extraction in a Domotic Assistant Agent Interacting by Means of Natural Language,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00026,Reverse engineering provisional DO-178C certification artifacts with large language models,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00027,WIP: Building Better Builders: Embedding AI Ethics Across the Computer Science Curriculum,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00028,Big data: A requirements engineering perspective,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00029,Poster: ACONA: Active Online Model Adaptation for Predicting Continuous Integration Build Failures,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00030,Retrieval-Augmented Test Generation: How Far Are We?,IEEE Conferences,exclude,include,exclude,exclude,exclude,model consensus
+IE00031,"A Comparative Review of Open-Source Libraries for Concept Drift Detection in Data Streams: MOA, River, CapyMOA, and Frouros",IEEE Conferences,include,include,include,include,include,model consensus
+IE00032,"Comparative Analysis of Hardware-Software Co-Design and Virtual Validation Methods for Reducing Energy Consumption, Execution Time and Certification Effort in Automotive Systems",IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00033,"Virtual Reality for Digital Transformation: Design Frameworks, Emerging Technologies, and Application Trends",IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00034,Semiotic Competencies and Epistemic Dispositions for Computing Education,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus
+IE00035,TestifAI: Tomography-Based Testing for Deep Learning Systems,IEEE Conferences,include,include,include,include,include,model consensus
+IE00036,Keynote Speaker,IEEE Conferences,exclude,exclude,exclude,exclude,exclude,model consensus

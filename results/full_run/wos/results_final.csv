@@ -1,0 +1,553 @@
+paper_id,title,model_1_decision,model_2_decision,model_3_decision,final_decision
+WS00001,Clinicians don't know what explanations they need: A case study on eliciting AI software explainability requirements,include,include,include,include
+WS00003,Operationalising AI ethics through the agile software development lifecycle: a case study of AI-enabled mobile health applications,include,include,include,include
+WS00004,USAGE OF MACHINE LEARNING IN INTERNATIONAL ENTREPRENEURSHIP,exclude,exclude,exclude,exclude
+WS00005,NEUROLENS: INTELLIGENT AUGMENTED VISION FOR REAL-TIME ASSISTANCE AND AUGMENTED REALITY,exclude,exclude,exclude,exclude
+WS00006,USAGE OF MACHINE LEARNING TO PREDICT MARKET ATTRACTIVENESS IN THE CONTEXT OF INTERNATIONALIZATION,exclude,exclude,exclude,exclude
+WS00007,Beyond Code Generation: AI Across the Product Development Lifecycle,exclude,exclude,exclude,exclude
+WS00008,Agile Requirements Engineering and Software Planning for a Digital Health Platform to Engage the Effects of Isolation Caused by Social Distancing: Case Study.,exclude,exclude,include,exclude
+WS00009,A Case Study on Providing Enterprise Informatization Solutions for Business Function Integration: Focusing on AHPRO's Enterprise Support Solutions,exclude,exclude,exclude,exclude
+WS00010,In Silico Knowledge Data Discovery in the Context of IoT Ecosystem Security Issues,include,include,exclude,include
+WS00011,A methodology of automatic class diagrams generation from source code using Model-Driven Architecture and Machine Learning to achieve Energy Efficiency,exclude,exclude,exclude,exclude
+WS00012,Software Tool to Separate CUDA Kernel for Effective CUDA Debugging,exclude,exclude,exclude,exclude
+WS00013,TOGAF Framework For an AI-enabled Software House,include,include,include,include
+WS00014,"Collaborative AI in Sentiment Analysis: System Architecture, Data Prediction and Deployment Strategies",include,include,include,include
+WS00016,Wearable productivity measurement IoT system development,exclude,exclude,exclude,exclude
+WS00018,User Review Mining: An Approach for Software Requirements Evolution,exclude,exclude,exclude,exclude
+WS00019,AI Recommended Agrotourism Supporting Community-Based Tourism Post Covid-19,exclude,include,include,include
+WS00020,Generative Artificial Intelligence in Agile Product Management: Optimizing Task Coordination and Team Efficiency in Software Development,exclude,exclude,exclude,exclude
+WS00021,Leveraging deep learning and big data to enhance computing curriculum for industry-relevant skills: A Norwegian case study,exclude,exclude,exclude,exclude
+WS00022,No-code platform for time series prediction,exclude,include,exclude,exclude
+WS00023,“How Does This Thing Work?”: Mapping Citizen Developer User Concepts to Underlying Software Programming Technical Capabilities in Generative AI for Entrepreneurship and Innovation,exclude,exclude,exclude,exclude
+WS00024,"Arquiteturas Resilientes para Infraestruturas Críticas: Uma Abordagem Híbrida com Engenharia de Software, IA e Monitoramento Contínuo",exclude,include,include,include
+WS00025,An AI-Integrated Multi-Agent Product Development Pipeline for Autonomous Design-To-Production Software Delivery: Architecture and Evaluation,exclude,exclude,exclude,exclude
+WS00026,User Interface Design for AI-Based Clinical Decision-Support System Preliminary Study,include,include,include,include
+WS00027,Automated software bug severity classification using ensemble machine learning scheme: A real case study,exclude,exclude,exclude,exclude
+WS00028,DATA SCIENCE AND KNOWLEDGE DISCOVERY THROUGH DATA MINING PARADIGMS,exclude,exclude,exclude,exclude
+WS00029,Towards a Distributed Digital Twin Framework for Predictive Maintenance in Manufacturing Systems,exclude,exclude,exclude,exclude
+WS00030,AI in QA: Transforming Test Automation & Software Quality Through Intelligent Solutions,exclude,exclude,exclude,exclude
+WS00031,Requirement Engineering in Learning Analytics (Machine Learning) in an Indigenously Designed Learning Platform: A Case Study,exclude,exclude,exclude,exclude
+WS00035,Analyzing Model Hubs for Effective Composition of Pre-Trained Machine Learning Models,include,include,exclude,include
+WS00036,Use of Artificial Intelligence and Large Language Models in Software Development,exclude,exclude,exclude,exclude
+WS00037,Strategic support for managing the life cycle of an intelligent software product,include,include,include,include
+WS00038,"Engenharia de operações em ecossistemas digitais: arquitetura, automação e governança como uma contribuição original",exclude,exclude,exclude,exclude
+WS00039,Experiences developing structural biology tools with AI coding assistance,exclude,exclude,exclude,exclude
+WS00040,A EVOLUÇÃO DA INTELIGÊNCIA ARTIFICIAL GENERATIVA E SUAS APLICAÇÕES NO DESENVOLVIMENTO DE SOFTWARE: AMEAÇA OU ALIADO DO PROGRAMADOR?,exclude,exclude,exclude,exclude
+WS00041,Exploring AI-Powered Sprint Planning Optimization Using Machine Learning for Dynamic Backlog Prioritization and Risk Mitigation,exclude,exclude,exclude,exclude
+WS00042,Explainable AI In Software Engineering: Enhancing Developer-AI Collaboration,exclude,exclude,exclude,exclude
+WS00043,Bridging the Gap: AI-Driven Agent-Based Systems in Modern Software Engineering,include,include,exclude,include
+WS00044,Using machine learning surrogate modeling for faster QSP VP cohort generation,exclude,exclude,exclude,exclude
+WS00045,vibe-qc: expert-directed agentic engineering for scientific software development,include,exclude,exclude,exclude
+WS00046,Qualidade de IA generativa em engenharia de software: estudo comparativo entre Claude e Codex,exclude,exclude,exclude,exclude
+WS00048,AI in QA: Transforming test automation and software quality through intelligent solutions,exclude,exclude,exclude,exclude
+WS00049,Building trustworthy smart cities: The system definition of the Smart Metrology Campus data infrastructure,exclude,exclude,exclude,exclude
+WS00050,A Software Architecture for Enabling Statistical Learning on Big Data,include,include,include,include
+WS00053,A Multi-Method Framework for Exploring Skill Structures in the IT Job Market,exclude,exclude,exclude,exclude
+WS00054,Opinion Mining to Assist User Acceptance Testing for Open-Beta Versions,exclude,exclude,exclude,exclude
+WS00055,"Design, framework and benchmark of safety monitors for black-box classifiers",include,include,include,include
+WS00057,SOFTWARE IMPORT SUBSTITUTION AND ARTIFICIAL INTELLIGENCE DEPLOYMENT IN RUSSIA’S ENERGY SECTOR: INFRASTRUCTURE AND CLIMATE CONSTRAINTS ON DIGITALIZATION,exclude,exclude,exclude,exclude
+WS00059,Using Knowledge Graphs for Enabling Collaborative Financial Market Data Analytical Processes,exclude,include,include,include
+WS00060,Development of an Agentic AI Framework for Power Infrastructure Monitoring and Resiliency,exclude,include,exclude,exclude
+WS00061,Pathway-Driven Coordinated Telehealth System for Management of Patients With Single or Multiple Chronic Diseases in China: System Development and Retrospective Study,exclude,exclude,exclude,exclude
+WS00062,Let the vibe be with you: A paradigm shift in statistics education?,exclude,exclude,exclude,exclude
+WS00063,XAI as Compliance and Design Strategy for Automated Grading Systems,exclude,exclude,exclude,exclude
+WS00064,Dari Alat menjadi Mitra Belajar: Eksplorasi Peran Generative Artificial Intelligence dalam Pembelajaran Ilmu Komputer,exclude,exclude,exclude,exclude
+WS00065,Transparent medical image AI via an image-text foundation model grounded in medical literature.,exclude,exclude,exclude,exclude
+WS00066,"Explainable Artificial Intelligence for Automated Software Testing: Enhancing Trust, Transparency, and Regulatory Compliance in Enterprise Systems",include,exclude,exclude,exclude
+WS00068,The impact of artificial intelligence on the transformation of enterprise business processes,exclude,exclude,exclude,exclude
+WS00069,Software Architecture for Adaptive In Silico Knowledge Discovery and Decision Making Based on Big Genomic Data Analytics,exclude,include,include,include
+WS00070,"Benchmarking AI Models in Software Engineering: A Review, Search Tool, and Enhancement Protocol",include,exclude,exclude,exclude
+WS00071,"Secure Software Engineering: A Synthesis of SSDLC, Devsecops, and Ai-Driven Threat Mitigation",exclude,exclude,exclude,exclude
+WS00072,Teaching Design Process for Modules Belonging to the Specialized Knowledge Block of Information Technology for University Students According to the Competency Approach,exclude,exclude,exclude,exclude
+WS00073,Software Development Based on Blockchain Using Hyperledger Fabric,exclude,exclude,exclude,exclude
+WS00074,Evaluation of accuracy and potential harm of ChatGPT in medical nutrition therapy - a case-based approach,exclude,exclude,exclude,exclude
+WS00077,MORE DIGITALIZED HEALTH SERVICES: A BLUEPRINT FOR A CENTRALIZED SOFTWARE APPLICATION IN SMART CITY CONTEXT,exclude,exclude,exclude,exclude
+WS00078,The Role of AI in Secure DevOps: Preventing Vulnerabilities in CI/CD Pipelines,exclude,exclude,exclude,exclude
+WS00079,The Psychological Costs of Artificial Intelligence Adoption in Software Engineering,exclude,exclude,exclude,exclude
+WS00080,Artificial Intelligence in Surgical Evaluation: A Study of Facial Rejuvenation Techniques,exclude,exclude,exclude,exclude
+WS00081,Developing the AI lifecycle integration framework: Evidence from a lean technology startup,exclude,exclude,exclude,exclude
+WS00082,Developing a Power BI Graduate Employability Dashboard: A Malaysian Public University Case Study,exclude,exclude,exclude,exclude
+WS00084,An efficient test suit reduction methodology for regression testing,exclude,exclude,exclude,exclude
+WS00085,"Impact of AI on SMEs in Developing Countries: Case Study of Limpopo Province, South Africa",exclude,exclude,exclude,exclude
+WS00088,Biomedical research methodology based on GH-Method: math-physical medicine (No. 310),exclude,exclude,exclude,exclude
+WS00089,"A DATA-DRIVEN APPROACH: YOUTUBE AS A RESOURCE FOR AI, ML AND ROBOTIC DEVELOPMENT",include,include,include,include
+WS00090,Revitalizing STEM Education: integrating STEM into National curricula with active learning,exclude,exclude,exclude,exclude
+WS00091,Green IT Strategies and Career Growth: A Study Among IT Professionals,exclude,exclude,exclude,exclude
+WS00093,GreenLangAI: A Conceptual AI-Assisted Framework for Generating Sustainability-Constrained Domain-Specific Languages from Natural Language,exclude,exclude,exclude,exclude
+WS00095,RIGHT TO A FAIR-TRIAL WHEN APPLYING ARTIFICIAL INTELLIGENCE IN CRIMINAL JUSTICE - LESSONS AND EXPERIENCES FOR VIETNAM,exclude,exclude,exclude,exclude
+WS00096,RQAI-SE: Multi-Layered Ethical and Accountable Quantum AI Engineering,exclude,exclude,exclude,exclude
+WS00097,Integrating Deep Learning and Bayesian Network for Personalized Career Guidance,exclude,exclude,exclude,exclude
+WS00098,"Classification of Students Major Preferences at SMKIT Ibnul Qayyim Using a Machine Learning Model Based on Students Knowledge, Skills, and Interests",exclude,exclude,exclude,exclude
+WS00099,ARCHITECTURAL PATTERNS FOR SOFTWARE DESIGN OF INTELLIGENT SYSTEMS,include,include,include,include
+WS00101,Designing an AI-Enhanced Systems Analysis and Design Curriculum Framework to Develop Systems Analysts’ Competencies for the AI Era,exclude,exclude,exclude,exclude
+WS00105,"Artificial intelligence for healthcare in Nepal: A scoping review of clinical applications, implementation evidence, and health-system governance",exclude,exclude,exclude,exclude
+WS00106,Generative AI in Software Architecture: Transforming Design and Development Processes,exclude,exclude,exclude,exclude
+WS00107,Applications of AI in classical software engineering,exclude,exclude,exclude,exclude
+WS00108,"A Comparative Analysis of Stakeholder Power Dynamics in Public Sector Projects: A Cross-Sector Examination of Infrastructure, Healthcare, and Renewable Energy Projects in Pakistan and Canada",exclude,exclude,exclude,exclude
+WS00109,AI-Powered Software Development Life Cycle: From Requirements to Maintenance,exclude,exclude,exclude,exclude
+WS00110,Enhanced Product Review Recommendations Using Collaborative Filtering and Singular Value Decomposition,exclude,exclude,exclude,exclude
+WS00112,Predicting Treatment Response to Antidepressants in Patients with Major Depressive Disorder Based on Longitudinal Clinical Data Using Artificial Intelligence: A Pilot Study,exclude,exclude,exclude,exclude
+WS00113,Future of IT Jobs in the Era of Artificial Intelligence,exclude,exclude,exclude,exclude
+WS00114,Ethical AI in Marketing: How AI Bias Affects Consumer Trust and Economic Outcomes Approach,exclude,exclude,exclude,exclude
+WS00115,Impact of Artificial Intelligence on Organizational Performance with Reference to the IT Industry in Bangalore,exclude,exclude,exclude,exclude
+WS00116,Employees’ Assessment of Impact of Information Systems on Operational Efficiency of Insurance Companies,exclude,exclude,exclude,exclude
+WS00117,Attitudes Toward AI Usage in Patient Health Care: Evidence From a Population Survey Vignette Experiment,exclude,exclude,exclude,exclude
+WS00118,Supporting the Ethical Use of Artificial Intelligence Applications in Universities – A Research Based on Students Opinions,exclude,exclude,exclude,exclude
+WS00119,Developer productivity in AI-driven engineering teams,exclude,exclude,exclude,exclude
+WS00120,Generative AI for Personalized Learning Platforms in Otolaryngology-Head and Neck Surgery Education: Scoping Review,exclude,exclude,exclude,exclude
+WS00121,It’s All about the Toys!,exclude,exclude,exclude,exclude
+WS00125,Examining the Mediating Effect of Leverage on the Relationship of Reinvestment and Firm Performance: Nexus in Asian Emerging Economies,exclude,exclude,exclude,exclude
+WS00126,Innovating Education: The Impact of Artificial Intelligence and Technology on Teaching,exclude,exclude,exclude,exclude
+WS00132,Systematic literature reviews: A Case Study in FinTech and Automated Tool Support,exclude,exclude,exclude,exclude
+WS00133,INTEGRATION OF A DATA-DRIVEN SOFTWARE APPLICATION AND A MULTIMODAL LARGE LANGUAGE MODEL FOR ENHANCED NUTRITIONAL GUIDANCE: A CASE STUDY,exclude,exclude,exclude,exclude
+WS00135,Supervised machine learning in crop recognition through remote sensing: A case study for Ukrainian croplands,exclude,exclude,exclude,exclude
+WS00136,"Exploring Perceptions of Algorithmic Bias Among Software Engineers: A Case Study of Software Engineers in İzmir, Türkiye",exclude,exclude,exclude,exclude
+WS00138,Leveraging Generative AI Tools to Support the Development of Digital Solutions in Health Care Research: Case Study,exclude,exclude,exclude,exclude
+WS00139,"RELATIONSHIP OF ADVANCES IN ELECTRONICS AND MARITIME TRAFFIC, WITH CASE STUDY OF FALL DETECTION IN SMART CABINS",exclude,exclude,exclude,exclude
+WS00140,Evaluating Chatbot Efficacy for Answering Frequently Asked Questions in Plastic Surgery: A ChatGPT Case Study Focused on Breast Augmentation,exclude,exclude,exclude,exclude
+WS00143,Combining computer vision and deep learning to enable ultra-scale aerial phenotyping and precision agriculture: A case study of lettuce production,exclude,include,include,include
+WS00145,Using AI-MCDM Model to Boost Sustainable Energy System Development: A Case Study on Solar Energy and Rainwater Collection in Guangdong Province,exclude,exclude,exclude,exclude
+WS00147,"Love, Joy, Anger, Sadness, Fear, and Surprise: SE Needs Special Kinds of AI: A Case Study on Text Mining and SE",exclude,exclude,exclude,exclude
+WS00149,Challenges and Opportunities of the Human-Centered Design Approach: Case Study Development of an Assistive Device for the Navigation of Persons With Visual Impairment,exclude,include,exclude,exclude
+WS00150,Design and Analysis of a Mobile Automation Testing Framework: Evidence and AI Enhancement from Chinese Internet Technological Companies,exclude,exclude,exclude,exclude
+WS00153,Machine Learning and Artificial Intelligence for Enhanced Software Engineering: Methods and Applications,exclude,exclude,exclude,exclude
+WS00155,A Survey Paper Review on Advancements in AI Driven User Interface Testing,exclude,exclude,exclude,exclude
+WS00156,Artificial Intelligence in Software Testing,exclude,exclude,exclude,exclude
+WS00157,Machine Learning: A Software Process Reengineering in Software Development Organization,exclude,exclude,exclude,exclude
+WS00158,Improving software engineering processes using machine learning and data mining techniques,exclude,exclude,exclude,exclude
+WS00160,Survey of Cost Estimating Software Development Using Machine Learning,exclude,exclude,exclude,exclude
+WS00161,ROLE OF ARTIFICIAL INTELLIGENCE (AI) TOOLS FOR ASSURING QUALITY IN SOFTWARE,exclude,exclude,exclude,exclude
+WS00163,Software Engineering Practice in the Virtual Reality/Augmented Reality Software Life Cycle: A Systematic Survey,exclude,exclude,exclude,exclude
+WS00164,Framework for Modeling Risk Factors in Green Agile Software Development for GSD Vendors,exclude,exclude,exclude,exclude
+WS00165,Enhancing Software Requirement Classification via Dataset Fusion and Machine Learning,exclude,exclude,exclude,exclude
+WS00168,Software Fault Prediction Using Machine Learning Approaches: A Survey,exclude,exclude,exclude,exclude
+WS00169,Enhancing Software Testing with Machine Learning,exclude,exclude,exclude,exclude
+WS00171,Next-Gen Software Engineering. Big Models for AI-Augmented Model-Driven Software Engineering,exclude,exclude,exclude,exclude
+WS00173,The impact of artificial intelligence and data science on construction and architectural management systems: the mediating role of the technological environment,exclude,exclude,exclude,exclude
+WS00174,AI and ML Powered Feature Prioritization in Software Product Development,exclude,exclude,exclude,exclude
+WS00176,Different Machine Learning Algorithms used for Secure Software Advance using Software Repositories,exclude,exclude,exclude,exclude
+WS00177,Data Science roadmap: An insight to achieve secure software engineering,exclude,exclude,exclude,exclude
+WS00178,Navigating the Human-Tech Nexus: Hybrid Intelligence as a Driver of Innovation and Trust in Software Engineering Decision-Making,exclude,exclude,exclude,exclude
+WS00179,Monitoring Gadget Usage Behavior Among Adolescents Using Machine Learning,exclude,include,exclude,exclude
+WS00180,The Future of Software Engineering by 2050s: Will AI Replace Software Engineers?,exclude,exclude,exclude,exclude
+WS00181,A Meta-Synthesis of Ethics-Aware Software Engineering Practice: A Preliminary Framework,exclude,exclude,exclude,exclude
+WS00183,A Survey of Intelligent Programming and Code Optimization Techniques in Software Development,exclude,exclude,exclude,exclude
+WS00184,ENHANCING FAULT DETECTION ACCURACY AND RELIABILITY IN SOFTWARE ENGINEERING THROUGH SUPERVISED MACHINE LEARNING ALGORITHM,exclude,exclude,exclude,exclude
+WS00185,Will Artificial Intelligence become alternative to Software Engineers? - A Futuristic Approach,exclude,exclude,exclude,exclude
+WS00187,Artificial intelligence for software development — the present and the challenges for the future,exclude,exclude,exclude,exclude
+WS00190,Artificial intelligence in teaching programming to students of pedagogical university,exclude,exclude,exclude,exclude
+WS00191,Current status and determinants of artificial intelligence-related anxiety among healthcare professionals: A cross-sectional survey study,exclude,exclude,exclude,exclude
+WS00193,From critical technical practice to reflexive data science,exclude,include,exclude,exclude
+WS00196,AI-Driven Automation in Software Testing: Enabling SME Adoption|AI-Driven Automation in Software Testing: Enabling SME Adoption,exclude,exclude,exclude,exclude
+WS00197,The Application Of Machine Learning In Test Case Prioritization - A Review,exclude,exclude,exclude,exclude
+WS00199,Sentiment Analysis for Software Engineering Domain in Turkish,exclude,exclude,exclude,exclude
+WS00200,An Empirical Analysis on Software Development Efforts Estimation in Machine Learning Perspective,exclude,exclude,exclude,exclude
+WS00201,Artificial Intelligence and Social Simulation: Studying Group Dynamics on a Massive Scale,exclude,exclude,exclude,exclude
+WS00205,The Evolving Role of Large Language Models in Human-AI Collaboration for Software Engineering,exclude,exclude,exclude,exclude
+WS00206,A Review based on Active Research Areas in Mining Software Bug Repositories: Limitations and Possible Future Trends,exclude,exclude,exclude,exclude
+WS00207,Review of AI-Driven Approaches for Automated Defect Detection and Classification in Software Testing,exclude,exclude,exclude,exclude
+WS00208,Exploring an AI-driven agentic framework for insider threat detection in secure software development organizations: A survey-based approach,exclude,exclude,exclude,exclude
+WS00210,Software Cost Estimation: A Comparative Analysis Of Traditional And Machine Learning Approaches,exclude,exclude,exclude,exclude
+WS00211,How Do AI Coding Agents Contribute to Software Development? an Empirical Study of Agentic Pull Requests,exclude,exclude,exclude,exclude
+WS00212,Towards a Reference Software Architecture for Human-Al Teaming in Smart Manufacturing,exclude,exclude,exclude,exclude
+WS00213,Machine Learning Lifecycle: A Survey,exclude,include,include,include
+WS00214,Software Testing in the Era of AI: Leveraging Machine Learning and Automation for Efficient Quality Assurance,exclude,exclude,exclude,exclude
+WS00215,Exploring the Challenges of Adopting Quantum Machine Learning Through Interpretive Structural Modeling,include,include,include,include
+WS00217,Optimization of software engineering processes through the application of artificial intelligence,exclude,exclude,exclude,exclude
+WS00220,The Integration of AI in Software Engineering,exclude,exclude,exclude,exclude
+WS00221,Quantum Data Science: Leveraging Data Analytics for Advancing Quantum Computing,exclude,exclude,exclude,exclude
+WS00223,Survey of Artificial Intelligence-Driven Test Engineering for Secure Cloud Native Systems,exclude,exclude,exclude,exclude
+WS00224,Generative Artificial Intelligence Use in Optimising Software Engineering Process: A Systematic Literature Review,exclude,exclude,exclude,exclude
+WS00225,Comprehensive Survey on AI-Enhanced Software Systems: From Misinformation Detection to Distributed Infrastructure Optimization,exclude,exclude,exclude,exclude
+WS00226,AI-Powered Automation in Software Development and Deployment through AutoDevOps,exclude,exclude,exclude,exclude
+WS00228,Penetration of artificial intelligence into the software development life cycle: An empirical labor market analysis,exclude,exclude,exclude,exclude
+WS00231,Machine learning in empirical asset pricing,exclude,exclude,exclude,exclude
+WS00233,Machine Learning for Software Engineering: a large-scale empirical study,exclude,exclude,exclude,exclude
+WS00234,Measuring AI-Driven Developer Productivity in Agile Software Development Random Forest Regression Analysis of Performance Metrics and Tool Integration,exclude,exclude,exclude,exclude
+WS00237,A Survey on Machine Learning Algorithm in Emerging Technologies,exclude,exclude,exclude,exclude
+WS00238,A Survey on Modern Techniques in Software Testing,exclude,exclude,exclude,exclude
+WS00239,A survey on en route of Data Science,exclude,exclude,exclude,exclude
+WS00241,A Survey of Classic Machine Learning Algorithms: Principles and Applications,exclude,exclude,exclude,exclude
+WS00242,Information system development projects (ISDPs) failure prediction models using artificial intelligence techniques in audit evaluation,exclude,exclude,exclude,exclude
+WS00244,Artificial Intelligence-Driven Cybersecurity Framework Using Machine Learning for Advanced Threat Detection and Prevention,exclude,include,exclude,exclude
+WS00245,START-UPS IN THE ERA OF ARTIFICIAL INTELLIGENCE: TOWARDS SMARTER AND MORE INNOVATIVE BUSINESS PERFORMANCE,exclude,exclude,exclude,exclude
+WS00248,Gamification and artificial intelligence in the process of preparing IT specialists for sustainable development challenges,exclude,exclude,exclude,exclude
+WS00250,Component-Oriented Software Engineering Model for Heterogeneous Internet of Things Systems with Connectors using Machine Learning,include,include,exclude,include
+WS00251,Generative AI Meets Knowledge Management: Insights From Software Development Practices,exclude,exclude,exclude,exclude
+WS00252,The Evolution of Code Review: From Traditional Methods to AI-Powered Approaches,exclude,exclude,exclude,exclude
+WS00256,The Implications of Artificial Intelligence on the Employment Sector,exclude,exclude,exclude,exclude
+WS00258,Data science training for official statistics: A new scientific paradigm of information and knowledge development in national statistical systems,exclude,exclude,exclude,exclude
+WS00259,How generative AI is shaping research software development and maintenance at a research-intensive university,exclude,exclude,exclude,exclude
+WS00260,Non-Functional Requirements Classification Using Machine Learning Algorithms,exclude,exclude,exclude,exclude
+WS00261,Assessing the Use of AutoML for Data-Driven Software Engineering,exclude,include,include,include
+WS00262,Government Data Science Teams,include,include,exclude,include
+WS00263,AIDF: A Proposed Adaptive Intent-Driven Framework for Software Development in the AI Era,exclude,exclude,exclude,exclude
+WS00265,Artificial intelligence governance: Understanding how public organizations implement it,exclude,include,exclude,exclude
+WS00266,Multi-Agent Systems and Their Evolution: A Comparative Survey,include,include,exclude,include
+WS00267,Using machine learning approaches to classify false-positives generated by static analysis tools - An empirical study using small datasets,exclude,exclude,exclude,exclude
+WS00268,Paving the Way for Self-driving Cars - Software Testing for Safety-critical Systems Based on Machine Learning : A Systematic Mapping Study and a Survey,exclude,include,include,include
+WS00269,Modeling software processes from different domains using SPEM and BPMN notations: An experience report of teaching software processes,exclude,include,exclude,exclude
+WS00271,Developing systems application based on android as tool for determinant stunting factors in the COVID-19 pandemic era,exclude,exclude,exclude,exclude
+WS00272,Brain Tumor Analysis Empowered with Machine Learning and Deep Learning: A Comprehensive Review with its Recent Computational Techniques,exclude,exclude,exclude,exclude
+WS00273,Machine Learning-Based Test Case Generation Comparing: Reinforcement Learning vs Genetic Algorithms,exclude,exclude,exclude,exclude
+WS00274,The Correlation Aspects of Software Development Actual Effort and the Effected Factors,exclude,exclude,exclude,exclude
+WS00275,THE ARTIFICIAL INTELLIGENCE IN THE FORMATION OF SOFTWARE ENGINEERS IN SACRED DOMINGO OF THE TSÁCHILAS,exclude,exclude,exclude,exclude
+WS00276,Bridging principles and practice: ethical machine learning in production for developers,include,include,include,include
+WS00279,Ethical challenges and software test automation,exclude,exclude,exclude,exclude
+WS00282,Open AGI - Multi-Agent Automation Framework for AI-Orchestrated Software Development,exclude,exclude,exclude,exclude
+WS00283,Secure Software Development: An AI-Enhanced Threat Modelling Life Cycle,exclude,exclude,exclude,exclude
+WS00284,Web development of a machine learning tool that automatically determines the origin of natural gas with increased accuracy and confidence over the current methods,exclude,include,include,include
+WS00289,Automated Developer Pattern Analysis and Code Suggestions with AI,exclude,exclude,exclude,exclude
+WS00290,A software architecture perspective about Moodle flexibility for supporting empirical research of teaching theories,include,include,include,include
+WS00291,Prompting in Practice: Investigating Software Developers' Use of Generative AI Tools,exclude,exclude,exclude,exclude
+WS00292,Machine Learning-Driven Software Testing: Towards Autonomous Bug Detection in 2025,exclude,exclude,exclude,exclude
+WS00295,"Intelli360: An Intelligent Recruitment System Using Artificial Intelligence, Machine Learning, and Natural Language Processing",exclude,exclude,exclude,exclude
+WS00296,A Systematic Literature Review on Software Testing Prediction Models,exclude,exclude,exclude,exclude
+WS00298,Academic Data Science: from individuals to institutions,exclude,exclude,exclude,exclude
+WS00299,"Understanding Computer Science Students' Career Fair Experiences: Goals, Preparation, and Outcomes",exclude,exclude,exclude,exclude
+WS00300,Agentic Software Issue Resolution with Large Language Models: A Survey,exclude,exclude,exclude,exclude
+WS00301,Integrating Generative AI into Knowledge Management: The Case of Software Development,exclude,exclude,exclude,exclude
+WS00305,A Voice Based Assistant Using Google Dialogflow and Machine Learning,exclude,exclude,exclude,exclude
+WS00306,A PLATFORM FOR AUTOMATING INTERVIEWS USING ARTIFICIAL INTELLIGENCE,exclude,exclude,exclude,exclude
+WS00307,Going green with artificial intelligence: The path of technological change towards the renewable energy transition,exclude,exclude,exclude,exclude
+WS00309,Intelligent Transportation System Planning in the Age of Artificial Intelligence,exclude,exclude,exclude,exclude
+WS00311,"Agile Integration in Software Development: Principles, Practices, and Challenges",exclude,exclude,exclude,exclude
+WS00313,Artificial Intelligence and Low Carbon Transformation through Financial System Development,exclude,exclude,exclude,exclude
+WS00314,Measuring the Impact of Factors Affecting Game Development in Distributed Software Development,exclude,exclude,exclude,exclude
+WS00315,Registered Nurses' Experiences of Clinical Decision-Making: A Qualitative Descriptive Study to Inform Artificial Intelligence-Assisted Decision Support in Nursing,exclude,exclude,exclude,exclude
+WS00316,An empirical study of Machine Learning Approaches for Intrusion Detection System,exclude,exclude,exclude,exclude
+WS00320,An Empirical Evaluation of ChatGPT as an Automated Machine Learning Code Generator for Image Classification,exclude,exclude,exclude,exclude
+WS00321,Neonatal Intensive Care Nurses' Perceptions of Artificial Intelligence Integration in Neonatal Skin Assessment: A Qualitative Phenomenological Study,exclude,exclude,exclude,exclude
+WS00322,AI agents in software testing: a human-in-the-loop assurance model,exclude,exclude,exclude,exclude
+WS00323,A Project-Based Bilingual Instructional Framework for Android Development Education under the New Engineering Education Initiative,exclude,exclude,exclude,exclude
+WS00324,Ambient augmented artificial intelligence in medicine: Proof-of-concept in pediatric resuscitation,exclude,exclude,exclude,exclude
+WS00325,Machine Learning Engineering: An Exploratory Study of Challenges and Practices,include,include,include,include
+WS00326,Empirical insights on the use of large language models in software verification and validation: evidence from the Brazilian IT industry,exclude,exclude,exclude,exclude
+WS00328,AI-Driven Software Testing for a Test Center of Excellence: A Systematic Mapping and Evidence Synthesis,exclude,exclude,exclude,exclude
+WS00330,Human-AI Collaboration in Validating and Refining LLM Summaries of Test Automation Results,include,exclude,exclude,exclude
+WS00332,Teachers' Perceptions and Continuance Usage Intention of Artificial Intelligence Technology in Tesl,exclude,exclude,exclude,exclude
+WS00333,An Empirical Framework to Investigate the Impact of Bug Fixing on Internal Quality Attributes,exclude,exclude,exclude,exclude
+WS00334,Empowering Sustainable Software Engineering Education with Artificial Intelligence and ImmersiveÂ Technology,exclude,exclude,exclude,exclude
+WS00335,AI-Driven Agentic Framework for Insider Threats Prevention and Detection in Secure Software Development Organizations: A Fuzzy AHP Approach,exclude,exclude,exclude,exclude
+WS00336,The use of artificial intelligence in diagnosing emergency cases: a crosssectional study of physicians’ perspectives on the effectiveness of AI systems in improving diagnostic accuracy and reducing time to diagnosis,exclude,exclude,exclude,exclude
+WS00337,Business processes that are most susceptible to the effective implementation of artificial intelligence-based tools in the digital economy,exclude,exclude,exclude,exclude
+WS00338,Team Formation for Agile Software Development - Crowdsourcing-based Empirical Study,exclude,exclude,exclude,exclude
+WS00339,Exploring the Evidence-Based Beliefs of LLM-Based Programming Assistants,exclude,exclude,exclude,exclude
+WS00341,"SHAP and LIME Explainability in Financial Machine Learning: A Systematic Review of Methods, Evaluation Gaps, and Barriers to Deployment",exclude,include,exclude,exclude
+WS00342,Integrating AI in testing automation: Enhancing test coverage and predictive analysis for improved software quality,exclude,exclude,exclude,exclude
+WS00343,PENGEMBANGAN GAME 2D PLATFORMER “VIRUS MUST DIE” BERBASIS ANDROID MENGGUNAKAN UNITY,exclude,exclude,exclude,exclude
+WS00344,Decoding career success: A personality-based analysis of data science Professional based on ANFIS modeling,exclude,exclude,exclude,exclude
+WS00348,Ensemble Dynamic Machine Learning Algorithm (EDMLA) for E-commerce sentiment product recommendation system with the integration of AACSD-an empirical study,include,include,include,include
+WS00350,Accelerating Agile Quality Assurance with AI-Powered Testing Strategies,exclude,exclude,exclude,exclude
+WS00352,A Systematic Review of AI-Driven Software Bug Prediction and Prioritization,exclude,exclude,exclude,exclude
+WS00356,The Intention to Adopt Artificial Intelligence for Software Testing by Organizations in Klang Valley to Achieve Sustainable Business Performance,exclude,exclude,exclude,exclude
+WS00357,The GenAI is out of the bottle: generative artificial intelligence from a business model innovation perspective,exclude,exclude,exclude,exclude
+WS00358,ADOPTION READINESS AND PERCEIVED RELIABILITY OF GENERATIVE AI TOOLS IN SOFTWARE DEVELOPMENT EDUCATION,exclude,exclude,exclude,exclude
+WS00359,Guía práctica sobre herramientas de IA que se utilizan en el proceso de desarrollo de software bajo metodologías ágiles.,exclude,exclude,exclude,exclude
+WS00360,"Estimation as Laundering: How Machine Learning Converts Software Commitments into Apparent Predictions, and What an Estimation Hygiene Framework Can Recover",exclude,exclude,exclude,exclude
+WS00361,The Personal Software Process in the Generative AI Era,include,exclude,exclude,exclude
+WS00364,Enhancing Software Testing through Artificial Intelligence: A Comprehensive Study of Critical Success Factors in Afghanistan,exclude,exclude,exclude,exclude
+WS00367,Artificial Intelligence on the Gift Economy: GitHub Copilot and Assetization of Open Source,exclude,exclude,exclude,exclude
+WS00368,Logic Solvers and Machine Learning: The Next Frontier,exclude,exclude,exclude,exclude
+WS00370,A Systematic Survey on Large Language Models for Static Code Analysis,exclude,exclude,exclude,exclude
+WS00371,An Efficient Software Error Prediction and Recommend System,exclude,exclude,exclude,exclude
+WS00374,"Towards a Sustainable Digital Future: Exploring AI, Legal Frameworks, and Environmental Transformations in the Post-COVID Era?",exclude,exclude,exclude,exclude
+WS00375,Soft Computing-Based System for Performance Modeling of Object-Oriented Programming (OOP) Software,exclude,exclude,exclude,exclude
+WS00378,Modernizing Testing: A Comparative Review of Test Automation Frameworks and AI Tools,exclude,exclude,exclude,exclude
+WS00380,A Hermeneutic Approach to Choosing Minor Programs in Universities of Kazakhstan,exclude,exclude,exclude,exclude
+WS00382,Algorithmic Bias and Prediction Errors in Machine Learning-Based Financial Auditing: Evidence and Challenges from Saudi Arabia,exclude,include,exclude,exclude
+WS00383,Reinforcement Learning for Disassembly System Optimization Problems: A Survey,exclude,exclude,exclude,exclude
+WS00385,Man-hours Prediction Model for Estimating the Development Cost of AI-Based Software,include,include,include,include
+WS00386,Project-Based Learning in the Age of Generative AI: Developing Student Autonomy and Creative Problem-Solving in Software Engineering Education,exclude,exclude,exclude,exclude
+WS00387,Designing Resilient and Scalable Mobile Applications: Emerging Trends in Device Software Development,exclude,exclude,exclude,exclude
+WS00388,From Multimodal Perception to Strategic Reasoning: A Survey on AI-Generated Game Commentary,exclude,exclude,exclude,exclude
+WS00390,Retracted,exclude,exclude,exclude,exclude
+WS00391,"Fuzzing AI Systems: Foundations, Techniques, and Open Challenges",exclude,include,include,include
+WS00392,How Data Analytics and Design Science Fit: A Joint Research-Methodological Perspective,exclude,exclude,exclude,exclude
+WS00393,"The Impact of Artificial Intelligence in Software Development: Opportunities, Challenges, and Future Directions",exclude,exclude,exclude,exclude
+WS00394,Creating Safe and Secure AI- From Computer Design to Cloud Technology,include,include,include,include
+WS00395,"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",exclude,exclude,exclude,exclude
+WS00398,Requirements Elicitation in Transition: A Review of Conventional and Contemporary Approaches,exclude,exclude,exclude,exclude
+WS00400,Prompt Engineering Frameworks and Their Educational Value in Higher Education,exclude,exclude,exclude,exclude
+WS00401,Vibe-coding as a Teaching Competency in the Use of Artificial Intelligence for Medical Education: A Scoping Review.,exclude,exclude,exclude,exclude
+WS00402,Towards Standardized Evaluation of Large Language Model-Based Agents,exclude,exclude,exclude,exclude
+WS00403,The Role of Clients in Software Projects with Agile Methods,exclude,include,exclude,exclude
+WS00405,AI-Assisted Development in Libyan Enterprises: Impact on SDLC Velocity and Code Quality,exclude,exclude,exclude,exclude
+WS00406,A Cognitive Computing Solution to Foster Retailing of Renewable Energy Systems,exclude,include,include,include
+WS00410,An implemented and empirically evaluated framework for automated early detection and prevention of defects in software engineering,exclude,exclude,exclude,exclude
+WS00412,Hubungan Intensitas Penggunaan Artificial Intelligence dengan Motivasi Belajar Siswa pada Mata Pelajaran Informatika,exclude,exclude,exclude,exclude
+WS00413,Assessing security implications of using generative AI in software development in Tanzania: A quantitative study,exclude,exclude,exclude,exclude
+WS00416,Expert-Based Evaluation of a Smart Emergency Response System for Urban Settings in Resource-Constrained Environments,exclude,exclude,exclude,exclude
+WS00420,An Explainable Artificial Intelligence Framework for Automated Software Defect Prediction and Quality Assurance in Large-Scale Software Systems,exclude,exclude,exclude,exclude
+WS00421,A Comprehensive Hybrid Model for Language-Independent Defect Prediction in Microservices Architecture,exclude,exclude,exclude,exclude
+WS00422,Software Engineering Practices: In the era of AI / LLMs,exclude,exclude,exclude,exclude
+WS00423,Towards Understanding Fine-Grained Programming Mistakes and Fixing Patterns in Data Science,include,include,exclude,include
+WS00424,"AI-Augmented Software Engineering: A Holistic Approach to Reliability, Security, and Lifecycle Optimization",exclude,exclude,exclude,exclude
+WS00425,The New Era of Drug Discovery: The Power of Computer-aided Drug Design (CADD),exclude,exclude,exclude,exclude
+WS00426,Test data generation using deep reinforcement learning,exclude,exclude,exclude,exclude
+WS00429,Benefits and Challenges of Generative AI in Software Development: A Survey-Based Study,exclude,exclude,exclude,exclude
+WS00430,AI-Powered Test Automation Frameworks for Next-Generation Software Quality Engineering,exclude,exclude,exclude,exclude
+WS00432,Self-Evolving Autonomous Software Architectures Using Large-Scale Graph Neural Networks and Real-Time Big Data Feedback Loops for Economic Optimization and Cost-Efficient Resource Allocation,include,include,exclude,include
+WS00433,A Framework for Evaluating Prompt Engineering Techniques for PHP Code Generation Using Open-Source Large Language Models,include,exclude,exclude,exclude
+WS00434,The Pervasive Impact of Software Engineering and Architecture: A Multi-Industry Analysis,exclude,exclude,exclude,exclude
+WS00435,User Review Prioritization Analysis using Metadata,exclude,exclude,exclude,exclude
+WS00436,A Study on Secondary Music Teachers’ Experiences and Perceptions of EduTech Use,exclude,exclude,exclude,exclude
+WS00437,Image processing dan pembuatan model dataset pada deep learning pengenalan tulisan tangan,exclude,exclude,exclude,exclude
+WS00438,The Role of AI In Islamic Education and E- Learning Platform,exclude,exclude,exclude,exclude
+WS00439,Intelligent Pair Programming: Redefining Collaboration Between Developers and AI Agents,exclude,exclude,exclude,exclude
+WS00443,Research on Java Teaching Reform Empowered by Artificial Intelligence: A Mixed-Method Action Research Perspective,exclude,exclude,exclude,exclude
+WS00445,Beyond Code Generation: Reassessing Software Quality in AI-Assisted Development,exclude,exclude,exclude,exclude
+WS00446,AI assisted requirements engineering for system development,exclude,exclude,exclude,exclude
+WS00449,Digital Authority and the Reproduction of Gender Inequality: Addressing Gender Bias in Voice Assistant Development,exclude,exclude,exclude,exclude
+WS00450,Theoretical and methodological approaches to modernisation of IT specialist training in the context of sustainable development and digitalisation of education,exclude,exclude,exclude,exclude
+WS00451,Exploring the interdisciplinary linkages and structural changes among convergence majors in universities using co-classification network analysis,exclude,exclude,exclude,exclude
+WS00452,Navigating the AI Frontier: A Comprehensive Framework for Career Transition into AI Software Engineering,exclude,exclude,exclude,exclude
+WS00453,"Applications of Data Mining in Software Engineering: Techniques, Trends, and Case Studies",exclude,exclude,exclude,exclude
+WS00456,AUTOMATIC INTERPRETATION MODEL OF RADIOGRAPHIC BRAIN IMAGE AND ITS APLICATION IN THE PYTHON METHODS A SURVEY,exclude,exclude,exclude,exclude
+WS00457,Cybersecurity in the Age of Generative AI: Usable Security & Statistical Analysis of ThreatGPT,exclude,exclude,exclude,exclude
+WS00458,Automating Security Compliance in DevSecOps Through AI-Driven Policy Enforcement,exclude,exclude,exclude,exclude
+WS00463,ETHICS BY DESIGN E GOVERNANÇA DA INTELIGÊNCIA ARTIFICIAL PARA A GARANTIA DA CENTRALIDADE HUMANA,include,include,exclude,include
+WS00464,Decision support systems in manufacturing: a survey and future trends,exclude,exclude,exclude,exclude
+WS00466,The Effect of K-NN Algorithm Practice Chatbot Tutors on the Speed and Accuracy of Solving AI Problems in Vocational Schools,exclude,exclude,exclude,exclude
+WS00467,The Impact of AI-Assisted Coding Tools on Agile Software Development Practices: An Empirical Study,exclude,exclude,exclude,exclude
+WS00468,AI Driven Programming Mistake Analyser,exclude,exclude,exclude,exclude
+WS00470,Machine Learning Model Development for Adaptive Recruitment Recommendation System Based on Portfolio Analysis and Professional Network,exclude,exclude,exclude,exclude
+WS00471,Investment Portfolio Management System: A Survey,exclude,exclude,exclude,exclude
+WS00472,Machine Learning Model's Analysis The Success Factors Of Agile Project Management To Determine Project Success Rates,exclude,exclude,exclude,exclude
+WS00474,ECONOMIC FOUNDATIONS OF DECARBONIZATION: INTERNALIZATION OF ENVIRONMENTAL EXTERNALITIES AND IDENTIFICATION OF COLLABORATIVE DECARBONIZATION HUBS,exclude,exclude,exclude,exclude
+WS00475,"Advanced Architectural Frameworks for Scalable, Production-Grade Agentic RAG Pipelines",include,include,include,include
+WS00476,Trust in the Unknown: Bridging Socio-Technical Gaps in the Trustworthiness of Emerging Electronic Identification Systems,exclude,exclude,exclude,exclude
+WS00478,"Design of Advanced Generic Model, EbereDimMT004 for Product Quality Technological Maturity Assessment of Metal Hybrid Manufacturing Technology by Membership Function",exclude,exclude,exclude,exclude
+WS00480,Artificial Intelligence and Management of Dualities in Software Development Companies,exclude,exclude,exclude,exclude
+WS00481,Centralization of personal data protection rules as an engineering strategy for reducing privacy defects in enterprise systems,exclude,exclude,exclude,exclude
+WS00482,A data science approach to candidate gene selection of pain regarded as a process of learning and neural plasticity,exclude,exclude,exclude,exclude
+WS00486,An Information System for Private Dental Clinic with Integration of Chat-Bot System: A Project Development Plan,exclude,exclude,exclude,exclude
+WS00489,Deep Learning for Software Defect Prediction: An LSTM-based Approach,exclude,exclude,exclude,exclude
+WS00490,A Study on the Development Trend of Artificial Intelligence Using Text Mining Technique: Focused on Open Source Software Projects on Github,exclude,exclude,exclude,exclude
+WS00491,Survey on Image Classification Methods,exclude,exclude,exclude,exclude
+WS00492,Software Bug Prediction Using Machine Learning Algorithms: An Empirical Study on Code Quality and Reliability,exclude,exclude,exclude,exclude
+WS00493,Intellifix: AI-Powered Automated Bug Tracking and Resolution System,exclude,exclude,exclude,exclude
+WS00494,"Balancing Performance, Cost, and Sustainability in Software Engineering",exclude,exclude,exclude,exclude
+WS00495,"The Age of Autonomous Agents: A Bibliometric Review of Agentic AI Architectures, Applications, and Emerging Challenges",exclude,exclude,exclude,exclude
+WS00496,Interview with Alessio Antonini,exclude,exclude,exclude,exclude
+WS00498,Analysis of AI Precision Education Strategy for Small Private Online Courses,exclude,exclude,exclude,exclude
+WS00500,Top-Down Modeling: A Shift in Building Full-Field Models for Mature Fields,exclude,exclude,exclude,exclude
+WS00501,Python source code Analysis for Bug Detection using Transformers,exclude,exclude,exclude,exclude
+WS00502,"Clinician Perspectives on Automated Facial Analysis for Pain Assessment: A Cross-Sectional Survey of Physicians, Advanced Practice Providers, and Nurses",exclude,exclude,exclude,exclude
+WS00503,Principals’ Integration of ICT in Curriculum Implementation for Sustainable Development,exclude,exclude,exclude,exclude
+WS00504,Generative AI and Technical Debt in Software Development: Productivity Gains versus Code Quality and Security Risk,exclude,exclude,exclude,exclude
+WS00505,"Assessment of Advanced Digital Technology and Platforms Adoption in Higher Learning Institutions in Rwanda. Case Study: University of Tourism, Technology, and Business Studies, Kigali",exclude,exclude,exclude,exclude
+WS00506,A scientific software architecture for the livestock domain,include,include,include,include
+WS00507,How Does the Use of Generative Artificial Intelligence Affect Employees’ Cognitive and Non-Cognitive Abilities? A Study Based on Social Learning Theory,exclude,exclude,exclude,exclude
+WS00508,MEASURING THE IMPACT OF GENERATIVE AI ON SOFTWARE TEAM PRODUCTIVITY AND OUTPUT QUALITY IN AGILE ENVIRONMENTS,exclude,exclude,exclude,exclude
+WS00509,A Hybrid Machine Learning and Retrieval-Augmented Generation Framework for GitHub Issue Classification and Codebase Analysis,exclude,exclude,exclude,exclude
+WS00510,"Project Management 5.0: Integrating Artificial Intelligence, Human Creativity, and Sustainable Innovation",exclude,exclude,exclude,exclude
+WS00516,The Asymmetric Machine: What the 2026 AI Index Tells Us About Where We Actually Are,exclude,exclude,exclude,exclude
+WS00517,GenAI and Precarity in Canadian Software Development: A Transfeminist Intersectional Analysis of Marginalized Workers’ Experiences,exclude,exclude,exclude,exclude
+WS00519,AI-Driven Automation of Software Testing to Enhance Software Quality and Enable Agentic AI,exclude,exclude,exclude,exclude
+WS00520,Parkinson’s Disease Detection from Handwriting Using VGG-16 and Random Forest,exclude,exclude,exclude,exclude
+WS00521,Decision support system to reveal future career over students' survey using explainable AI,exclude,exclude,exclude,exclude
+WS00523,Monitoring System For Classroom Session In Skill Training Program|Monitoring System For Classroom Session In Skill Training Program,exclude,exclude,exclude,exclude
+WS00526,YATSIDroid: an android malware detection framework based on artificial immune system,exclude,exclude,exclude,exclude
+WS00527,When AI Should Not Decide: Evidence Sufficiency and Decision Stability in Automated Job Interviews,include,include,exclude,include
+WS00528,"DESIGNING FOR WORKFORCE DEMAND: AN AGILE, AI-ASSISTED PROCESS FOR DEVELOPING AN APPLIED AI BACHELOR’S DEGREE",exclude,exclude,exclude,exclude
+WS00529,P-1980. Decoding the Complexity of Post COVID Conditions: Transcriptomic Analyses of Machine-Learning-Based Chronic Symptom Phenotypes,exclude,exclude,exclude,exclude
+WS00530,Teaching UX Design to Engineers in the Age of Artificial Intelligence: The Double Diamond as a Framework for Reskilling,exclude,exclude,exclude,exclude
+WS00531,A taxonomy for detecting and preventing temporal data leakage in machine learning-based build prediction: A dual-platform empirical validation,include,exclude,exclude,exclude
+WS00532,ANALYSIS OF FRESHMEN PERFORMANCE IN CALCULUS 1: CHALLENGES AND IMPROVEMENT PROPOSALS WITH TECHNOLOGICAL SOLUTIONS,exclude,exclude,exclude,exclude
+WS00534,Machine Learning-Based Software Defect Prediction and Its Application: A Systematic Review,exclude,exclude,exclude,exclude
+WS00535,Developing a new intelligent system for the diagnosis of oral medicine with case-based reasoning approach,exclude,exclude,exclude,exclude
+WS00537,DEVELOPER PRODUCTIVITY IN THE ERA OF ARTIFICIAL INTELLIGENCE AND MICROSERVICES: A CASE STUDY OF GITHUB COPILOT INTEGRATION AT DUOLINGO,exclude,exclude,exclude,exclude
+WS00538,IMPLEMENTATION OF CHATBOT USING TEMPLATE MATCHING AND ARTIFICIAL INTELLIGENCE METHOD TO INCREASE STUDENT READING INTEREST,include,include,include,include
+WS00539,Implementation Chatbot on Whatsapp Using Artificial Intelligence With Natural Language Processing Method,exclude,include,exclude,exclude
+WS00540,Effective Approach for Fine-Tuning Pre-Trained Models for the Extraction of Texts From Source Codes,exclude,exclude,exclude,exclude
+WS00541,Skúsenosti študentov bakalárskeho štúdia pri tvorbe digitálnej pojmovej mapy s využitím Bloomovej taxonómie a kritického myslenia,exclude,exclude,exclude,exclude
+WS00543,"Perspectives of Nigerian Graduates on Curriculum Reengineering, Acquisition of Emerging Technologies, and Job Creation: A Descriptive Study",exclude,exclude,exclude,exclude
+WS00544,"AI in Test Automation: Overcoming Challenges, Embracing Imperatives",exclude,exclude,exclude,exclude
+WS00545,Implementación de un Skill de Alexa como asistente virtual por voz para la validación de la estructura de los cursos en LMS Canvas,exclude,include,exclude,exclude
+WS00546,Operationalizing Supply-Chain Hygiene in Graduate IS Education: A Hands-On Module for Secure Software and AI/ML Pipelines,include,include,include,include
+WS00547,Skills' sets and shared benefits: perceptions of resettled people from the Yangtze-Huai River Diversion Project in China,exclude,exclude,exclude,exclude
+WS00551,Evolving funding strategies for research software: Insights from an international survey of research funders,exclude,exclude,exclude,exclude
+WS00553,A Survey of Methods for Collective Communication Optimization and Tuning,exclude,exclude,exclude,exclude
+WS00555,AI-Based Testing Using NLP Algorithm On Eggsperts Website Functionality Using Boundary Value Analysis Technique,exclude,exclude,exclude,exclude
+WS00557,Jurnal Farid-1,exclude,exclude,exclude,exclude
+WS00558,The Master’s Degree Boom: How Universities Expanded Supply as Employers Reduced Demand,exclude,exclude,exclude,exclude
+WS00559,Design principles for process improvement and innovation systems,exclude,exclude,exclude,exclude
+WS00560,From Start-Up to Scale-Up: Organizational Growth Challenges in Tech-Start-Ups in China,exclude,exclude,exclude,exclude
+WS00561,From Theory to Practice: Integrating Problem-Solving Exercises to Strengthen Computational Thinking,exclude,exclude,exclude,exclude
+WS00562,HR digital transformation: enhancing human resource management through technology,exclude,exclude,exclude,exclude
+WS00564,Large-scale proteomics in the first trimester of pregnancy predict psychopathology and temperament in preschool children: an exploratory study,exclude,exclude,exclude,exclude
+WS00566,Transformation of Approaches to Teaching Programming and Software Development under Influence of Generative AI,exclude,exclude,exclude,exclude
+WS00569,Toward experiment-driven and AI-enhanced driving behavioral research,exclude,exclude,exclude,exclude
+WS00570,Prediction of software defects by knowledge graph and genetic algorithm,exclude,exclude,exclude,exclude
+WS00571,Quantitative Indicator for Objective Assessment of Software Process Quality and Performance,exclude,exclude,exclude,exclude
+WS00572,Semi-Automated Approach for Evaluation of Software Defect Management Process using ML Approach,exclude,exclude,exclude,exclude
+WS00573,Development of an AI Chatbot for Interviewing Sexual Violence Victims and Implications for the Criminal Justice Policy,exclude,exclude,exclude,exclude
+WS00574,Rancang Bangun Aplikasi Zona Sehat Berbasis Android dan Metode Waterfall di Klinik Kampus INSTIDLA,exclude,exclude,exclude,exclude
+WS00575,POTENCIALIDADES E DESAFIOS DO GITHUB COPILOT COMO FERRAMENTA DA INTELIGÊNCIA ARTIFICIAL,exclude,exclude,exclude,exclude
+WS00576,Continuous Cloud Security Assurance for SAP Environments through Machine Learning-Enabled DevSecOps Automation,exclude,include,exclude,exclude
+WS00577,Evaluating the Impact of Reinforcement Learning on Autonomous CI/CD Workflow Optimization,exclude,exclude,exclude,exclude
+WS00578,DEVOPS AND DATAOPS AS A UNIFIED ENGINEERING MODEL FOR DATA LIFECYCLE MANAGEMENT IN AN ORGANIZATION,exclude,include,exclude,exclude
+WS00579,Internships in Clinical Data Science: A Brief Report,exclude,exclude,exclude,exclude
+WS00580,DAVOPS AND DATAOPS AS A UNIFIED ENGINEERING MODEL FOR SUPPORTING THE DATA LIFECYCLE IN ORGANIZATIONS,exclude,include,exclude,exclude
+WS00582,APLIKASI CHATBOT SEBAGAI LAYANAN LIVE CHAT UNTUK PENERIMAAN MAHASISWA BARU MENGGUNAKAN METODE WORD STEMMING DENGAN REGULAR EXPRESSION PATTERN MATCHING,exclude,include,exclude,exclude
+WS00585,TRACEABILITY SYSTEM STRUCTURE DESIGN FOR FISH AND FISH PRODUCTS BASED ON SUPPLY CHAIN ACTORS NEEDS,exclude,exclude,exclude,exclude
+WS00586,FRAMEWORK OF AUTOMATION OF PRODUCTION SYSTEMS IN THE INDUSTRY 5.0 CONCEPT,exclude,exclude,exclude,exclude
+WS00587,Revolutionizing Journal Publishing: Unleashing The Power Of Web-Based Chatbot Development With Dialogflow And Natural Language Processing,include,include,include,include
+WS00588,Understanding the Views of Health Care Professionals on the Usability and Utility of Virtual Reality Multidisciplinary Team Meetings: Usability and Utility Study,exclude,exclude,exclude,exclude
+WS00589,Using AI Agents in Software Requirements,exclude,exclude,exclude,exclude
+WS00590,Einstein GPT in Practice: Empowering Salesforce Developers and Admins with Generative AI,exclude,exclude,exclude,exclude
+WS00591,A Survey on Chatbots in Healthcare Domain,exclude,exclude,exclude,exclude
+WS00592,A Literature-Grounded Holistic Sprint-Level Framework for Technical Debt Risk Prediction and Actionable Intervention in Agile Software Projects,exclude,exclude,exclude,exclude
+WS00593,Intelligent Test Data Generation for Conversational AI Systems: A Comprehensive Review,exclude,exclude,exclude,exclude
+WS00594,Creating a standardized tool for the evaluation and comparison of artificial intelligence-based computer-aided detection programs in colonoscopy: a modified Delphi approach,exclude,exclude,exclude,exclude
+WS00595,Metamorphic Fairness Testing of Retrieval-Augmented Generation: Diagnosing Retriever Bias and Evaluating Graph-based Mitigation,include,include,include,include
+WS00596,The Many Faces of Cognitive Labs in Educational Measurement,exclude,exclude,exclude,exclude
+WS00598,"Deployment of ecologically responsible technology by the zepto enterprise in Bangalore, India : An analysis using the UTAUT model",exclude,exclude,exclude,exclude
+WS00599,Nurse and Other Healthcare Managers' Experiences and Recommendations for Patient Incident Reporting Processes and Real-Time Software Development: A Qualitative Study,exclude,exclude,exclude,exclude
+WS00601,Functional and Technical Aspects of Self-management mHealth Apps: Systematic App Search and Literature Review,exclude,include,exclude,exclude
+WS00602,Gesture Classification with Low-Cost Capacitive Sensor Array for Upper Extremity Rehabilitation,exclude,exclude,exclude,exclude
+WS00607,INFERTILITY IN NORTHERN REMOTE COMMUNITIES: EXPANDING CARE THROUGH THE ETHICAL USE OF AI,exclude,exclude,exclude,exclude
+WS00608,Designing the Framework for Adopting Artificial Intelligence Technology in Iran’s Sports Services,exclude,exclude,exclude,exclude
+WS00609,Large language models for personalized feedback and communicative skills in english learning: a systematic review,exclude,exclude,exclude,exclude
+WS00611,THE METAFORMAL SYSTEM: COMPLETING THE THEORY OF LANGUAGE,exclude,exclude,exclude,exclude
+WS00612,DeepFork: Supervised Prediction of Information Diffusion in GitHub,exclude,exclude,exclude,exclude
+WS00613,Analysis of cognitive processes applying virtual reality for the teaching-learning of Alternative Dispute Resolution (ADR) in Mexico,exclude,exclude,exclude,exclude
+WS00614,What does generative AI mean for my professional competence? Insights into the perspectives of digital creative professionals,exclude,exclude,exclude,exclude
+WS00616,QModel: A Time-Aware GitHub Mining Framework for Empirical Software Quality Studies,exclude,exclude,exclude,exclude
+WS00618,The Big Five Personality Traits and Their Variations Across IT Job Positions,exclude,exclude,exclude,exclude
+WS00619,From fit and innovativeness to adoption: How perceived innovation shapes software developers' use of generative AI,exclude,exclude,exclude,exclude
+WS00620,Variations of Architectures and Applications of Quantum Generative Adversarial Networks,exclude,exclude,exclude,exclude
+WS00621,The Convergence of Computer Engineering and Artificial Intelligence: Exploring Modern Software Developments,include,include,exclude,include
+WS00622,PREDICTIVE Modeling of Student Retention Across Different Student Cohorts Using Machine LEARNING,include,include,include,include
+WS00623,Implementation of Digital Technologies in Financial Management,exclude,exclude,exclude,exclude
+WS00624,Application of an Innovative Methodology to Build Infrastructure for Digital Transformation of Health Systems: Developmental Program Evaluation,exclude,exclude,exclude,exclude
+WS00625,Design and Evaluation Framework for a Custom GPT Model for Teaching the Kuwaiti Arabic Dialect,exclude,exclude,exclude,exclude
+WS00626,An Ai-Driven Framework for Personalized Fashion Design Generation and Customization,exclude,include,include,include
+WS00627,An Intelligent Framework for AI-Based Automated Software Testing and Defect Prediction,exclude,exclude,exclude,exclude
+WS00628,"The Effects of GitHub Copilot on Computing Students' Programming Effectiveness, Efficiency, and Processes in Brownfield Coding Tasks",exclude,exclude,exclude,exclude
+WS00629,Assessment of it Systems Architecture in the Context of Big Data Processing for Smart Cities Development,exclude,exclude,exclude,exclude
+WS00630,An empirical comparison of AI assisted software refactoring tools,exclude,exclude,exclude,exclude
+WS00631,Analysis of Smart Tax System Scenarios and Executive Strategies in Iran,exclude,exclude,exclude,exclude
+WS00632,Accelerating Mobile Application Development and Testing with Artificial Intelligence: A Systematic Literature Review,exclude,exclude,exclude,exclude
+WS00633,"Cognitive Debt and the Regulatory Blind Spot: Bridging Neurocognitive Evidence, Practitioner Observation and the EU AI Act on AI in Education",exclude,exclude,exclude,exclude
+WS00634,Kompetensi Ilokusioner dan Literasi Visual sebagai Determinan Efektivitas Komunikasi dalam Praktik Vibecoding,exclude,exclude,exclude,exclude
+WS00635,"When AI Agrees Too Much: Causes, Risks, and Mitigation Strategies for Sycophancy in Large Language Models",include,exclude,exclude,exclude
+WS00636,ChatGPT Enhances Programming Skills of Computer Engineering Students,exclude,exclude,exclude,exclude
+WS00637,HUMAN - AI COLLABORATION IN SECURE SYSTEM DEVELOPMENT: DECISION PROCESSES AND ORGANIZATIONAL IMPLICATIONS,exclude,exclude,exclude,exclude
+WS00638,Does AI Enhance or Replace Human Productivity? Evidence from Service and Manufacturing Sectors,exclude,exclude,exclude,exclude
+WS00639,PENGEMBANGAN SISTEM INFORMASI KETERSEDIAAN BARANG BERBASIS WEB DENGAN INTEGRASI KECERDASAN BUATAN UNTUK OPTIMALISASI MANAJEMEN STOK,exclude,include,exclude,exclude
+WS00640,Calculation of Stability Number of Tetrapods Using Weights and Biases of ANN Model,exclude,exclude,exclude,exclude
+WS00641,Evaluating Feedback-Driven Black-Box Processes via Stochastic Modeling and Simulation,include,exclude,exclude,exclude
+WS00643,Software Bill of Materials in Software Supply Chain Security A Systematic Literature Review,exclude,exclude,exclude,exclude
+WS00645,An Empirical Study on the Amount of Changes Required for Merge Request Acceptance,exclude,exclude,exclude,exclude
+WS00646,"The Authenticity Threshold in Generative AI Marketing: Exploring When Consumers Accept, Question, or Reject AI-Created Brand Stories, Content, and Persuasive Communication",exclude,exclude,exclude,exclude
+WS00647,A Review on Modeling the Drying Kinetics of Agricultural Bio Materials and Wastes,exclude,exclude,exclude,exclude
+WS00648,The Human-in-the-Loop Dilemma,include,include,include,include
+WS00649,A GeoAI-Driven and Decision-Oriented Methodology for Multi-Hazard Early Warning System Development,include,include,exclude,include
+WS00650,How to make intelligent automation projects agile? Identification of success factors and an assessment approach,exclude,include,exclude,exclude
+WS00651,Job Evolution and Automation in Africa and Emerging Markets: A Data-Guided Analysis of Task Transformation and Policy Implications,exclude,exclude,exclude,exclude
+WS00652,The Integration of Large Language Models in Financial Services: From Fraud Detection to Generative AI Applications,exclude,exclude,exclude,exclude
+WS00654,Blockchain-Enhanced AI: Securing Data Pipelines in Hybrid Cloud Environments,include,include,include,include
+WS00655,Digital Entrepreneurial Behaviour of Millennials in the Fourth Industrial Revolution in Southwest Nigeria,exclude,exclude,exclude,exclude
+WS00657,Evidence About Programmers for Programming Language Design (Dagstuhl Seminar 18061),exclude,exclude,exclude,exclude
+WS00659,Design and Implementation of an AI-Driven Weather Prediction and Decision Support System for Disaster Risk Response and Rescue Deployment Optimization,include,include,include,include
+WS00660,Comparison Between Machine Learning Based Models and Traditional Fault Prediction Approaches for Upgrading Software Reliability,exclude,exclude,exclude,exclude
+WS00661,AVALIAÇÃO DE MODELOS DE PREDITIVOS DE REGRESSÃO PARA ESTIMAR ESFORÇO DE SOFTWARE,exclude,exclude,exclude,exclude
+WS00663,How Do Developers Interact with AI? An Exploratory Study on Modeling Developer Programming Behavior,exclude,exclude,exclude,exclude
+WS00664,Dynamical Systems: Assistive Robots and Autonomous Cars - eScholarship,exclude,exclude,exclude,exclude
+WS00665,Digital transformation and the accounting for intangible assets in the public sector,exclude,exclude,exclude,exclude
+WS00666,AI-Powered Mock Interview Platform with NLP And Speech Analysis for Personalized Feedback,exclude,exclude,exclude,exclude
+WS00668,"THE STATUS OF ARTIFICIAL INTELLIGENCE IN THE DEVELOPER COMMUNITY: A LITERATURE REVIEW OF STATISTICS, TRENDS, AND EXPECTATIONS CURRENT ADOPTION PATTERNS, EMERGING TRENDS, AND FUTURE OUTLOOK (2023–2026)",exclude,exclude,exclude,exclude
+WS00669,Artificial Intelligence and Employee Performance in Organizations: A Descriptive Study,exclude,exclude,exclude,exclude
+WS00673,Impact of AI-Enhanced Agile Practices on Software Quality and Delivery Speed,exclude,exclude,exclude,exclude
+WS00677,Ration Guru: Implementation of an Advance Method to Simplified Stocking,exclude,exclude,exclude,exclude
+WS00678,Trustworthy Enough? Examining Trustworthiness Assessments of Large Language Model-Based Medical Agents,exclude,exclude,exclude,exclude
+WS00679,"AI-DRIVEN DECISION SUPPORT FOR SME DIGITAL TRANSFORMATION AND FINANCIAL RESILIENCE: EVIDENCE FROM EAST JAVA, INDONESIA",exclude,exclude,exclude,exclude
+WS00681,An empirical analysis of threshold techniques for identifying faulty classes in object oriented software systems,exclude,exclude,exclude,exclude
+WS00682,RANCANG BANGUN APLIKASI JADWAL KAJIAN ISLAM BERBASIS ANDROID PADA PERUSAHAAN SD TECHNOLOGIES,exclude,exclude,exclude,exclude
+WS00683,AI Adoption and National Economic Competitiveness: A Comparative Study of Industrial and Economic Leadership in Pakistan and the UK,exclude,exclude,exclude,exclude
+WS00685,Gestión de Proyectos 5.0: El Fin del Project Manager Tradicional,exclude,exclude,exclude,exclude
+WS00686,Predictive Validation of Banking APIs and Transaction Workflows Using Machine Learning-Based Defect Detection Model,exclude,exclude,exclude,exclude
+WS00687,Interactive Gesture-Based Assessment for Preschool Hakka Language Learning: An Innovative Approach to Assessing Children's Proficiency,exclude,exclude,exclude,exclude
+WS00688,Machine Design and Development of CoreXY FDM 3D Printer for Learning,exclude,exclude,exclude,exclude
+WS00689,FORCAS: A Least Squares-Based Forecasting Application for Business Sales Budgeting,exclude,exclude,exclude,exclude
+WS00690,Zero-touch DevOps: A GenAI-orchestrated SDLC automation framework,exclude,exclude,exclude,exclude
+WS00691,A pragmatic analysis of text-based sentiment analysis models from an analytical perspective,exclude,exclude,exclude,exclude
+WS00692,The Role of Generative Pre-trained Transformers (GPT) in Recreational Tourism: An Interview with ChatGPT,exclude,exclude,exclude,exclude
+WS00693,Nani AGI: A Personalized Multimodal AI Architecture,exclude,exclude,exclude,exclude
+WS00695,An Interactive Affective Computing Framework Utilizing NoSQL Architecture and Explainable Large Language Models for Real-Time Cognitive State Tracking,include,include,include,include
+WS00696,Aplikasi Chatbot sebagai Layanan Informasi Virtual pada Website Infinite Learning,include,include,exclude,include
+WS00697,The AI-FinTech Entrepreneurial Ecosystem: Exploring How Intelligent Financial Technologies and Algorithmic Digital Visibility Transform Opportunity Recognition and Venture Growth. A Comparative Study of Pakistan and China,exclude,exclude,exclude,exclude
+WS00698,Design and Development of an Incident Reporting Mobile Application,exclude,exclude,exclude,exclude
+WS00699,Adoption and Impact of Generative AI: Perspectives from South African Tech Entrepreneurs,exclude,exclude,exclude,exclude
+WS00700,Exploring Attitudes Toward AI-Based Contactless Sensors in Health Among Five Stakeholder Groups: Qualitative Study,exclude,exclude,exclude,exclude
+WS00701,Optimizing Temporal Capital: How Big Tech Imagines Time as Auditable,exclude,exclude,exclude,exclude
+WS00702,Research and Innovation in Mainframe Application Modernization,exclude,exclude,exclude,exclude
+WS00703,An Improved Quantum Software Challenges Classification Approach using Transfer Learning and Explainable AI,exclude,exclude,exclude,exclude
+WS00705,Generative AI and Agentic Orchestration for Autonomous Data Engineering in Multi-Domain Enterprise Analytics Platforms,exclude,exclude,exclude,exclude
+WS00706,Intelligent Failure Prediction in CI/CD Pipelines Using Machine Learning Models for Enterprise Quality Assurance,exclude,exclude,exclude,exclude
+WS00708,Engaging STEM Ethics Education,exclude,exclude,exclude,exclude
+WS00710,Pengembangan Aplikasi Kakao Assistant Berbasis Flutter dan Large Language Model sebagai Asisten Virtual Petani Kakao di Bali,include,include,include,include
+WS00711,DIGITAL TRANSFORMATION MARKETING STRATEGY FOR SECURITY SERVICES: A NICE MARKETING MIX APPROACH FOR AI AND IOT ADOPTION IN EMERGING MARKETS,exclude,exclude,exclude,exclude
+WS00714,Comparative Research of Traditional vs. Modern Elicitation Techniques in Requirement Engineering,exclude,exclude,exclude,exclude
+WS00715,Modeling a Competence-based Industry Role Selection System for University Graduates Using Machine Learning,include,include,include,include
+WS00716,"AI-enabled fraud detection, prevention, and perpetration in nursing credential evaluation: A scoping study",exclude,exclude,exclude,exclude
+WS00717,Auditable AI Ethics in Education: Developing Measurable Competencies for Sustainable Development across K-12 and University Curricula,exclude,exclude,exclude,exclude
+WS00719,КОМПЕТЕНТНІСНИЙ ПІДХІД У ПІДГОТОВЦІ ІТ-ФАХІВЦІВ: ВІДПОВІДНІСТЬ ВИМОГАМ РИНКУ ПРАЦІ ТА СТАНДАРТАМ ВИЩОЇ ОСВІТИ,exclude,exclude,exclude,exclude
+WS00720,Development and validation of AI-based chatbot for self-management in liver transplant recipients,exclude,include,include,include
+WS00724,Communique: a planning-based sequence diagrams generator,exclude,exclude,exclude,exclude
+WS00726,Pengaruh Faktor Kepuasan Pengguna Terhadap Perancangan Mock-Up Aplikasi Pembelajaran Berbasis AI,exclude,exclude,exclude,exclude
+WS00727,Penerapan User Centered Design pada Perancangan Sistem Informasi Pelayanan Publik dengan Fitur Geospatial Visualization pada Layanan Aduan dan Fitur Chatbot Ai Studi Kasus Polres Tulungagung.,exclude,exclude,exclude,exclude
+WS00728,Development of the accounting system in the digital economy,exclude,exclude,exclude,exclude
+WS00729,Unlocking Hidden Demand: Utilizing Computer Vision for Street-Hailing Optimization in a Taxi Company in Jakarta,exclude,exclude,exclude,exclude
+WS00730,Adaptive Risk Management in Agile Projects Using Predictive Analytics and Real-Time Velocity Data Visualization Dashboard,exclude,exclude,exclude,exclude
+WS00731,"АЛГОРИТМ ІДЕНТИФІКАЦІЇ, ПРІОРИТЕЗАЦІЇ ТА ІЄРАРХІЧНОЇ КЛАСИФІКАЦІЇ РИЗИКІВ ЗАБЕЗПЕЧЕННЯ ЯКОСТІ ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ З УРАХУВАННЯМ ТИПУ ІТ-ПРОДУКТУ",exclude,exclude,exclude,exclude
+WS00734,Evaluation of human and AI cooperation in pair programming on the example of CodeLlama and GPT-4,exclude,exclude,exclude,exclude
+WS00735,Implementing agentic AI in project management: an evidence-based framework and maturity model from systematic analysis,exclude,exclude,exclude,exclude
+WS00736,The mechanism of new quality productivity empowered by AI on the multi-level development of the smart city-urbanization-low-carbon city system,exclude,exclude,exclude,exclude
+WS00741,Strategic scenarios of macro talent management in Ukraine’s post-war industrial reconstruction based on human-centricity,exclude,exclude,exclude,exclude
+WS00742,Development of a Health Claim Verification Application using the Agile Method at Hospital X,include,include,include,include
+WS00743,Evaluating the Effectiveness of ChatGPT in Web-Based Information Systems: An Empirical Study on User Interaction and System Performance,exclude,exclude,exclude,exclude
+WS00745,Which Design Decisions in AI-enabled Mobile Applications Contribute to Greener AI?,exclude,exclude,include,exclude
+WS00746,Enhancing cybersecurity through script development using machine and deep learning for advanced threat mitigation,exclude,exclude,exclude,exclude
+WS00747,Automated Z-Score method for fraud detection in rural credit banks,exclude,exclude,exclude,exclude
+WS00748,"Transforming DevOps with artificial intelligence: A deep dive into intelligent automation, predictive analytics, and resilient system design",exclude,exclude,exclude,exclude
+WS00749,Laissez-faire or policy intervention: How climate policy shape urban energy systems resilience,exclude,exclude,exclude,exclude
+WS00750,Application of large language models for machine learning interpretability in dynamic pricing,include,include,include,include
+WS00751,EBA (Engaged but Amotivated) in AI-enhanced EFL learning: a qualitative study from a Chinese higher vocational context,exclude,exclude,exclude,exclude
+WS00754,Mathematical Foundations of Machine Learning in Software Development,exclude,exclude,exclude,exclude
+WS00755,Balancing Blockchain and FDI: Implications for Financial Development Derived from Machine-learning Analysis,exclude,exclude,exclude,exclude
+WS00756,OBSERVATION SCHEME FOR ANALYZING INTERACTION IN OPEN SOURCE SOFTWARE PROJECTS,exclude,exclude,exclude,exclude
+WS00757,Brand Logos Recognition System Using Image Processing for Food and Beverage Brands,include,include,include,include
+WS00759,"NEURO-SYMBOLIC ARTIFICIAL INTELLIGENCE IN SOFTWARE SYSTEMS: INTEGRATION PATTERNS, EXPLAINABILITY, AND ROBUSTNESS",exclude,include,include,include
+WS00761,Algorithmic Authority Bias in AI-Assisted Learning: An Integrative Cognitive Framework,exclude,exclude,exclude,exclude
+WS00762,Characteristics of the management accounting system in the marketing activities of agricultural enterprises,exclude,exclude,exclude,exclude
+WS00763,"Sustainable Leadership, Entrepreneurial Bricolage, and Frugal Innovation: A Machine Learning Approach to Sustainable Performance",exclude,exclude,exclude,exclude
+WS00765,Designing and Implementing Robust Test Automation Frameworks using Cucumber-BDD and Java.,exclude,exclude,exclude,exclude
+WS00766,Use of an Integrated Knowledge Translation Approach to Develop an Electronic Patient-Reported Outcome System for Cancer Rehabilitation: Tutorial,exclude,include,exclude,exclude
+WS00767,Author-Driven Computable Data and Ontology Production for Taxonomists,exclude,exclude,exclude,exclude
+WS00769,[No title available],exclude,exclude,include,exclude
+WS00770,"The Half-Life of an Open Model: An Empirical Audit of Gating, Deletion, and Licensing Mutation in the Machine Learning Commons",include,include,exclude,include
+WS00771,Advances in Nanoemulsion Characterization Techniques and Their Role in Oil Displacement Mechanisms,exclude,exclude,exclude,exclude
+WS00774,"The Human Side of Algorithmic Management: Exploring How Employees Negotiate AI-Driven Performance Monitoring, Autonomy, Privacy, and Workplace Trust",exclude,exclude,exclude,exclude
+WS00776,A Study on the Priority of RoboAdvisor Selection Factors: From the Perspective of Analyzing Differences between Users and Providers Using AHP,exclude,exclude,exclude,exclude
+WS00777,A spatial decision support framework for equitable sensor network distribution in the smart city,exclude,exclude,exclude,exclude
+WS00781,"NBIC and DTRA, An Interagency Partnership to Integrate Analyst Capabilities",include,include,exclude,include
+WS00782,IMPACT OF PROBLEM-BASED LEARNING IN THE LECTURING OF MECHATRONIC ENGINEERS AT THE NATIONAL AUTONOMOUS UNIVERSITY OF MEXICO,exclude,exclude,exclude,exclude
+WS00783,Outsourcing in the digitalization age: transforming business processes for effective growth,exclude,exclude,exclude,exclude
+WS00784,Modelling of an IT enterprise management information system: conceptual foundations and structural-functional model,exclude,exclude,exclude,exclude
+WS00785,"Open data, explainable artificial intelligence and legal conditions for forming trusted data ecosystems",exclude,exclude,exclude,exclude
+WS00787,Beyond Open Research: Understanding What Matters for Quality and Reliability,exclude,exclude,exclude,exclude
+WS00793,Development of a Predictive Model for Forecasting Customer Satisfaction Levels in Enugu Electricity Distribution Company (EEDC) Using Data Mining Techniques.,include,include,include,include
+WS00794,Enhancing English Language Acquisition through ChatGPT: Use of Technology Acceptance Model in Linguistics,exclude,exclude,exclude,exclude
+WS00795,Methodological Framework for Modelling and Empirical Approaches (Deliverable D1.1 in the H2020 MSCA ITN project SHAPE-IT),exclude,exclude,exclude,exclude
+WS00799,Assessing the Growth and Challenges of Istanbul's Technology Sector A Comparative Analysis of Key Industry Players,exclude,exclude,exclude,exclude
+WS00805,The Cycles of Defense Acquisition Reform and What Comes Next,exclude,exclude,exclude,exclude
+WS00808,Advancing Dementia Care: Memory Aid Technology and Data‐Driven Insights for Autonomy at Home,exclude,exclude,exclude,exclude
+WS00811,Web Based Predictive Inventory Healthcare Management System Using Eclat Algorithm and Hierarchical Clustering,include,include,include,include
+WS00816,Geotutor: Tutor inteligente para la enseñanza aprendizaje de la geometría del espacio en la educación preuniversitaria,exclude,exclude,exclude,exclude
+WS00819,Real time monitoring system for traffic from Twitter stream analysis,exclude,exclude,exclude,exclude
+WS00823,Research progress on multi-physics field coupling and optimization control technology in the electric arc furnace steelmaking process,exclude,exclude,exclude,exclude
+WS00829,Development and use of flexible project management methods in the tasks of modeling complex information-measuring and control systems. Part 1. Questions of logical modeling with an interdisciplinary approach,exclude,exclude,exclude,exclude
+WS00832,Towards effective semantic annotation for mobile and edge services for Internet-of-Things ecosystems,exclude,exclude,exclude,exclude

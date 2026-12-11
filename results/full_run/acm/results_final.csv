@@ -1,0 +1,90 @@
+paper_id,title,model_1_decision,model_2_decision,model_3_decision,final_decision
+AC00002,Large Language Models for Constructing and Optimizing Machine Learning Workflows: A Survey,exclude,exclude,include,exclude
+AC00003,Usage of Generative Artificial Intelligence for the Design of Graphic User Interfaces: Initial Approaches,exclude,exclude,exclude,exclude
+AC00005,"Agents in software engineering: survey, landscape, and vision",exclude,exclude,exclude,exclude
+AC00006,Research on AI-empowered Software Engineering Teaching--A Case Study of the Intelligent Wargame Simulation System,exclude,exclude,exclude,exclude
+AC00007,Towards Trustworthy AI Engineering - A Case Study on integrating an AI audit catalog into MLOps processes,include,include,include,include
+AC00008,Exploring Generative AI for Learning Experiences and Instructional Practices in Software Engineering Education,exclude,exclude,exclude,exclude
+AC00009,Empirical benchmarking of large language models for data science coding: a multidimensional evaluation,exclude,exclude,exclude,exclude
+AC00010,Empowering Computing Students with Large Language Models by Developing an Escape Room Game,include,include,exclude,include
+AC00011,On the Flakiness of LLM-Generated Tests for Industrial and Open-Source Database Management Systems,exclude,exclude,exclude,exclude
+AC00012,Flaky Tests in a Large Industrial Database Management System: An Empirical Study of Fixed Issue Reports for SAP HANA,exclude,exclude,exclude,exclude
+AC00013,PACGBI: A CI/CD Pipeline for LLM-assisted Code Generation of Web Front End,exclude,exclude,exclude,exclude
+AC00014,GenAI Is No Silver Bullet for Qualitative Research in Software Engineering,exclude,exclude,exclude,exclude
+AC00018,When code smells meet ML: on the lifecycle of ML-specific code smells in ML-enabled systems,include,include,include,include
+AC00020,Trustworthy AI in practice: an analysis of practitioners' needs and challenges,include,include,include,include
+AC00021,Greening AI-enabled Systems with Software Engineering: A Research Agenda for Environmentally Sustainable AI Practices,exclude,exclude,exclude,exclude
+AC00022,Designing a CURE for CS1,exclude,exclude,exclude,exclude
+AC00023,Artificial Intelligence vs. Software Engineers: An Empirical Study on Performance and Efficiency using ChatGPT,exclude,exclude,exclude,exclude
+AC00024,How Do Communities of ML-Enabled Systems Smell? A Cross-Sectional Study on the Prevalence of Community Smells,include,include,include,include
+AC00025,Testing machine learning systems in industry: an empirical study,include,include,include,include
+AC00026,Experiences Developing a Computer Vision SDK for Mobile Apps,include,include,include,include
+AC00028,"Introducing dependency, exception and encapsulation metrics for object-oriented defect prediction: Complementarity with CK/MOOD metrics through empirical machine learning and statistical validation",exclude,exclude,exclude,exclude
+AC00029,Why Large Language Models will (not) Kill Software Engineering Research,exclude,exclude,exclude,exclude
+AC00031,JEMMA: An extensible Java dataset for ML4Code applications,include,exclude,exclude,exclude
+AC00033,WSESE '25: Proceedings of the 2025 IEEE/ACM International Workshop on Methodological Issues with Empirical Studies in Software Engineering,exclude,exclude,exclude,exclude
+AC00034,A Survey on Deep Learning for Software Engineering,exclude,exclude,exclude,exclude
+AC00035,An Empirical Study of Self-Admitted Technical Debt in Machine Learning Software,include,include,include,include
+AC00036,Fingerprinting AI Coding Agents on GitHub,include,exclude,exclude,exclude
+AC00037,Report of the 8th Workshop on Empirical RequirementsEngineering (EmpiRE 2023),exclude,exclude,exclude,exclude
+AC00038,Surveying the Benchmarking Landscape of Large Language Models in Code Intelligence,exclude,exclude,exclude,exclude
+AC00039,"Collaborative, Open, and Automated Data Science",include,exclude,include,include
+AC00040,Using Logs Data to Identify When Software Engineers Experience Flow or Focused Work,exclude,exclude,exclude,exclude
+AC00041,Unmasking Data Secrets: An Empirical Investigation into Data Smells and Their Impact on Data Quality,include,include,include,include
+AC00042,Predictive Models in Software Engineering: Challenges and Opportunities,exclude,exclude,exclude,exclude
+AC00044,Interoperability in Deep Learning: A User Survey and Failure Analysis of ONNX Model Converters,include,include,include,include
+AC00046,On the Reruns of GitHub Actions Workflows,exclude,exclude,exclude,exclude
+AC00047,Machine learning-based test smell detection,exclude,exclude,exclude,exclude
+AC00048,On Reporting Performance and Accuracy Bugs for Deep Learning Frameworks: An Exploratory Study from GitHub,include,include,include,include
+AC00049,Unraveling the Key of Machine Learning-based Android Malware Detection,exclude,include,exclude,exclude
+AC00050,Contract-based Validation of Conceptual Design Bugs for Engineering Complex Machine Learning Software,exclude,exclude,exclude,exclude
+AC00051,FairRF: Multi-Objective Search for Single and Intersectional Software Fairness,include,include,include,include
+AC00053,What causes exceptions in machine learning applications? Mining machine learning-related stack traces on Stack Overflow,include,include,include,include
+AC00055,Brazilian Data Scientists: Revealing their Challenges and Practices on Machine Learning Model Development,include,include,include,include
+AC00056,Unveiling Inclusiveness-Related User Feedback in Mobile Applications,exclude,exclude,exclude,exclude
+AC00057,Evaluating Capabilities and Perspectives of Generative AI Tools in Smart Contract Development,exclude,exclude,exclude,exclude
+AC00059,Interactive Machine Learning for User-Innovation Toolkits : an Action Design Research Approach,include,include,include,include
+AC00060,Putting Machine Learning into Production Systems: Data validation and software engineering for machine learning,include,include,include,include
+AC00061,PeaTMOSS: A Dataset and Initial Analysis of Pre-Trained Models in Open-Source Software,include,include,exclude,include
+AC00062,A Hybrid Data and Hypothesis-Driven Model for Software Development in Support of the Machine-Learning Paradigm,include,include,include,include
+AC00063,Online Experimentation in Automotive Software Engineering,exclude,exclude,exclude,exclude
+AC00064,Classification of Software Engineering Contributions to Support Validation Techniques and Research Applications,exclude,exclude,exclude,exclude
+AC00066,Generative Pre-Trained Transformer (GPT) Models as a Code Review Feedback Tool in Computer Science Programs,exclude,exclude,exclude,exclude
+AC00067,Prototyping the Developer Experience for Data Science Practitioners and Instructors,include,include,exclude,include
+AC00068,10 Years Later: Revisiting How Developers Search for Code,exclude,exclude,exclude,exclude
+AC00069,Building sankie: an AI platform for DevOps,exclude,exclude,exclude,exclude
+AC00070,API recommendation for machine learning libraries: how far are we?,include,exclude,exclude,exclude
+AC00071,Developer-Driven Code Smell Prioritization,exclude,exclude,exclude,exclude
+AC00072,An Empirical Study of Artifacts and Security Risks in the Pre-trained Model Supply Chain,include,include,include,include
+AC00073,"To Be, or to Be Otherwise? Silicon Souls in Search of Dasein and Authentic Human Engagement in the Age of Generative AI",exclude,exclude,exclude,exclude
+AC00074,Prompting somatic practice performance with AI-facilitated peer-assisted learning: A self-determination theory perspective,exclude,exclude,exclude,exclude
+AC00076,Testing Artificial Intelligence-Based Software Systems,include,exclude,include,include
+AC00077,Can We Use SE-specific Sentiment Analysis Tools in a Cross-Platform Setting?,exclude,exclude,exclude,exclude
+AC00078,Exploring students’ emotions towards programming: Analysing sentiments using concurrent conversion mixed methods,exclude,exclude,exclude,exclude
+AC00079,Automatic Unit Test Generation for Machine Learning Libraries: How Far Are We?,include,include,include,include
+AC00080,Text classification on software requirements specifications using transformer models,exclude,exclude,exclude,exclude
+AC00081,Detecting bad smells with machine learning algorithms: an empirical study,exclude,exclude,exclude,exclude
+AC00082,“I see models being a whole other thing”: an empirical study of pre-trained model naming conventions and a tool for enhancing naming consistency,include,include,include,include
+AC00084,Recommender Systems for Grocery Retail - A Machine Learning Approach,exclude,exclude,exclude,exclude
+AC00085,The ACM SIGSOFT Paper and Peer Review Quality Initiative: Status Report,exclude,exclude,exclude,exclude
+AC00086,Mallard: Turn the Web into a Contextualized Prototyping Environment for Machine Learning,exclude,include,exclude,exclude
+AC00087,Understanding Student Interactions in Capstone Courses to Improve Learning Experiences,exclude,exclude,exclude,exclude
+AC00088,The evolution of continuous experimentation in software product development: from data to a data-driven organization at scale,exclude,exclude,exclude,exclude
+AC00089,Student Attitudes During the Pilot of the Computer Science Frontiers Course,exclude,exclude,exclude,exclude
+AC00090,Method Level Refactoring Prediction on Five Open Source Java Projects using Machine Learning Techniques,exclude,exclude,exclude,exclude
+AC00091,Software change prediction: a literature review,exclude,exclude,exclude,exclude
+AC00092,Leveraging Vulnerability Discovery Strategies for Secure Development of Supervised Learning Projects,include,exclude,include,include
+AC00093,Technical Debt: A Research Roadmap Report on the Eighth Workshop on Managing Technical Debt (MTD 2016),exclude,exclude,exclude,exclude
+AC00094,Testing Environmental Models supported by Machine Learning,exclude,include,include,include
+AC00095,Context-Aware Contracts,include,include,include,include
+AC00096,Applications of Machine Learning to Facilitate Software Engineering and Scientific Computing,exclude,exclude,exclude,exclude
+AC00097,Feature Selection Techniques to Counter Class Imbalance Problem for Aging Related Bug Prediction: Aging Related Bug Prediction,exclude,exclude,exclude,exclude
+AC00098,Data-Driven Predictive Artificial Intelligence and Machine Learning Models for Effective Management of Traffic Incidents,exclude,include,exclude,exclude
+AC00100,"Machine Learning and Text Analysis Using Clustering, Classification, Categorization for Applied Industry Research and Its Effect on Trends and Prediction Analysis of a Doctor of Professionals Studies in Computing Dissertation Categories",exclude,exclude,exclude,exclude
+AC00101,Towards Understanding the Challenges Faced by Machine Learning Software Developers and Enabling Automated Solutions,include,include,include,include
+AC00102,Investigation into Game-Based Crisis Scenario Modelling and Simulation System,exclude,include,exclude,exclude
+AC00104,An Enterprise Risk Management Framework to Design Pro-Ethical AI Solutions,exclude,include,include,include
+AC00105,Learning to Edit Code: Towards Building General Purpose Models for Source Code Editing,include,exclude,exclude,exclude
+AC00106,Assessing the Health Status of Open-Source Software Projects,exclude,exclude,exclude,exclude
+AC00107,Automatic Optimization of Granularity Control Algorithms for Parallel Programs,exclude,exclude,exclude,exclude
+AC00108,Education,exclude,exclude,exclude,exclude
