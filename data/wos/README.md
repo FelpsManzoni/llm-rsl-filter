@@ -22,7 +22,8 @@ python -m scripts.convert_wos_csv --input-csv wos_csv/Web-of-Science_1_1000_Dec-
 
 - `crossref_titles.csv`: 345 records (IDs `RC:...`, mostly small regional journals) were exported without a title.
   The 344 with a DOI got their title from Crossref by DOI (all found, 2026-12-11, decided with the author). One
-  record (WS00769, no DOI) is screened without a title.
+  record (WS00769, no DOI, French abstract) is screened on its abstract with the title "[No title available]"
+  (the pipeline needs a title; the first launch stopped on it before screening anything).
 - `papers.csv`: pipeline input, 552 papers (`WS00001`...), title + abstract + author keywords.
 - `metadata.csv`: WoS unique ID (`source_id`), DOI (without the `https://doi.org/` prefix), year, document type,
   source title, publisher. Patents have no document type in the export and are labelled "Patent".

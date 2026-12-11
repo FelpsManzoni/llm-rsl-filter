@@ -20,6 +20,7 @@ from scripts.corpus import DUPLICATE_COLUMNS, NO_ABSTRACT_COLUMNS, PAPER_COLUMNS
 
 csv.field_size_limit(sys.maxsize)
 METADATA_COLUMNS = ["doi", "year", "document_type", "source_title", "publisher"]
+NO_TITLE = "[No title available]"
 NOT_PUBLICATION_TYPES = {"data set", "data study", "software", "awarded grant", "patent"}
 
 
@@ -27,7 +28,8 @@ def _record(r: dict[str, str], titles: dict[str, str]) -> dict[str, str]:
     doi = (r.get("DOI") or "").strip().lower().removeprefix("https://doi.org/")
     doi = "" if doi == "0" else doi
     dtype = (r.get("Document Type") or "").strip() or ("Patent" if r.get("Publication Type") == "P" else "")
-    return {"title": clean(r["Article Title"]) or clean(titles.get(doi, "")), "abstract": clean(r["Abstract"]),
+    # The pipeline needs a title; a record still without one is screened on its abstract (decision 2026-12-11).
+    return {"title": clean(r["Article Title"]) or clean(titles.get(doi, "")) or NO_TITLE, "abstract": clean(r["Abstract"]),
             "keywords": clean(r.get("Author Keywords") or ""), "source_id": (r.get("UT (Unique ID)") or "").strip(),
             "doi": doi, "year": (r.get("Publication Year") or "").strip(),
             "document_type": dtype, "source_title": (r.get("Source Title") or "").strip(),
