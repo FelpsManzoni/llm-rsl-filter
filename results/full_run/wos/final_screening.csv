@@ -1,0 +1,847 @@
+paper_id,title,document_type,model_1_decision,model_2_decision,model_3_decision,consensus_decision,final_decision,final_reason
+WS00001,Clinicians don't know what explanations they need: A case study on eliciting AI software explainability requirements,preprint,include,include,include,include,include,model consensus
+WS00002,Novel approach for ergonomic assessment of musculoskeletal risks for OHS in high-demand and complex manual tasks-case study of polishing industry,Editorial Material,,,,,exclude,no abstract (not screened)
+WS00003,Operationalising AI ethics through the agile software development lifecycle: a case study of AI-enabled mobile health applications,Article,include,include,include,include,include,model consensus
+WS00004,USAGE OF MACHINE LEARNING IN INTERNATIONAL ENTREPRENEURSHIP,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00005,NEUROLENS: INTELLIGENT AUGMENTED VISION FOR REAL-TIME ASSISTANCE AND AUGMENTED REALITY,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00006,USAGE OF MACHINE LEARNING TO PREDICT MARKET ATTRACTIVENESS IN THE CONTEXT OF INTERNATIONALIZATION,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00007,Beyond Code Generation: AI Across the Product Development Lifecycle,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00008,Agile Requirements Engineering and Software Planning for a Digital Health Platform to Engage the Effects of Isolation Caused by Social Distancing: Case Study.,"Journal Article; Research Support, Non-U.S. Gov't",exclude,exclude,include,exclude,exclude,model consensus
+WS00009,A Case Study on Providing Enterprise Informatization Solutions for Business Function Integration: Focusing on AHPRO's Enterprise Support Solutions,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00010,In Silico Knowledge Data Discovery in the Context of IoT Ecosystem Security Issues,Proceedings Paper,include,include,exclude,include,include,model consensus
+WS00011,A methodology of automatic class diagrams generation from source code using Model-Driven Architecture and Machine Learning to achieve Energy Efficiency,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00012,Software Tool to Separate CUDA Kernel for Effective CUDA Debugging,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00013,TOGAF Framework For an AI-enabled Software House,Article,include,include,include,include,include,model consensus
+WS00014,"Collaborative AI in Sentiment Analysis: System Architecture, Data Prediction and Deployment Strategies",preprint,include,include,include,include,include,model consensus
+WS00015,Automated Program Repair Through Natural Language Processing in a DevOps Pipeline System,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00016,Wearable productivity measurement IoT system development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00017,The Use of Computer Science Practices and Methods for Developing Social Simulations to Stimulate Changes in Travellers’ Mode Choice,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00018,User Review Mining: An Approach for Software Requirements Evolution,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00019,AI Recommended Agrotourism Supporting Community-Based Tourism Post Covid-19,Article,exclude,include,include,include,include,model consensus
+WS00020,Generative Artificial Intelligence in Agile Product Management: Optimizing Task Coordination and Team Efficiency in Software Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00021,Leveraging deep learning and big data to enhance computing curriculum for industry-relevant skills: A Norwegian case study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00022,No-code platform for time series prediction,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00023,“How Does This Thing Work?”: Mapping Citizen Developer User Concepts to Underlying Software Programming Technical Capabilities in Generative AI for Entrepreneurship and Innovation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00024,"Arquiteturas Resilientes para Infraestruturas Críticas: Uma Abordagem Híbrida com Engenharia de Software, IA e Monitoramento Contínuo",Article,exclude,include,include,include,include,model consensus
+WS00025,An AI-Integrated Multi-Agent Product Development Pipeline for Autonomous Design-To-Production Software Delivery: Architecture and Evaluation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00026,User Interface Design for AI-Based Clinical Decision-Support System Preliminary Study,Proceedings Paper,include,include,include,include,include,model consensus
+WS00027,Automated software bug severity classification using ensemble machine learning scheme: A real case study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00028,DATA SCIENCE AND KNOWLEDGE DISCOVERY THROUGH DATA MINING PARADIGMS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00029,Towards a Distributed Digital Twin Framework for Predictive Maintenance in Manufacturing Systems,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00030,AI in QA: Transforming Test Automation & Software Quality Through Intelligent Solutions,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00031,Requirement Engineering in Learning Analytics (Machine Learning) in an Indigenously Designed Learning Platform: A Case Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00032,Challenges of Deploying Code Embeddings in Industry: An Industrial Case Study on Method Name Generation [Artefact],Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00033,Predicting Vulnerability for Requirements: A Data-driven Approach,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00034,Botnet DGA,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00035,Analyzing Model Hubs for Effective Composition of Pre-Trained Machine Learning Models,research-article,include,include,exclude,include,include,model consensus
+WS00036,Use of Artificial Intelligence and Large Language Models in Software Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00037,Strategic support for managing the life cycle of an intelligent software product,Article,include,include,include,include,include,model consensus
+WS00038,"Engenharia de operações em ecossistemas digitais: arquitetura, automação e governança como uma contribuição original",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00039,Experiences developing structural biology tools with AI coding assistance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00040,A EVOLUÇÃO DA INTELIGÊNCIA ARTIFICIAL GENERATIVA E SUAS APLICAÇÕES NO DESENVOLVIMENTO DE SOFTWARE: AMEAÇA OU ALIADO DO PROGRAMADOR?,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00041,Exploring AI-Powered Sprint Planning Optimization Using Machine Learning for Dynamic Backlog Prioritization and Risk Mitigation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00042,Explainable AI In Software Engineering: Enhancing Developer-AI Collaboration,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00043,Bridging the Gap: AI-Driven Agent-Based Systems in Modern Software Engineering,Article,include,include,exclude,include,include,model consensus
+WS00044,Using machine learning surrogate modeling for faster QSP VP cohort generation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00045,vibe-qc: expert-directed agentic engineering for scientific software development,preprint,include,exclude,exclude,exclude,exclude,model consensus
+WS00046,Qualidade de IA generativa em engenharia de software: estudo comparativo entre Claude e Codex,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00047,A Model-Driven Framework for Domain-Specific Adaptation of Time Series Forecasting Pipeline,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00048,AI in QA: Transforming test automation and software quality through intelligent solutions,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00049,Building trustworthy smart cities: The system definition of the Smart Metrology Campus data infrastructure,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00050,A Software Architecture for Enabling Statistical Learning on Big Data,Proceedings Paper,include,include,include,include,include,model consensus
+WS00051,Supporting data for Driftage: a multi-agent system framework for concept drift detection,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00052,Modeling Comparative Judgments With Machine Learning,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00053,A Multi-Method Framework for Exploring Skill Structures in the IT Job Market,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00054,Opinion Mining to Assist User Acceptance Testing for Open-Beta Versions,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00055,"Design, framework and benchmark of safety monitors for black-box classifiers",Article,include,include,include,include,include,model consensus
+WS00056,Έλεγχος Λογισμικού με Χρήση Τεχνικών Τεχνητής Νοημοσύνης: Έλεγχος ΠαλινδρόμησηςSoftware Control using Artificial Intelligence Technicians: Refreshing,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00057,SOFTWARE IMPORT SUBSTITUTION AND ARTIFICIAL INTELLIGENCE DEPLOYMENT IN RUSSIA’S ENERGY SECTOR: INFRASTRUCTURE AND CLIMATE CONSTRAINTS ON DIGITALIZATION,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00058,Automated Translation of Legal Instruments to Smart Contracts Using Large Language Models,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00059,Using Knowledge Graphs for Enabling Collaborative Financial Market Data Analytical Processes,preprint,exclude,include,include,include,include,model consensus
+WS00060,Development of an Agentic AI Framework for Power Infrastructure Monitoring and Resiliency,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00061,Pathway-Driven Coordinated Telehealth System for Management of Patients With Single or Multiple Chronic Diseases in China: System Development and Retrospective Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00062,Let the vibe be with you: A paradigm shift in statistics education?,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00063,XAI as Compliance and Design Strategy for Automated Grading Systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00064,Dari Alat menjadi Mitra Belajar: Eksplorasi Peran Generative Artificial Intelligence dalam Pembelajaran Ilmu Komputer,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00065,Transparent medical image AI via an image-text foundation model grounded in medical literature.,"Journal Article; Research Support, N.I.H., Extramural; Research Support, U.S. Gov't, Non-P.H.S.; Research Support, Non-U.S. Gov't",exclude,exclude,exclude,exclude,exclude,model consensus
+WS00066,"Explainable Artificial Intelligence for Automated Software Testing: Enhancing Trust, Transparency, and Regulatory Compliance in Enterprise Systems",Article,include,exclude,exclude,exclude,exclude,model consensus
+WS00067,An Empirical Study on the Effectiveness of Surrogate Model Solving for Efficient Architecture-based Quality Optimization,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00068,The impact of artificial intelligence on the transformation of enterprise business processes,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00069,Software Architecture for Adaptive In Silico Knowledge Discovery and Decision Making Based on Big Genomic Data Analytics,Proceedings Paper,exclude,include,include,include,include,model consensus
+WS00070,"Benchmarking AI Models in Software Engineering: A Review, Search Tool, and Enhancement Protocol",preprint,include,exclude,exclude,exclude,exclude,model consensus
+WS00071,"Secure Software Engineering: A Synthesis of SSDLC, Devsecops, and Ai-Driven Threat Mitigation",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00072,Teaching Design Process for Modules Belonging to the Specialized Knowledge Block of Information Technology for University Students According to the Competency Approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00073,Software Development Based on Blockchain Using Hyperledger Fabric,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00074,Evaluation of accuracy and potential harm of ChatGPT in medical nutrition therapy - a case-based approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00075,Artificial Intelligence as a Co-Author: The New Era of Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00076,Basketball Stats Web API Development,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00077,MORE DIGITALIZED HEALTH SERVICES: A BLUEPRINT FOR A CENTRALIZED SOFTWARE APPLICATION IN SMART CITY CONTEXT,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00078,The Role of AI in Secure DevOps: Preventing Vulnerabilities in CI/CD Pipelines,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00079,The Psychological Costs of Artificial Intelligence Adoption in Software Engineering,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00080,Artificial Intelligence in Surgical Evaluation: A Study of Facial Rejuvenation Techniques,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00081,Developing the AI lifecycle integration framework: Evidence from a lean technology startup,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00082,Developing a Power BI Graduate Employability Dashboard: A Malaysian Public University Case Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00083,Une approche d’automatisation du déploiement des systèmes de machine learning,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00084,An efficient test suit reduction methodology for regression testing,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00085,"Impact of AI on SMEs in Developing Countries: Case Study of Limpopo Province, South Africa",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00086,Artificial Intelligence Systems in Accounting and Auditing: A Bibliometric and Exploratory Analysis - Figure 1,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00087,Inteligência artificial no processo de gestão das organizaçõesArtificial Intelligence in the Management Process of Organizations,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00088,Biomedical research methodology based on GH-Method: math-physical medicine (No. 310),Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00089,"A DATA-DRIVEN APPROACH: YOUTUBE AS A RESOURCE FOR AI, ML AND ROBOTIC DEVELOPMENT",Article,include,include,include,include,include,model consensus
+WS00090,Revitalizing STEM Education: integrating STEM into National curricula with active learning,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00091,Green IT Strategies and Career Growth: A Study Among IT Professionals,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00092,Pursuing Value Creation Through Low-Code AI: Sociotechnical Dynamics of Low-Code AI Platform Implementation in Large Organizations,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00093,GreenLangAI: A Conceptual AI-Assisted Framework for Generating Sustainability-Constrained Domain-Specific Languages from Natural Language,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00094,Time-Variant Solar-Powered Electrodialysis Reversal Desalination for Affordable Off-Grid Clean Water Supply,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00095,RIGHT TO A FAIR-TRIAL WHEN APPLYING ARTIFICIAL INTELLIGENCE IN CRIMINAL JUSTICE - LESSONS AND EXPERIENCES FOR VIETNAM,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00096,RQAI-SE: Multi-Layered Ethical and Accountable Quantum AI Engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00097,Integrating Deep Learning and Bayesian Network for Personalized Career Guidance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00098,"Classification of Students Major Preferences at SMKIT Ibnul Qayyim Using a Machine Learning Model Based on Students Knowledge, Skills, and Interests",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00099,ARCHITECTURAL PATTERNS FOR SOFTWARE DESIGN OF INTELLIGENT SYSTEMS,Article,include,include,include,include,include,model consensus
+WS00100,Essays in Development and Public Economics,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00101,Designing an AI-Enhanced Systems Analysis and Design Curriculum Framework to Develop Systems Analysts’ Competencies for the AI Era,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00102,Discovery of input/output Casual relations in Software Systems,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00103,A novel ontology and machine learning driven hybrid clinical decision support framework for cardiovascular preventative care,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00104,"Digitalization of Energy Sector: The Potentials of Blockchain Technology, Cryptocurrencies & Artificial Intelligence",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00105,"Artificial intelligence for healthcare in Nepal: A scoping review of clinical applications, implementation evidence, and health-system governance",Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00106,Generative AI in Software Architecture: Transforming Design and Development Processes,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00107,Applications of AI in classical software engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00108,"A Comparative Analysis of Stakeholder Power Dynamics in Public Sector Projects: A Cross-Sector Examination of Infrastructure, Healthcare, and Renewable Energy Projects in Pakistan and Canada",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00109,AI-Powered Software Development Life Cycle: From Requirements to Maintenance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00110,Enhanced Product Review Recommendations Using Collaborative Filtering and Singular Value Decomposition,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00111,Design and Implementation of an AI-Powered Campsite Reservation and Route Planning System,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00112,Predicting Treatment Response to Antidepressants in Patients with Major Depressive Disorder Based on Longitudinal Clinical Data Using Artificial Intelligence: A Pilot Study,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00113,Future of IT Jobs in the Era of Artificial Intelligence,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00114,Ethical AI in Marketing: How AI Bias Affects Consumer Trust and Economic Outcomes Approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00115,Impact of Artificial Intelligence on Organizational Performance with Reference to the IT Industry in Bangalore,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00116,Employees’ Assessment of Impact of Information Systems on Operational Efficiency of Insurance Companies,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00117,Attitudes Toward AI Usage in Patient Health Care: Evidence From a Population Survey Vignette Experiment,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00118,Supporting the Ethical Use of Artificial Intelligence Applications in Universities – A Research Based on Students Opinions,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00119,Developer productivity in AI-driven engineering teams,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00120,Generative AI for Personalized Learning Platforms in Otolaryngology-Head and Neck Surgery Education: Scoping Review,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00121,It’s All about the Toys!,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00122,"AI Ethics in Practice: Developer Perspectives and Tools for Extracting Requirements, and Policy-Related Graphs",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00123,Forensic Analysis of Unattributed Global Assimilation: The Constraint-First Architecture Case Study,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00124,Taxonomies for Semantic Research Data Annotation to Support FAIR Data Principles,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00125,Examining the Mediating Effect of Leverage on the Relationship of Reinvestment and Firm Performance: Nexus in Asian Emerging Economies,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00126,Innovating Education: The Impact of Artificial Intelligence and Technology on Teaching,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00127,Combining data science with agile software development: a case study,Article,,,,,exclude,no abstract (not screened)
+WS00128,Autonomous Container Inspection System Development for the United States Coast Guard: A Case Study,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00129,A Case Study of the Challenges with Applying Machine Learning in Industry: A Software Engineering Perspective,Article,,,,,exclude,no abstract (not screened)
+WS00130,Modeling Software Defects as Anomalies: A Case Study on Promise Repository,Article,,,,,exclude,no abstract (not screened)
+WS00131,Analysing Emotions During Interrogations: A Case Study Multimodal Sentiment Analysis With Deep Learning,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00132,Systematic literature reviews: A Case Study in FinTech and Automated Tool Support,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00133,INTEGRATION OF A DATA-DRIVEN SOFTWARE APPLICATION AND A MULTIMODAL LARGE LANGUAGE MODEL FOR ENHANCED NUTRITIONAL GUIDANCE: A CASE STUDY,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00134,Έλεγχος λογισμικού με χρήση τεχνικών τεχνητής νοημοσύνης (AI) - Μελέτη περίπτωσης στον τραπεζικό τομέαSoftware Testing Using Artificial Intelligence (AI) Techniques - A Case Study in the Banking Sector,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00135,Supervised machine learning in crop recognition through remote sensing: A case study for Ukrainian croplands,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00136,"Exploring Perceptions of Algorithmic Bias Among Software Engineers: A Case Study of Software Engineers in İzmir, Türkiye",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00137,Software Security Flaw Prediction Using Rich Contextualized Language Use Vectors: A Case Study on the Linux Kernel,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00138,Leveraging Generative AI Tools to Support the Development of Digital Solutions in Health Care Research: Case Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00139,"RELATIONSHIP OF ADVANCES IN ELECTRONICS AND MARITIME TRAFFIC, WITH CASE STUDY OF FALL DETECTION IN SMART CABINS",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00140,Evaluating Chatbot Efficacy for Answering Frequently Asked Questions in Plastic Surgery: A ChatGPT Case Study Focused on Breast Augmentation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00141,Using Source Code and Process Metrics for Defect Prediction - A Case Study of Three Algorithms and Dimensionality Reduction,Article,,,,,exclude,no abstract (not screened)
+WS00142,promethivm-labs/Summa-Generativarum: Addendum v1.3,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00143,Combining computer vision and deep learning to enable ultra-scale aerial phenotyping and precision agriculture: A case study of lettuce production,Article,exclude,include,include,include,include,model consensus
+WS00144,"A Forensic and Theoretical Audit of Constraint Transfer Theory: Spacetime Architecture, Algorithmic Governance, and Global Priority Topologies",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00145,Using AI-MCDM Model to Boost Sustainable Energy System Development: A Case Study on Solar Energy and Rainwater Collection in Guangdong Province,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00146,Forensic Analysis: The Decoupling of Mythology from Substrate in High-Drift Targets,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00147,"Love, Joy, Anger, Sadness, Fear, and Surprise: SE Needs Special Kinds of AI: A Case Study on Text Mining and SE",Editorial Material,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00148,The Protocol of Cultural Technology Transfer: An Analysis of the 57�� Experiment and Sovereign Epistemic Infrastructure,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00149,Challenges and Opportunities of the Human-Centered Design Approach: Case Study Development of an Assistive Device for the Navigation of Persons With Visual Impairment,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00150,Design and Analysis of a Mobile Automation Testing Framework: Evidence and AI Enhancement from Chinese Internet Technological Companies,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00151,"Scale-out storage system for use with e.g. hard disk drives for storing data for file service in mobile phone, has managed flash storage device comprising flash memory and storage device controller supporting set of commands for storage node to optimize use of flash memory",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00152,Social bias in NLP is inescapable: what now? A case study in theoretically informed model evaluation,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00153,Machine Learning and Artificial Intelligence for Enhanced Software Engineering: Methods and Applications,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00154,SURVEY - Using Artificial Intelligence/Machine Learning in Software Engineering,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00155,A Survey Paper Review on Advancements in AI Driven User Interface Testing,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00156,Artificial Intelligence in Software Testing,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00157,Machine Learning: A Software Process Reengineering in Software Development Organization,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00158,Improving software engineering processes using machine learning and data mining techniques,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00159,An Empirical Exploration of Artificial Intelligence for Software Defect Prediction in Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00160,Survey of Cost Estimating Software Development Using Machine Learning,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00161,ROLE OF ARTIFICIAL INTELLIGENCE (AI) TOOLS FOR ASSURING QUALITY IN SOFTWARE,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00162,Utility of Artificial Intelligence and Machine Learning in Cybersecurity,Report,,,,,exclude,no abstract (not screened)
+WS00163,Software Engineering Practice in the Virtual Reality/Augmented Reality Software Life Cycle: A Systematic Survey,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00164,Framework for Modeling Risk Factors in Green Agile Software Development for GSD Vendors,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00165,Enhancing Software Requirement Classification via Dataset Fusion and Machine Learning,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00166,Replication Package: Impacts of Generative Artificial Intelligence on Cognitive Debt in Software Engineering Students,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00167,Machine Learning Model Stores: A Construct of Software Engineering for Artificial Intelligence,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00168,Software Fault Prediction Using Machine Learning Approaches: A Survey,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00169,Enhancing Software Testing with Machine Learning,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00170,Machine Learning for Software Engineering: A Tertiary Study,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00171,Next-Gen Software Engineering. Big Models for AI-Augmented Model-Driven Software Engineering,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00172,"Terminal e.g. computer for developing artificial intelligence application service software, has prototype design module that is provided with process drawing unit, interactive design unit and review unit",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00173,The impact of artificial intelligence and data science on construction and architectural management systems: the mediating role of the technological environment,Article; Early Access,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00174,AI and ML Powered Feature Prioritization in Software Product Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00175,Machine Learning-Based Bug Handling in Large-Scale Software Development,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00176,Different Machine Learning Algorithms used for Secure Software Advance using Software Repositories,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00177,Data Science roadmap: An insight to achieve secure software engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00178,Navigating the Human-Tech Nexus: Hybrid Intelligence as a Driver of Innovation and Trust in Software Engineering Decision-Making,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00179,Monitoring Gadget Usage Behavior Among Adolescents Using Machine Learning,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00180,The Future of Software Engineering by 2050s: Will AI Replace Software Engineers?,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00181,A Meta-Synthesis of Ethics-Aware Software Engineering Practice: A Preliminary Framework,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00182,Data from Agile Software Engineering for AI-Based Projects Study,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00183,A Survey of Intelligent Programming and Code Optimization Techniques in Software Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00184,ENHANCING FAULT DETECTION ACCURACY AND RELIABILITY IN SOFTWARE ENGINEERING THROUGH SUPERVISED MACHINE LEARNING ALGORITHM,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00185,Will Artificial Intelligence become alternative to Software Engineers? - A Futuristic Approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00186,Deep Reinforcement Learning in Software Engineering: Empirical Insights and Practical Guidelines,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00187,Artificial intelligence for software development — the present and the challenges for the future,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00188,Data from Agile Software Engineering for AI-Based Projects: A Comparative Study,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00189,"Innovative model for enhancing performance in agile cost overhead prioritization in Agile software development using machine learning process in real-time analytics, machine learning and Fuzzy analytic hierarchy process (AHP), has machine learning tools and algorithms that are infused into AHP model",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00190,Artificial intelligence in teaching programming to students of pedagogical university,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00191,Current status and determinants of artificial intelligence-related anxiety among healthcare professionals: A cross-sectional survey study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00192,"Artificial Intelligence in Contemporary Software Development: An Analytical Study of Practices, Challenges, and Future Directions",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00193,From critical technical practice to reflexive data science,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00194,Pivotal or Peripheral: Assessing the Role of Generative Artificial Intelligence in Accelerating Entrepreneurial Success - A Study of Enhancing Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00195,Modeling software processes from different domains using SPEM and BPMN notations: An experience report of teaching software processes,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00196,AI-Driven Automation in Software Testing: Enabling SME Adoption|AI-Driven Automation in Software Testing: Enabling SME Adoption,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00197,The Application Of Machine Learning In Test Case Prioritization - A Review,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00198,"Artificial intelligence-based system for providing medical web interface consultation service for patient in hospitals, has insurance coordinator service department for calculating medical expenses to be paid by user based on information",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00199,Sentiment Analysis for Software Engineering Domain in Turkish,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00200,An Empirical Analysis on Software Development Efforts Estimation in Machine Learning Perspective,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00201,Artificial Intelligence and Social Simulation: Studying Group Dynamics on a Massive Scale,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00202,Project Management in Social Data Science : Integrating Lessons from Research Practice and Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00203,Advancing Software Testing: Mutation Testing in Actor Concurrency and Empirical Insights into Machine Learning Test Practices,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00204,Natural Language Processing and Artificial Intelligence Methods in Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00205,The Evolving Role of Large Language Models in Human-AI Collaboration for Software Engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00206,A Review based on Active Research Areas in Mining Software Bug Repositories: Limitations and Possible Future Trends,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00207,Review of AI-Driven Approaches for Automated Defect Detection and Classification in Software Testing,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00208,Exploring an AI-driven agentic framework for insider threat detection in secure software development organizations: A survey-based approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00209,"Low-code and Generative Artificial Intelligence: Potentials, Challenges and Applications in Software Development",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00210,Software Cost Estimation: A Comparative Analysis Of Traditional And Machine Learning Approaches,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00211,How Do AI Coding Agents Contribute to Software Development? an Empirical Study of Agentic Pull Requests,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00212,Towards a Reference Software Architecture for Human-Al Teaming in Smart Manufacturing,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00213,Machine Learning Lifecycle: A Survey,Review,exclude,include,include,include,include,model consensus
+WS00214,Software Testing in the Era of AI: Leveraging Machine Learning and Automation for Efficient Quality Assurance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00215,Exploring the Challenges of Adopting Quantum Machine Learning Through Interpretive Structural Modeling,Article; Early Access,include,include,include,include,include,model consensus
+WS00216,AI-augmented Secure Software Development,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00217,Optimization of software engineering processes through the application of artificial intelligence,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00218,"Method for determining machine learning training parameters from analyzing human interactions, involves determining to check whether trainable parameters are positive or negative by determining trainable parameters are negative when composite score of survey is below numerical value",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00219,Expertise-Building as the Engine of Advanced Generative Artificial Intelligence Utilization: A Parsimonious Empirical Model of Adoption Dynamics in the Modern Software Engineering Ecosystem,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00220,The Integration of AI in Software Engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00221,Quantum Data Science: Leveraging Data Analytics for Advancing Quantum Computing,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00222,Quality-Aware Analysis of Code Changes in Python and AI-Centric Software Systems,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00223,Survey of Artificial Intelligence-Driven Test Engineering for Secure Cloud Native Systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00224,Generative Artificial Intelligence Use in Optimising Software Engineering Process: A Systematic Literature Review,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00225,Comprehensive Survey on AI-Enhanced Software Systems: From Misinformation Detection to Distributed Infrastructure Optimization,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00226,AI-Powered Automation in Software Development and Deployment through AutoDevOps,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00227,"Method for realizing software security integrity in software application e.g. micro-service, involves adding requirement classification of set of requirement classifications using processing unit based on output values to project data structure",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00228,Penetration of artificial intelligence into the software development life cycle: An empirical labor market analysis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00229,Technical Debt Prioritization Using Machine Learning,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00230,Replication package for the paper: Practitioners' Perceptions of Data Quality Requirements in Machine Learning-Enabled Systems: An Exploratory Survey,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00231,Machine learning in empirical asset pricing,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00232,AstroML: Machine Learning for Astrophysics,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00233,Machine Learning for Software Engineering: a large-scale empirical study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00234,Measuring AI-Driven Developer Productivity in Agile Software Development Random Forest Regression Analysis of Performance Metrics and Tool Integration,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00235,Software Quality Assurance Using Artificial Intelligence Techniques: A Survey of the Software Industry of Pakistan,Article,,,,,exclude,no abstract (not screened)
+WS00236,"Information processing system, has administrative user information terminal provided with first communication unit, and survey execution unit conducting survey of user who made application for termination of use when receiving application for termination of use for equipment being investigated",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00237,A Survey on Machine Learning Algorithm in Emerging Technologies,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00238,A Survey on Modern Techniques in Software Testing,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00239,A survey on en route of Data Science,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00240,ON THE PROBLEMS OF DIGITALIZATION AND ARTIFICIAL INTELLIGENCE IN ENGINEERING GEOLOGY,Article,,,,,exclude,no abstract (not screened)
+WS00241,A Survey of Classic Machine Learning Algorithms: Principles and Applications,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00242,Information system development projects (ISDPs) failure prediction models using artificial intelligence techniques in audit evaluation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00243,Understanding and Evaluating Chatbot Interactions in Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00244,Artificial Intelligence-Driven Cybersecurity Framework Using Machine Learning for Advanced Threat Detection and Prevention,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00245,START-UPS IN THE ERA OF ARTIFICIAL INTELLIGENCE: TOWARDS SMARTER AND MORE INNOVATIVE BUSINESS PERFORMANCE,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00246,Data_Sheet_1_A machine learning approach to predict DevOps readiness and adaptation in a heterogeneous IT environment.docx,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00247,"Artificial intelligence-powered autonomous Chatbot system for placement training and interview readiness for student in educational institutions, has system unit for maintaining detailed record of user performance, including scores and history, and allowing continuous monitoring and improvement",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00248,Gamification and artificial intelligence in the process of preparing IT specialists for sustainable development challenges,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00249,Generative AI Tools for Software Engineering: an Analysis of Functionality and Users’ Expectations,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00250,Component-Oriented Software Engineering Model for Heterogeneous Internet of Things Systems with Connectors using Machine Learning,Article,include,include,exclude,include,include,model consensus
+WS00251,Generative AI Meets Knowledge Management: Insights From Software Development Practices,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00252,The Evolution of Code Review: From Traditional Methods to AI-Powered Approaches,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00253,Replication Package: Navigating the Complexity of Generative AI Adoption in Software Engineering,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00254,Replication Package: Navigating the Complexity of Generative AI Adoption in Software Engineering,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00255,A Phenomenological Study of the Ethical Implications of Artificial Intelligence Development,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00256,The Implications of Artificial Intelligence on the Employment Sector,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00257,Feature-Guided Analysis of Neural Networks,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00258,Data science training for official statistics: A new scientific paradigm of information and knowledge development in national statistical systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00259,How generative AI is shaping research software development and maintenance at a research-intensive university,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00260,Non-Functional Requirements Classification Using Machine Learning Algorithms,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00261,Assessing the Use of AutoML for Data-Driven Software Engineering,preprint,exclude,include,include,include,include,model consensus
+WS00262,Government Data Science Teams,Article,include,include,exclude,include,include,model consensus
+WS00263,AIDF: A Proposed Adaptive Intent-Driven Framework for Software Development in the AI Era,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00264,"Artificial intelligence-based groundwater real-time monitoring and abnormal sign automatic detection system, has module interface which is configured for managing data transmission between data collection unit, groundwater data database, and groundwater abnormal sign analysis AI engine unit",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00265,Artificial intelligence governance: Understanding how public organizations implement it,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00266,Multi-Agent Systems and Their Evolution: A Comparative Survey,preprint,include,include,exclude,include,include,model consensus
+WS00267,Using machine learning approaches to classify false-positives generated by static analysis tools - An empirical study using small datasets,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00268,Paving the Way for Self-driving Cars - Software Testing for Safety-critical Systems Based on Machine Learning : A Systematic Mapping Study and a Survey,Article,exclude,include,include,include,include,model consensus
+WS00269,Modeling software processes from different domains using SPEM and BPMN notations: An experience report of teaching software processes,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00270,Principles of Privacy and Security in Artificial Intelligence and Applications,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00271,Developing systems application based on android as tool for determinant stunting factors in the COVID-19 pandemic era,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00272,Brain Tumor Analysis Empowered with Machine Learning and Deep Learning: A Comprehensive Review with its Recent Computational Techniques,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00273,Machine Learning-Based Test Case Generation Comparing: Reinforcement Learning vs Genetic Algorithms,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00274,The Correlation Aspects of Software Development Actual Effort and the Effected Factors,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00275,THE ARTIFICIAL INTELLIGENCE IN THE FORMATION OF SOFTWARE ENGINEERS IN SACRED DOMINGO OF THE TSÁCHILAS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00276,Bridging principles and practice: ethical machine learning in production for developers,Article,include,include,include,include,include,model consensus
+WS00277,CCRI: ENS: Evolving the Defects4J Benchmark and Infrastructure to Enable Sustained Innovation and Reproducibility in Software Engineering Research,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00278,"System for artificial intelligence-based interview-oriented code review and progressive learning, has processing unit executes code analysis and review operations, and complexity module evaluates time and space complexity of submitted source code and generates algorithmic complexity report",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00279,Ethical challenges and software test automation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00280,Using machine learning approaches to classify false positives generated by static analysis tools - An empirical study using small datasets - Replication Package,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00281,Non-Functional Requirements of 26 Software Application Domains,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00282,Open AGI - Multi-Agent Automation Framework for AI-Orchestrated Software Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00283,Secure Software Development: An AI-Enhanced Threat Modelling Life Cycle,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00284,Web development of a machine learning tool that automatically determines the origin of natural gas with increased accuracy and confidence over the current methods,Article,exclude,include,include,include,include,model consensus
+WS00285,Artifacts-for-reproducibility-Daniel Anderson,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00286,Artifacts-for-reproducibility,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00287,Integrating GenAI into Software Work: Product and Process Quality Impact,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00288,"Method for training and deploying machine-learning networks to detect and classify radio frequency communications signals from drones, involves providing trained detection and classification model to sensor engine",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00289,Automated Developer Pattern Analysis and Code Suggestions with AI,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00290,A software architecture perspective about Moodle flexibility for supporting empirical research of teaching theories,Article,include,include,include,include,include,model consensus
+WS00291,Prompting in Practice: Investigating Software Developers' Use of Generative AI Tools,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00292,Machine Learning-Driven Software Testing: Towards Autonomous Bug Detection in 2025,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00293,Dados de Pesquisa,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00294,"System for managing software development lifecycle (SDLC), has author identification module that selects multiple responsible authors based on expert criteria and project complexity considering historical performance and expertise at each transition point between modules",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00295,"Intelli360: An Intelligent Recruitment System Using Artificial Intelligence, Machine Learning, and Natural Language Processing",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00296,A Systematic Literature Review on Software Testing Prediction Models,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00297,Machine Learning Team,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00298,Academic Data Science: from individuals to institutions,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00299,"Understanding Computer Science Students' Career Fair Experiences: Goals, Preparation, and Outcomes",preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00300,Agentic Software Issue Resolution with Large Language Models: A Survey,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00301,Integrating Generative AI into Knowledge Management: The Case of Software Development,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00302,Web Development of a Machine Learning Tool That Automatically Determines the Origin of Natural Gas with Increased Accuracy and Confidnece over the Current Methods,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00303,Ethical Requirements in the Age of Artificial Intelligence - Supplementary material,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00304,Ethical Requirements in the Age of Artificial Intelligence - Supplementary material,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00305,A Voice Based Assistant Using Google Dialogflow and Machine Learning,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00306,A PLATFORM FOR AUTOMATING INTERVIEWS USING ARTIFICIAL INTELLIGENCE,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00307,Going green with artificial intelligence: The path of technological change towards the renewable energy transition,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00308,"Method for facilitating compliance progress tracking and document generation for automating management of compliance frameworks providing evidence documents for framework, involves uploading assessment documents, and processing assessment documents and data",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00309,Intelligent Transportation System Planning in the Age of Artificial Intelligence,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00310,On the Challenges of Implementing Machine Learning Systems in Industry,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00311,"Agile Integration in Software Development: Principles, Practices, and Challenges",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00312,"Artificial intelligence-driven intelligent study routine management and performance prediction platform for e.g. online learning platforms, has visualization dashboard interface for presenting user-centric performance charts and cohort-level analytical tracking panels",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00313,Artificial Intelligence and Low Carbon Transformation through Financial System Development,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00314,Measuring the Impact of Factors Affecting Game Development in Distributed Software Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00315,Registered Nurses' Experiences of Clinical Decision-Making: A Qualitative Descriptive Study to Inform Artificial Intelligence-Assisted Decision Support in Nursing,Article; Early Access,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00316,An empirical study of Machine Learning Approaches for Intrusion Detection System,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00317,Tools and methods in genomic data analysis: TGAC - Repositive Preliminary Survey Results,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00318,Understanding Unfairness and Its Mitigation in Open-Source Machine Learning Models,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00319,Replication package - Prioritizing Feature Requests from App Reviews in Agile Mobile Software Development: A Mixed-Methods Empirical Study of Practitioners' Perspectives,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00320,An Empirical Evaluation of ChatGPT as an Automated Machine Learning Code Generator for Image Classification,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00321,Neonatal Intensive Care Nurses' Perceptions of Artificial Intelligence Integration in Neonatal Skin Assessment: A Qualitative Phenomenological Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00322,AI agents in software testing: a human-in-the-loop assurance model,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00323,A Project-Based Bilingual Instructional Framework for Android Development Education under the New Engineering Education Initiative,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00324,Ambient augmented artificial intelligence in medicine: Proof-of-concept in pediatric resuscitation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00325,Machine Learning Engineering: An Exploratory Study of Challenges and Practices,Article,include,include,include,include,include,model consensus
+WS00326,Empirical insights on the use of large language models in software verification and validation: evidence from the Brazilian IT industry,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00327,"Integrating GenAI into Software Work: Product Quality, Collaboration, and Process Impacts under an ISO/IEC 25010 Lens",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00328,AI-Driven Software Testing for a Test Center of Excellence: A Systematic Mapping and Evidence Synthesis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00329,"System for multi-dimensional evaluation of artificial intelligence systems in medical patient-clinician conversational interactions for healthcare applications, has hardware processor that coordinates data flow between all modules through communication bus operating at throughput of specified range",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00330,Human-AI Collaboration in Validating and Refining LLM Summaries of Test Automation Results,Article,include,exclude,exclude,exclude,exclude,model consensus
+WS00331,EAGER: Mapping Future Synergies between Deep Learning and Software Engineering,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00332,Teachers' Perceptions and Continuance Usage Intention of Artificial Intelligence Technology in Tesl,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00333,An Empirical Framework to Investigate the Impact of Bug Fixing on Internal Quality Attributes,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00334,Empowering Sustainable Software Engineering Education with Artificial Intelligence and ImmersiveÂ Technology,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00335,AI-Driven Agentic Framework for Insider Threats Prevention and Detection in Secure Software Development Organizations: A Fuzzy AHP Approach,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00336,The use of artificial intelligence in diagnosing emergency cases: a crosssectional study of physicians’ perspectives on the effectiveness of AI systems in improving diagnostic accuracy and reducing time to diagnosis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00337,Business processes that are most susceptible to the effective implementation of artificial intelligence-based tools in the digital economy,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00338,Team Formation for Agile Software Development - Crowdsourcing-based Empirical Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00339,Exploring the Evidence-Based Beliefs of LLM-Based Programming Assistants,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00340,Context-Infused Automated Software Test Generation,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00341,"SHAP and LIME Explainability in Financial Machine Learning: A Systematic Review of Methods, Evaluation Gaps, and Barriers to Deployment",preprint,exclude,include,exclude,exclude,exclude,model consensus
+WS00342,Integrating AI in testing automation: Enhancing test coverage and predictive analysis for improved software quality,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00343,PENGEMBANGAN GAME 2D PLATFORMER “VIRUS MUST DIE” BERBASIS ANDROID MENGGUNAKAN UNITY,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00344,Decoding career success: A personality-based analysis of data science Professional based on ANFIS modeling,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00345,AI Tools And Technology Trends,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00346,AI Testing Innovation,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00347,Understanding Ethics in ai Software Development Through Practitioners’ Perspectives and Experiences,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00348,Ensemble Dynamic Machine Learning Algorithm (EDMLA) for E-commerce sentiment product recommendation system with the integration of AACSD-an empirical study,Article,include,include,include,include,include,model consensus
+WS00349,Guidelines for the Use of Emerging Technologies in Agile Software Development Project,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00350,Accelerating Agile Quality Assurance with AI-Powered Testing Strategies,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00351,Higher Education Students' Early Perceptions of ChatGPT: Global Survey Data,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00352,A Systematic Review of AI-Driven Software Bug Prediction and Prioritization,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00353,Higher Education Students' Early Perceptions of ChatGPT: Global Survey Data,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00354,A Survey on Software Testing Automation using Machine Learning Techniques,Article,,,,,exclude,no abstract (not screened)
+WS00355,Defect Prediction: Spe,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00356,The Intention to Adopt Artificial Intelligence for Software Testing by Organizations in Klang Valley to Achieve Sustainable Business Performance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00357,The GenAI is out of the bottle: generative artificial intelligence from a business model innovation perspective,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00358,ADOPTION READINESS AND PERCEIVED RELIABILITY OF GENERATIVE AI TOOLS IN SOFTWARE DEVELOPMENT EDUCATION,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00359,Guía práctica sobre herramientas de IA que se utilizan en el proceso de desarrollo de software bajo metodologías ágiles.,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00360,"Estimation as Laundering: How Machine Learning Converts Software Commitments into Apparent Predictions, and What an Estimation Hygiene Framework Can Recover",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00361,The Personal Software Process in the Generative AI Era,Article,include,exclude,exclude,exclude,exclude,model consensus
+WS00362,Trustworthy Reuse in the Machine Learning Model Supply Chain,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00363,AI4RSE,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00364,Enhancing Software Testing through Artificial Intelligence: A Comprehensive Study of Critical Success Factors in Afghanistan,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00365,Machine Learning Engineering: An Exploratory Study of Challenges and Practices,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00366,Higher Education Students��� Evolving Perceptions of ChatGPT: Global Survey Data from the Academic Year 2024���2025,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00367,Artificial Intelligence on the Gift Economy: GitHub Copilot and Assetization of Open Source,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00368,Logic Solvers and Machine Learning: The Next Frontier,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00369,We need more Hackers,Editorial Material,,,,,exclude,no abstract (not screened)
+WS00370,A Systematic Survey on Large Language Models for Static Code Analysis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00371,An Efficient Software Error Prediction and Recommend System,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00372,Towards Pragmatic Incivility Management in Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00373,Towards an Appropriate Level of Reliance on AI: A Preliminary Reliance-Control Framework for AI in Software Engineering - Supplementary Information Package,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00374,"Towards a Sustainable Digital Future: Exploring AI, Legal Frameworks, and Environmental Transformations in the Post-COVID Era?",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00375,Soft Computing-Based System for Performance Modeling of Object-Oriented Programming (OOP) Software,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00376,Collaborative Artificial Intelligence (AI) for Idea Generation in Design Teams,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00377,Machine Learning Team,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00378,Modernizing Testing: A Comparative Review of Test Automation Frameworks and AI Tools,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00379,Continuous Systematic Literature Review in Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00380,A Hermeneutic Approach to Choosing Minor Programs in Universities of Kazakhstan,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00381,Participation and Practices in Open Artificial Intelligence: A study of the Sociotechnical Networks of Open-Source Software Sharing and Development,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00382,Algorithmic Bias and Prediction Errors in Machine Learning-Based Financial Auditing: Evidence and Challenges from Saudi Arabia,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00383,Reinforcement Learning for Disassembly System Optimization Problems: A Survey,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00384,Engineering Fairness in Machine Learning Systems,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00385,Man-hours Prediction Model for Estimating the Development Cost of AI-Based Software,research-article,include,include,include,include,include,model consensus
+WS00386,Project-Based Learning in the Age of Generative AI: Developing Student Autonomy and Creative Problem-Solving in Software Engineering Education,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00387,Designing Resilient and Scalable Mobile Applications: Emerging Trends in Device Software Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00388,From Multimodal Perception to Strategic Reasoning: A Survey on AI-Generated Game Commentary,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00389,CAREER: Advancing Neural Testing and Debugging of Software,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00390,Retracted,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00391,"Fuzzing AI Systems: Foundations, Techniques, and Open Challenges",preprint,exclude,include,include,include,include,model consensus
+WS00392,How Data Analytics and Design Science Fit: A Joint Research-Methodological Perspective,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00393,"The Impact of Artificial Intelligence in Software Development: Opportunities, Challenges, and Future Directions",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00394,Creating Safe and Secure AI- From Computer Design to Cloud Technology,Article,include,include,include,include,include,model consensus
+WS00395,"Large Language Model Agents: A Comprehensive Survey on Architectures, Capabilities, and Applications",preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00396,Inferring Soft Skills from Developer Interactions: A Data-Driven Approach Using the TAWOS Dataset,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00397,Materials: Requirements Engineering for Machine Learning: A Systematic Mapping Study,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00398,Requirements Elicitation in Transition: A Review of Conventional and Contemporary Approaches,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00399,New Foundations of Machine Learning for Combinatorial Optimization,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00400,Prompt Engineering Frameworks and Their Educational Value in Higher Education,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00401,Vibe-coding as a Teaching Competency in the Use of Artificial Intelligence for Medical Education: A Scoping Review.,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00402,Towards Standardized Evaluation of Large Language Model-Based Agents,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00403,The Role of Clients in Software Projects with Agile Methods,research-article,exclude,include,exclude,exclude,exclude,model consensus
+WS00404,From Values to Adoption: On the Role of Individual Cultural Values on Fairness Toolkit Adoption in Software Development ��� Online Appendix,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00405,AI-Assisted Development in Libyan Enterprises: Impact on SDLC Velocity and Code Quality,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00406,A Cognitive Computing Solution to Foster Retailing of Renewable Energy Systems,Article,exclude,include,include,include,include,model consensus
+WS00407,Toward Effective AI Support for Developers,Editorial Material,,,,,exclude,no abstract (not screened)
+WS00408,Perspectives on Data Science for Software Engineering Interviews,Editorial Material; Book Chapter,,,,,exclude,no abstract (not screened)
+WS00409,"Method for facilitating assessing psychological skills of users of online platform through web-based software application or browser, involves detecting physiological response of user for question using sensor, and generating profile for user based on score for metric using processing device",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00410,An implemented and empirically evaluated framework for automated early detection and prevention of defects in software engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00411,AI Techniques in Requirements Elicitation,Article,,,,,exclude,no abstract (not screened)
+WS00412,Hubungan Intensitas Penggunaan Artificial Intelligence dengan Motivasi Belajar Siswa pada Mata Pelajaran Informatika,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00413,Assessing security implications of using generative AI in software development in Tanzania: A quantitative study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00414,tanzimkhan24/ACIP: ACIP v1.0.0 ��� Initial publishable release,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00415,Travel Grant to Attend Big Data in Software Engineering Track,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00416,Expert-Based Evaluation of a Smart Emergency Response System for Urban Settings in Resource-Constrained Environments,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00417,"SBIR Phase I: Artificial Intelligence (AI)-powered platform for evaluating and developing cultural competence and diversity, equity and inclusion awareness",Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00418,Machine Learning Team,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00419,Proposal of an Intelligent Approach to Support Security Requirements Specification in Agile Software Development Projects,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00420,An Explainable Artificial Intelligence Framework for Automated Software Defect Prediction and Quality Assurance in Large-Scale Software Systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00421,A Comprehensive Hybrid Model for Language-Independent Defect Prediction in Microservices Architecture,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00422,Software Engineering Practices: In the era of AI / LLMs,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00423,Towards Understanding Fine-Grained Programming Mistakes and Fixing Patterns in Data Science,Article,include,include,exclude,include,include,model consensus
+WS00424,"AI-Augmented Software Engineering: A Holistic Approach to Reliability, Security, and Lifecycle Optimization",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00425,The New Era of Drug Discovery: The Power of Computer-aided Drug Design (CADD),Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00426,Test data generation using deep reinforcement learning,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00427,Supplementary Material for Artificial Intelligence in Web Accessibility: Towards a Theory of AI-Assisted Remediation for Visual Disabilities,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00428,Improved methods for software fault prediction and web service selection,Article,,,,,exclude,no abstract (not screened)
+WS00429,Benefits and Challenges of Generative AI in Software Development: A Survey-Based Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00430,AI-Powered Test Automation Frameworks for Next-Generation Software Quality Engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00431,Generative AI and Knowledge Work: Evidence From Software Development,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00432,Self-Evolving Autonomous Software Architectures Using Large-Scale Graph Neural Networks and Real-Time Big Data Feedback Loops for Economic Optimization and Cost-Efficient Resource Allocation,Article,include,include,exclude,include,include,model consensus
+WS00433,A Framework for Evaluating Prompt Engineering Techniques for PHP Code Generation Using Open-Source Large Language Models,Article,include,exclude,exclude,exclude,exclude,model consensus
+WS00434,The Pervasive Impact of Software Engineering and Architecture: A Multi-Industry Analysis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00435,User Review Prioritization Analysis using Metadata,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00436,A Study on Secondary Music Teachers’ Experiences and Perceptions of EduTech Use,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00437,Image processing dan pembuatan model dataset pada deep learning pengenalan tulisan tangan,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00438,The Role of AI In Islamic Education and E- Learning Platform,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00439,Intelligent Pair Programming: Redefining Collaboration Between Developers and AI Agents,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00440,Understanding the Determinants of Developers’ Satisfaction and Adoption of Copilots,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00441,Artificial Intelligence Assisted Motor Learning for Speech Sound Disorders Impacting /ɹ/: The Percept Project,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00442,Quality Issues in Machine Learning Software Systems : Definition and Remedies,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00443,Research on Java Teaching Reform Empowered by Artificial Intelligence: A Mixed-Method Action Research Perspective,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00444,"Governing Artificial Intelligence in Individualized Medicine: Partnerships, Distributed Authority, and the Construction of Governance in Practice",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00445,Beyond Code Generation: Reassessing Software Quality in AI-Assisted Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00446,AI assisted requirements engineering for system development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00447,NaPiRE Trouble Predictor -- Reproduction Package,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00448,Data-driven Risk Management for Requirements Engineering: An Automated Approach based on Bayesian Networks,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00449,Digital Authority and the Reproduction of Gender Inequality: Addressing Gender Bias in Voice Assistant Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00450,Theoretical and methodological approaches to modernisation of IT specialist training in the context of sustainable development and digitalisation of education,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00451,Exploring the interdisciplinary linkages and structural changes among convergence majors in universities using co-classification network analysis,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00452,Navigating the AI Frontier: A Comprehensive Framework for Career Transition into AI Software Engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00453,"Applications of Data Mining in Software Engineering: Techniques, Trends, and Case Studies",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00454,Artifacts for the ISSTA 2023 Paper: An Empirical Study on the Effects of Obfuscation on Static Machine Learning-based Malicious JavaScript Detectors,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00455,Calibrated Multi-Agent Debate for Explainable AI: Traceable Decision-Making Across Domains,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00456,AUTOMATIC INTERPRETATION MODEL OF RADIOGRAPHIC BRAIN IMAGE AND ITS APLICATION IN THE PYTHON METHODS A SURVEY,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00457,Cybersecurity in the Age of Generative AI: Usable Security & Statistical Analysis of ThreatGPT,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00458,Automating Security Compliance in DevSecOps Through AI-Driven Policy Enforcement,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00459,Information System Development in the Age of AI: An Ethnography of Developing Machine Learning for Recruitment,Article,,,,,exclude,no abstract (not screened)
+WS00460,Conversational AI Assistant Using Artificial Neural Networks: Implementation of a Contextual Chatbot Framework in a Point-Of-Sale System,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00461,A comprehensive GitHub Actions dataset for CI/CD pipeline failure forecasting,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00462,TMS_Data: A Dataset for Software Effort Estimation and Project Characteristics Analysis,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00463,ETHICS BY DESIGN E GOVERNANÇA DA INTELIGÊNCIA ARTIFICIAL PARA A GARANTIA DA CENTRALIDADE HUMANA,Article,include,include,exclude,include,include,model consensus
+WS00464,Decision support systems in manufacturing: a survey and future trends,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00465,Eye Tracking based Learning Style Identification for Learning Management Systems,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00466,The Effect of K-NN Algorithm Practice Chatbot Tutors on the Speed and Accuracy of Solving AI Problems in Vocational Schools,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00467,The Impact of AI-Assisted Coding Tools on Agile Software Development Practices: An Empirical Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00468,AI Driven Programming Mistake Analyser,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00469,Project Throughput Deliverd,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00470,Machine Learning Model Development for Adaptive Recruitment Recommendation System Based on Portfolio Analysis and Professional Network,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00471,Investment Portfolio Management System: A Survey,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00472,Machine Learning Model's Analysis The Success Factors Of Agile Project Management To Determine Project Success Rates,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00473,"Method for controlling power consumption in data storage system e.g. large data center, involves correlating empirical data with empirical application data and adjusting processor frequency of processor based on correlation of empirical data with application event data",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00474,ECONOMIC FOUNDATIONS OF DECARBONIZATION: INTERNALIZATION OF ENVIRONMENTAL EXTERNALITIES AND IDENTIFICATION OF COLLABORATIVE DECARBONIZATION HUBS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00475,"Advanced Architectural Frameworks for Scalable, Production-Grade Agentic RAG Pipelines",Article,include,include,include,include,include,model consensus
+WS00476,Trust in the Unknown: Bridging Socio-Technical Gaps in the Trustworthiness of Emerging Electronic Identification Systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00477,Continuous Assessment in Agile Learning using Visualizations and Clustering of Activity Data to Analyze Student Behavior,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00478,"Design of Advanced Generic Model, EbereDimMT004 for Product Quality Technological Maturity Assessment of Metal Hybrid Manufacturing Technology by Membership Function",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00479,Exploring the Effects of Urgency and Reputation in Code Review an Eye-Tracking and Machine Learning Approach,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00480,Artificial Intelligence and Management of Dualities in Software Development Companies,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00481,Centralization of personal data protection rules as an engineering strategy for reducing privacy defects in enterprise systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00482,A data science approach to candidate gene selection of pain regarded as a process of learning and neural plasticity,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00483,Concept of the Dead Internet and Artificial Intelligence - Challenges for Companies in Digital Communication and Consumer Trust,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00484,Assessing the Impact of AI-Assisted Software Development and User Experience of a College Football Simulation Game: A Study of Player and Industry Professional Perspectives,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00485,REU Site: TaMaLe - Testing and Machine Learning for Context-Driven Systems: Research Experience for Undergraduates,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00486,An Information System for Private Dental Clinic with Integration of Chat-Bot System: A Project Development Plan,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00487,REU Site: Software and Data Analytics,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00488,Usability of Novel Automated Software for Guiding Remote Titration of Antiarrhythmic Drugs,Meeting Abstract,,,,,exclude,no abstract (not screened)
+WS00489,Deep Learning for Software Defect Prediction: An LSTM-based Approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00490,A Study on the Development Trend of Artificial Intelligence Using Text Mining Technique: Focused on Open Source Software Projects on Github,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00491,Survey on Image Classification Methods,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00492,Software Bug Prediction Using Machine Learning Algorithms: An Empirical Study on Code Quality and Reliability,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00493,Intellifix: AI-Powered Automated Bug Tracking and Resolution System,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00494,"Balancing Performance, Cost, and Sustainability in Software Engineering",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00495,"The Age of Autonomous Agents: A Bibliometric Review of Agentic AI Architectures, Applications, and Emerging Challenges",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00496,Interview with Alessio Antonini,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00497,Table_1_Analysis of AI Precision Education Strategy for Small Private Online Courses.XLSX,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00498,Analysis of AI Precision Education Strategy for Small Private Online Courses,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00499,Table_2_Analysis of AI Precision Education Strategy for Small Private Online Courses.XLSX,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00500,Top-Down Modeling: A Shift in Building Full-Field Models for Mature Fields,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00501,Python source code Analysis for Bug Detection using Transformers,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00502,"Clinician Perspectives on Automated Facial Analysis for Pain Assessment: A Cross-Sectional Survey of Physicians, Advanced Practice Providers, and Nurses",preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00503,Principals’ Integration of ICT in Curriculum Implementation for Sustainable Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00504,Generative AI and Technical Debt in Software Development: Productivity Gains versus Code Quality and Security Risk,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00505,"Assessment of Advanced Digital Technology and Platforms Adoption in Higher Learning Institutions in Rwanda. Case Study: University of Tourism, Technology, and Business Studies, Kigali",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00506,A scientific software architecture for the livestock domain,Article,include,include,include,include,include,model consensus
+WS00507,How Does the Use of Generative Artificial Intelligence Affect Employees’ Cognitive and Non-Cognitive Abilities? A Study Based on Social Learning Theory,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00508,MEASURING THE IMPACT OF GENERATIVE AI ON SOFTWARE TEAM PRODUCTIVITY AND OUTPUT QUALITY IN AGILE ENVIRONMENTS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00509,A Hybrid Machine Learning and Retrieval-Augmented Generation Framework for GitHub Issue Classification and Codebase Analysis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00510,"Project Management 5.0: Integrating Artificial Intelligence, Human Creativity, and Sustainable Innovation",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00511,Nurse Satisfaction With Machine Learning Driven Clinical Decision Support (CDS) System Explanations: Examining the Influence of Individual User Characteristics and Design Features,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00512,Is LLM-Assisted Annotation Possible? Evaluating the Agreement and Stability on Test-Type Classification for Machine Learning Packages,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00513,Development of 3D Visualisation Algorithms for the Effective Interpretation of Tunnel Subsurface Radar Data,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00514,Essays on Open Science and Open Software in Firm Innovation,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00515,Enhancing Learning and Teaching Experience for International Students in Computing Subjects,Proceedings Paper,,,,,exclude,no abstract (not screened)
+WS00516,The Asymmetric Machine: What the 2026 AI Index Tells Us About Where We Actually Are,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00517,GenAI and Precarity in Canadian Software Development: A Transfeminist Intersectional Analysis of Marginalized Workers’ Experiences,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00518,Taxonomy of Inline Code Comment Smells,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00519,AI-Driven Automation of Software Testing to Enhance Software Quality and Enable Agentic AI,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00520,Parkinson’s Disease Detection from Handwriting Using VGG-16 and Random Forest,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00521,Decision support system to reveal future career over students' survey using explainable AI,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00522,Hedonic Pricing Theory - A Machine Learning Investigation,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00523,Monitoring System For Classroom Session In Skill Training Program|Monitoring System For Classroom Session In Skill Training Program,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00524,Intelligent ERP: The General Concept and a System Assessment,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00525,The Effect of Pythonic Constructs on the Software Development Process,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00526,YATSIDroid: an android malware detection framework based on artificial immune system,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00527,When AI Should Not Decide: Evidence Sufficiency and Decision Stability in Automated Job Interviews,preprint,include,include,exclude,include,include,model consensus
+WS00528,"DESIGNING FOR WORKFORCE DEMAND: AN AGILE, AI-ASSISTED PROCESS FOR DEVELOPING AN APPLIED AI BACHELOR’S DEGREE",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00529,P-1980. Decoding the Complexity of Post COVID Conditions: Transcriptomic Analyses of Machine-Learning-Based Chronic Symptom Phenotypes,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00530,Teaching UX Design to Engineers in the Age of Artificial Intelligence: The Double Diamond as a Framework for Reskilling,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00531,A taxonomy for detecting and preventing temporal data leakage in machine learning-based build prediction: A dual-platform empirical validation,Article,include,exclude,exclude,exclude,exclude,model consensus
+WS00532,ANALYSIS OF FRESHMEN PERFORMANCE IN CALCULUS 1: CHALLENGES AND IMPROVEMENT PROPOSALS WITH TECHNOLOGICAL SOLUTIONS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00533,Framework for Teaching Mutation Testing,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00534,Machine Learning-Based Software Defect Prediction and Its Application: A Systematic Review,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00535,Developing a new intelligent system for the diagnosis of oral medicine with case-based reasoning approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00536,"Afterlives of Authority: An Ethnography of Fire Prediction, Social Order, and Technocracy in Indonesia",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00537,DEVELOPER PRODUCTIVITY IN THE ERA OF ARTIFICIAL INTELLIGENCE AND MICROSERVICES: A CASE STUDY OF GITHUB COPILOT INTEGRATION AT DUOLINGO,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00538,IMPLEMENTATION OF CHATBOT USING TEMPLATE MATCHING AND ARTIFICIAL INTELLIGENCE METHOD TO INCREASE STUDENT READING INTEREST,Article,include,include,include,include,include,model consensus
+WS00539,Implementation Chatbot on Whatsapp Using Artificial Intelligence With Natural Language Processing Method,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00540,Effective Approach for Fine-Tuning Pre-Trained Models for the Extraction of Texts From Source Codes,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00541,Skúsenosti študentov bakalárskeho štúdia pri tvorbe digitálnej pojmovej mapy s využitím Bloomovej taxonómie a kritického myslenia,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00542,AI Role Ambiguity and Implementation Success: The Mediating Role of IT Management Practices,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00543,"Perspectives of Nigerian Graduates on Curriculum Reengineering, Acquisition of Emerging Technologies, and Job Creation: A Descriptive Study",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00544,"AI in Test Automation: Overcoming Challenges, Embracing Imperatives",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00545,Implementación de un Skill de Alexa como asistente virtual por voz para la validación de la estructura de los cursos en LMS Canvas,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00546,Operationalizing Supply-Chain Hygiene in Graduate IS Education: A Hands-On Module for Secure Software and AI/ML Pipelines,Article,include,include,include,include,include,model consensus
+WS00547,Skills' sets and shared benefits: perceptions of resettled people from the Yangtze-Huai River Diversion Project in China,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00548,"Understanding and Preventing Software Design Errors: A Taxonomy Driven, AI-Supported Framework",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00549,"Operationalizing AI Ethics in the Brazilian Public Sector: An Empirical Study of Practitioners' Motivations, Perceptions, and Expectations",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00550,"Method for generating process flows for managing services such as checking health of services for e.g. cloud-based application e.g. software as a Service accessed by end-user customer devices that are coupled with network, involves generating process flow to include trigger identifying condition",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00551,Evolving funding strategies for research software: Insights from an international survey of research funders,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00552,An Empirical Study of Testing and Release Practices for Machine Learning Software Systems,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00553,A Survey of Methods for Collective Communication Optimization and Tuning,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00554,Exploring the Integration of Artificial Intelligence and DevOps for Agile Product Development,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00555,AI-Based Testing Using NLP Algorithm On Eggsperts Website Functionality Using Boundary Value Analysis Technique,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00556,"Software Design Pattern Knowledge Mining, Organisation, and Recommendation",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00557,Jurnal Farid-1,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00558,The Master’s Degree Boom: How Universities Expanded Supply as Employers Reduced Demand,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00559,Design principles for process improvement and innovation systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00560,From Start-Up to Scale-Up: Organizational Growth Challenges in Tech-Start-Ups in China,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00561,From Theory to Practice: Integrating Problem-Solving Exercises to Strengthen Computational Thinking,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00562,HR digital transformation: enhancing human resource management through technology,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00563,The Influence of STARA Awareness on Individual Work Performance: The Moderation Role of Perceived Usefulness,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00564,Large-scale proteomics in the first trimester of pregnancy predict psychopathology and temperament in preschool children: an exploratory study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00565,Leveraging AI-Powered Chatbots for Enhanced Requirements Elicitation and Documentation in Software Engineering,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00566,Transformation of Approaches to Teaching Programming and Software Development under Influence of Generative AI,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00567,bzuer/ethnos_api: Declaration of Artificial Intelligence Utilization,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00568,Enhancing Agile Development: A Comparative Analysis of LLMs for User Story Generation (Dataset),Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00569,Toward experiment-driven and AI-enhanced driving behavioral research,Editorial Material,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00570,Prediction of software defects by knowledge graph and genetic algorithm,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00571,Quantitative Indicator for Objective Assessment of Software Process Quality and Performance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00572,Semi-Automated Approach for Evaluation of Software Defect Management Process using ML Approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00573,Development of an AI Chatbot for Interviewing Sexual Violence Victims and Implications for the Criminal Justice Policy,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00574,Rancang Bangun Aplikasi Zona Sehat Berbasis Android dan Metode Waterfall di Klinik Kampus INSTIDLA,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00575,POTENCIALIDADES E DESAFIOS DO GITHUB COPILOT COMO FERRAMENTA DA INTELIGÊNCIA ARTIFICIAL,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00576,Continuous Cloud Security Assurance for SAP Environments through Machine Learning-Enabled DevSecOps Automation,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00577,Evaluating the Impact of Reinforcement Learning on Autonomous CI/CD Workflow Optimization,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00578,DEVOPS AND DATAOPS AS A UNIFIED ENGINEERING MODEL FOR DATA LIFECYCLE MANAGEMENT IN AN ORGANIZATION,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00579,Internships in Clinical Data Science: A Brief Report,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00580,DAVOPS AND DATAOPS AS A UNIFIED ENGINEERING MODEL FOR SUPPORTING THE DATA LIFECYCLE IN ORGANIZATIONS,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00581,Reproduction Package: Assessing the Utility of Text-to-SQL Approaches for Satisfying Software Developer Information Needs,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00582,APLIKASI CHATBOT SEBAGAI LAYANAN LIVE CHAT UNTUK PENERIMAAN MAHASISWA BARU MENGGUNAKAN METODE WORD STEMMING DENGAN REGULAR EXPRESSION PATTERN MATCHING,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00583,Elements: DeepPDB: An open-source automated framework to enable high-fidelity atomistic simulations in unexplored material space,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00584,"JS/TS-Smell - A Curated, Metric-Enriched Dataset for Code Smells and Anti-Patterns in JavaScript and TypeScript",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00585,TRACEABILITY SYSTEM STRUCTURE DESIGN FOR FISH AND FISH PRODUCTS BASED ON SUPPLY CHAIN ACTORS NEEDS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00586,FRAMEWORK OF AUTOMATION OF PRODUCTION SYSTEMS IN THE INDUSTRY 5.0 CONCEPT,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00587,Revolutionizing Journal Publishing: Unleashing The Power Of Web-Based Chatbot Development With Dialogflow And Natural Language Processing,Article,include,include,include,include,include,model consensus
+WS00588,Understanding the Views of Health Care Professionals on the Usability and Utility of Virtual Reality Multidisciplinary Team Meetings: Usability and Utility Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00589,Using AI Agents in Software Requirements,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00590,Einstein GPT in Practice: Empowering Salesforce Developers and Admins with Generative AI,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00591,A Survey on Chatbots in Healthcare Domain,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00592,A Literature-Grounded Holistic Sprint-Level Framework for Technical Debt Risk Prediction and Actionable Intervention in Agile Software Projects,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00593,Intelligent Test Data Generation for Conversational AI Systems: A Comprehensive Review,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00594,Creating a standardized tool for the evaluation and comparison of artificial intelligence-based computer-aided detection programs in colonoscopy: a modified Delphi approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00595,Metamorphic Fairness Testing of Retrieval-Augmented Generation: Diagnosing Retriever Bias and Evaluating Graph-based Mitigation,Article,include,include,include,include,include,model consensus
+WS00596,The Many Faces of Cognitive Labs in Educational Measurement,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00597,Data analysis Protocol for a Joint Study into the Impacts of AI on professional Competencies of IT Professionals and Implications for Computing Students. ITiCSE 2024 Working Group 02.,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00598,"Deployment of ecologically responsible technology by the zepto enterprise in Bangalore, India : An analysis using the UTAUT model",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00599,Nurse and Other Healthcare Managers' Experiences and Recommendations for Patient Incident Reporting Processes and Real-Time Software Development: A Qualitative Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00600,Reskilling White-Collar Workers: What's in It for Firms?,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00601,Functional and Technical Aspects of Self-management mHealth Apps: Systematic App Search and Literature Review,Review,exclude,include,exclude,exclude,exclude,model consensus
+WS00602,Gesture Classification with Low-Cost Capacitive Sensor Array for Upper Extremity Rehabilitation,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00603,"Self-paced transformative mobile-first gamified educational learning application i.e. skillnity, for integrating progress analytics, skill verification, and mobile-based interactive modules for skill development, has application unit introducing gamified roadmap with animated progression",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00604,Investigation of Transition-Metal Catalysed C-H Activation Using Quantum Chemistry and Machine Learning,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00605,An AI-Integrated Methodology for Secure Software and System Development,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00606,UKRI Trustworthy Autonomous Systems Node in Governance and Regulation,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00607,INFERTILITY IN NORTHERN REMOTE COMMUNITIES: EXPANDING CARE THROUGH THE ETHICAL USE OF AI,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00608,Designing the Framework for Adopting Artificial Intelligence Technology in Iran’s Sports Services,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00609,Large language models for personalized feedback and communicative skills in english learning: a systematic review,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00610,Inferring Mathematical Equations Using Crowdsourcing,Data study,,,,,exclude,"not a publication (Data study, not screened)"
+WS00611,THE METAFORMAL SYSTEM: COMPLETING THE THEORY OF LANGUAGE,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00612,DeepFork: Supervised Prediction of Information Diffusion in GitHub,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00613,Analysis of cognitive processes applying virtual reality for the teaching-learning of Alternative Dispute Resolution (ADR) in Mexico,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00614,What does generative AI mean for my professional competence? Insights into the perspectives of digital creative professionals,Article; Early Access,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00615,AIODC-Based Classification of 42 Keras Bugs from an Open Benchmark Dataset,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00616,QModel: A Time-Aware GitHub Mining Framework for Empirical Software Quality Studies,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00617,"Software Defect Prediction Using Machine Learning: A Comparative Analysis of Random Forest, Decision Tree, and XGBoost",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00618,The Big Five Personality Traits and Their Variations Across IT Job Positions,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00619,From fit and innovativeness to adoption: How perceived innovation shapes software developers' use of generative AI,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00620,Variations of Architectures and Applications of Quantum Generative Adversarial Networks,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00621,The Convergence of Computer Engineering and Artificial Intelligence: Exploring Modern Software Developments,Article,include,include,exclude,include,include,model consensus
+WS00622,PREDICTIVE Modeling of Student Retention Across Different Student Cohorts Using Machine LEARNING,Article,include,include,include,include,include,model consensus
+WS00623,Implementation of Digital Technologies in Financial Management,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00624,Application of an Innovative Methodology to Build Infrastructure for Digital Transformation of Health Systems: Developmental Program Evaluation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00625,Design and Evaluation Framework for a Custom GPT Model for Teaching the Kuwaiti Arabic Dialect,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00626,An Ai-Driven Framework for Personalized Fashion Design Generation and Customization,Article,exclude,include,include,include,include,model consensus
+WS00627,An Intelligent Framework for AI-Based Automated Software Testing and Defect Prediction,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00628,"The Effects of GitHub Copilot on Computing Students' Programming Effectiveness, Efficiency, and Processes in Brownfield Coding Tasks",Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00629,Assessment of it Systems Architecture in the Context of Big Data Processing for Smart Cities Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00630,An empirical comparison of AI assisted software refactoring tools,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00631,Analysis of Smart Tax System Scenarios and Executive Strategies in Iran,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00632,Accelerating Mobile Application Development and Testing with Artificial Intelligence: A Systematic Literature Review,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00633,"Cognitive Debt and the Regulatory Blind Spot: Bridging Neurocognitive Evidence, Practitioner Observation and the EU AI Act on AI in Education",Article; Early Access,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00634,Kompetensi Ilokusioner dan Literasi Visual sebagai Determinan Efektivitas Komunikasi dalam Praktik Vibecoding,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00635,"When AI Agrees Too Much: Causes, Risks, and Mitigation Strategies for Sycophancy in Large Language Models",Article,include,exclude,exclude,exclude,exclude,model consensus
+WS00636,ChatGPT Enhances Programming Skills of Computer Engineering Students,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00637,HUMAN - AI COLLABORATION IN SECURE SYSTEM DEVELOPMENT: DECISION PROCESSES AND ORGANIZATIONAL IMPLICATIONS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00638,Does AI Enhance or Replace Human Productivity? Evidence from Service and Manufacturing Sectors,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00639,PENGEMBANGAN SISTEM INFORMASI KETERSEDIAAN BARANG BERBASIS WEB DENGAN INTEGRASI KECERDASAN BUATAN UNTUK OPTIMALISASI MANAJEMEN STOK,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00640,Calculation of Stability Number of Tetrapods Using Weights and Biases of ANN Model,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00641,Evaluating Feedback-Driven Black-Box Processes via Stochastic Modeling and Simulation,preprint,include,exclude,exclude,exclude,exclude,model consensus
+WS00642,Code Smells Dataset (oracles),Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00643,Software Bill of Materials in Software Supply Chain Security A Systematic Literature Review,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00644,Innovations in cervical cancer diagnosis for low resource settings using advanced optical imaging and machine learning diagnostic algorithms.,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00645,An Empirical Study on the Amount of Changes Required for Merge Request Acceptance,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00646,"The Authenticity Threshold in Generative AI Marketing: Exploring When Consumers Accept, Question, or Reject AI-Created Brand Stories, Content, and Persuasive Communication",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00647,A Review on Modeling the Drying Kinetics of Agricultural Bio Materials and Wastes,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00648,The Human-in-the-Loop Dilemma,Article,include,include,include,include,include,model consensus
+WS00649,A GeoAI-Driven and Decision-Oriented Methodology for Multi-Hazard Early Warning System Development,Article; Early Access,include,include,exclude,include,include,model consensus
+WS00650,How to make intelligent automation projects agile? Identification of success factors and an assessment approach,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00651,Job Evolution and Automation in Africa and Emerging Markets: A Data-Guided Analysis of Task Transformation and Policy Implications,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00652,The Integration of Large Language Models in Financial Services: From Fraud Detection to Generative AI Applications,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00653,Image Dataset of L10n Bugs in Open Source Projects,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00654,Blockchain-Enhanced AI: Securing Data Pipelines in Hybrid Cloud Environments,Article,include,include,include,include,include,model consensus
+WS00655,Digital Entrepreneurial Behaviour of Millennials in the Fourth Industrial Revolution in Southwest Nigeria,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00656,MLOps Pipeline Generation for Reinforcement Learning: A Low-Code Approach Using Large Language Models: Replication Package,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00657,Evidence About Programmers for Programming Language Design (Dagstuhl Seminar 18061),Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00658,People and Management Related Debt in ML-Integrated Software Development Projects: Structuring Insights from Industry,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00659,Design and Implementation of an AI-Driven Weather Prediction and Decision Support System for Disaster Risk Response and Rescue Deployment Optimization,Article,include,include,include,include,include,model consensus
+WS00660,Comparison Between Machine Learning Based Models and Traditional Fault Prediction Approaches for Upgrading Software Reliability,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00661,AVALIAÇÃO DE MODELOS DE PREDITIVOS DE REGRESSÃO PARA ESTIMAR ESFORÇO DE SOFTWARE,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00662,"Information processing system i.e. assessment-related system, for enable effective preparation for interviews conducted in assessments of developer, has information processing unit for executing processing related to language model used to generate questions to be asked by assessor",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00663,How Do Developers Interact with AI? An Exploratory Study on Modeling Developer Programming Behavior,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00664,Dynamical Systems: Assistive Robots and Autonomous Cars - eScholarship,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00665,Digital transformation and the accounting for intangible assets in the public sector,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00666,AI-Powered Mock Interview Platform with NLP And Speech Analysis for Personalized Feedback,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00667,Evaluation of the Continuous Specification Method for Requirements of Data-Driven Software Systems.,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00668,"THE STATUS OF ARTIFICIAL INTELLIGENCE IN THE DEVELOPER COMMUNITY: A LITERATURE REVIEW OF STATISTICS, TRENDS, AND EXPECTATIONS CURRENT ADOPTION PATTERNS, EMERGING TRENDS, AND FUTURE OUTLOOK (2023–2026)",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00669,Artificial Intelligence and Employee Performance in Organizations: A Descriptive Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00670,Human������ and Org������ Framework Calculator Computational Companion to the Relational Framework for AI-Mediated Capacity,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00671,Applied Biomechatroncis Using Mathematicals Models Dataset Chapter 5,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00672,Fine-Tuning AI for Code Generation in IS: A Design Science Evaluation of System Quality and Developer Support,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00673,Impact of AI-Enhanced Agile Practices on Software Quality and Delivery Speed,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00674,A Unified Multi-Source Dataset of Software Requirements for Automated Validation Using LLMs,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00675,Detecting Inaccurate Stack Traces in Bug Reports,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00676,Maven central dependency graph,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00677,Ration Guru: Implementation of an Advance Method to Simplified Stocking,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00678,Trustworthy Enough? Examining Trustworthiness Assessments of Large Language Model-Based Medical Agents,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00679,"AI-DRIVEN DECISION SUPPORT FOR SME DIGITAL TRANSFORMATION AND FINANCIAL RESILIENCE: EVIDENCE FROM EAST JAVA, INDONESIA",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00680,DeeperMatcher: using LLM for Crowd Based Requirements Engineering,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00681,An empirical analysis of threshold techniques for identifying faulty classes in object oriented software systems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00682,RANCANG BANGUN APLIKASI JADWAL KAJIAN ISLAM BERBASIS ANDROID PADA PERUSAHAAN SD TECHNOLOGIES,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00683,AI Adoption and National Economic Competitiveness: A Comparative Study of Industrial and Economic Leadership in Pakistan and the UK,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00684,Creativity in the Everyday Work of Software Professionals,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00685,Gestión de Proyectos 5.0: El Fin del Project Manager Tradicional,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00686,Predictive Validation of Banking APIs and Transaction Workflows Using Machine Learning-Based Defect Detection Model,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00687,Interactive Gesture-Based Assessment for Preschool Hakka Language Learning: An Innovative Approach to Assessing Children's Proficiency,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00688,Machine Design and Development of CoreXY FDM 3D Printer for Learning,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00689,FORCAS: A Least Squares-Based Forecasting Application for Business Sales Budgeting,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00690,Zero-touch DevOps: A GenAI-orchestrated SDLC automation framework,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00691,A pragmatic analysis of text-based sentiment analysis models from an analytical perspective,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00692,The Role of Generative Pre-trained Transformers (GPT) in Recreational Tourism: An Interview with ChatGPT,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00693,Nani AGI: A Personalized Multimodal AI Architecture,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00694,Supplementary Data for Streamlining Vocabulary Conversion to SKOS: A YAML-based Approach to Facilitate Participation in the Semantic Web,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00695,An Interactive Affective Computing Framework Utilizing NoSQL Architecture and Explainable Large Language Models for Real-Time Cognitive State Tracking,Article,include,include,include,include,include,model consensus
+WS00696,Aplikasi Chatbot sebagai Layanan Informasi Virtual pada Website Infinite Learning,Article,include,include,exclude,include,include,model consensus
+WS00697,The AI-FinTech Entrepreneurial Ecosystem: Exploring How Intelligent Financial Technologies and Algorithmic Digital Visibility Transform Opportunity Recognition and Venture Growth. A Comparative Study of Pakistan and China,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00698,Design and Development of an Incident Reporting Mobile Application,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00699,Adoption and Impact of Generative AI: Perspectives from South African Tech Entrepreneurs,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00700,Exploring Attitudes Toward AI-Based Contactless Sensors in Health Among Five Stakeholder Groups: Qualitative Study,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00701,Optimizing Temporal Capital: How Big Tech Imagines Time as Auditable,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00702,Research and Innovation in Mainframe Application Modernization,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00703,An Improved Quantum Software Challenges Classification Approach using Transfer Learning and Explainable AI,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00704,User Story Ambiguity Dataset: A Comprehensive Research Resource,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00705,Generative AI and Agentic Orchestration for Autonomous Data Engineering in Multi-Domain Enterprise Analytics Platforms,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00706,Intelligent Failure Prediction in CI/CD Pipelines Using Machine Learning Models for Enterprise Quality Assurance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00707,ClientBot: A conversational agent that supports skills practice and feedback for Motivational Interviewing for AUD,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00708,Engaging STEM Ethics Education,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00709,I-Corps: VeriSight CPS: Enhancing the Design and Operation of Cyber-Physical Systems with Verified Insight,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00710,Pengembangan Aplikasi Kakao Assistant Berbasis Flutter dan Large Language Model sebagai Asisten Virtual Petani Kakao di Bali,Article,include,include,include,include,include,model consensus
+WS00711,DIGITAL TRANSFORMATION MARKETING STRATEGY FOR SECURITY SERVICES: A NICE MARKETING MIX APPROACH FOR AI AND IOT ADOPTION IN EMERGING MARKETS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00712,Reactive Force Field Design Guided by Energy Decomposition Analysis,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00713,Beyond Semantic Models: Dual-Stream Semantic and Structural Learning for Vulnerability Detection in AI-Generated Code,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00714,Comparative Research of Traditional vs. Modern Elicitation Techniques in Requirement Engineering,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00715,Modeling a Competence-based Industry Role Selection System for University Graduates Using Machine Learning,Article,include,include,include,include,include,model consensus
+WS00716,"AI-enabled fraud detection, prevention, and perpetration in nursing credential evaluation: A scoping study",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00717,Auditable AI Ethics in Education: Developing Measurable Competencies for Sustainable Development across K-12 and University Curricula,preprint,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00718,Essays in Information Technology and Productivity,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00719,КОМПЕТЕНТНІСНИЙ ПІДХІД У ПІДГОТОВЦІ ІТ-ФАХІВЦІВ: ВІДПОВІДНІСТЬ ВИМОГАМ РИНКУ ПРАЦІ ТА СТАНДАРТАМ ВИЩОЇ ОСВІТИ,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00720,Development and validation of AI-based chatbot for self-management in liver transplant recipients,Article,exclude,include,include,include,include,model consensus
+WS00721,Teaching Critical Thinking Skills in Science with sInvestigator,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00722,"IIBR Multidisciplinary: Locating and counting terrestrial wildlife with an open source, automated acoustic survey platform",Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00723,"Comprehensive mock interview system for simulating real-world interview scenarios and providing personalized, actionable feedback to candidates, has visual dashboard for presenting key performance metrics across multiple interview sessions",Patent,,,,,exclude,"not a publication (Patent, not screened)"
+WS00724,Communique: a planning-based sequence diagrams generator,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00725,REU Site: The DUB REU Program for Human-Centered Computing Research,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00726,Pengaruh Faktor Kepuasan Pengguna Terhadap Perancangan Mock-Up Aplikasi Pembelajaran Berbasis AI,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00727,Penerapan User Centered Design pada Perancangan Sistem Informasi Pelayanan Publik dengan Fitur Geospatial Visualization pada Layanan Aduan dan Fitur Chatbot Ai Studi Kasus Polres Tulungagung.,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00728,Development of the accounting system in the digital economy,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00729,Unlocking Hidden Demand: Utilizing Computer Vision for Street-Hailing Optimization in a Taxi Company in Jakarta,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00730,Adaptive Risk Management in Agile Projects Using Predictive Analytics and Real-Time Velocity Data Visualization Dashboard,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00731,"АЛГОРИТМ ІДЕНТИФІКАЦІЇ, ПРІОРИТЕЗАЦІЇ ТА ІЄРАРХІЧНОЇ КЛАСИФІКАЦІЇ РИЗИКІВ ЗАБЕЗПЕЧЕННЯ ЯКОСТІ ПРОГРАМНОГО ЗАБЕЗПЕЧЕННЯ З УРАХУВАННЯМ ТИПУ ІТ-ПРОДУКТУ",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00732,The Updated Maven Central Dependency Graph,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00733,Toward Better Understanding and Improving User-Developer Communications on Mobile App Stores,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00734,Evaluation of human and AI cooperation in pair programming on the example of CodeLlama and GPT-4,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00735,Implementing agentic AI in project management: an evidence-based framework and maturity model from systematic analysis,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00736,The mechanism of new quality productivity empowered by AI on the multi-level development of the smart city-urbanization-low-carbon city system,Article; Early Access,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00737,"Network optimization: Concepts, Processes, drive testing for enhanced mobile communication systems",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00738,Turning Visual Designs into Code with Generative AI and Multimodal Language Models,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00739,GReaTest: Growing Readable Software Tests,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00740,"Technology-supported, measurement-based supervision for Motivational Interviewing",Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00741,Strategic scenarios of macro talent management in Ukraine’s post-war industrial reconstruction based on human-centricity,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00742,Development of a Health Claim Verification Application using the Agile Method at Hospital X,Article,include,include,include,include,include,model consensus
+WS00743,Evaluating the Effectiveness of ChatGPT in Web-Based Information Systems: An Empirical Study on User Interaction and System Performance,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00744,Data and Technical Development Core,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00745,Which Design Decisions in AI-enabled Mobile Applications Contribute to Greener AI?,preprint,exclude,exclude,include,exclude,exclude,model consensus
+WS00746,Enhancing cybersecurity through script development using machine and deep learning for advanced threat mitigation,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00747,Automated Z-Score method for fraud detection in rural credit banks,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00748,"Transforming DevOps with artificial intelligence: A deep dive into intelligent automation, predictive analytics, and resilient system design",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00749,Laissez-faire or policy intervention: How climate policy shape urban energy systems resilience,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00750,Application of large language models for machine learning interpretability in dynamic pricing,Article,include,include,include,include,include,model consensus
+WS00751,EBA (Engaged but Amotivated) in AI-enhanced EFL learning: a qualitative study from a Chinese higher vocational context,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00752,AndroMetric: Bridging Multi-Dimensional Software Metrics and Mobile Application Security,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00753,A Dataset for GitHub Repository Deduplication: Replication Package,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00754,Mathematical Foundations of Machine Learning in Software Development,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00755,Balancing Blockchain and FDI: Implications for Financial Development Derived from Machine-learning Analysis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00756,OBSERVATION SCHEME FOR ANALYZING INTERACTION IN OPEN SOURCE SOFTWARE PROJECTS,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00757,Brand Logos Recognition System Using Image Processing for Food and Beverage Brands,Article,include,include,include,include,include,model consensus
+WS00758,Towards a Systemic Product Line Engineering Approach for Systems Engineering Projects: From Models to Configurations,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00759,"NEURO-SYMBOLIC ARTIFICIAL INTELLIGENCE IN SOFTWARE SYSTEMS: INTEGRATION PATTERNS, EXPLAINABILITY, AND ROBUSTNESS",Article,exclude,include,include,include,include,model consensus
+WS00760,Towards a Framework for System and Attack Modelling and Mapping of Requirements and Technology for the Internet of Things,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00761,Algorithmic Authority Bias in AI-Assisted Learning: An Integrative Cognitive Framework,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00762,Characteristics of the management accounting system in the marketing activities of agricultural enterprises,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00763,"Sustainable Leadership, Entrepreneurial Bricolage, and Frugal Innovation: A Machine Learning Approach to Sustainable Performance",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00764,Metoda Kontekstno Odvisne Vektorske Predstavitve Sprememb Programske Kode za Klasifikacijo Vrste Aktivnosti VzdrževanjaMethod for Context-Dependent Vector Representation of Code Changes for Commit Classification Into Software Maintenance Activities,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00765,Designing and Implementing Robust Test Automation Frameworks using Cucumber-BDD and Java.,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00766,Use of an Integrated Knowledge Translation Approach to Develop an Electronic Patient-Reported Outcome System for Cancer Rehabilitation: Tutorial,Article,exclude,include,exclude,exclude,exclude,model consensus
+WS00767,Author-Driven Computable Data and Ontology Production for Taxonomists,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00768,CAREER: Integrating Trust and Accountability into Compliance Enforcement for a Secure Internet of Things,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00769,[No title available],Article,exclude,exclude,include,exclude,exclude,model consensus
+WS00770,"The Half-Life of an Open Model: An Empirical Audit of Gating, Deletion, and Licensing Mutation in the Machine Learning Commons",Article,include,include,exclude,include,include,model consensus
+WS00771,Advances in Nanoemulsion Characterization Techniques and Their Role in Oil Displacement Mechanisms,Review,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00772,Empirical studies on reducing developers' effort spent on resolving software issues.,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00773,CAREER: Understanding and Combating Numerical Bugs for Reliable and Efficient Software Systems,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00774,"The Human Side of Algorithmic Management: Exploring How Employees Negotiate AI-Driven Performance Monitoring, Autonomy, Privacy, and Workplace Trust",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00775,A Physics-Informed Digital Twin Framework for Health Vigilance and Indoor Air Quality Decision Support,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00776,A Study on the Priority of RoboAdvisor Selection Factors: From the Perspective of Analyzing Differences between Users and Providers Using AHP,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00777,A spatial decision support framework for equitable sensor network distribution in the smart city,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00778,EEGLAB: Software for Analysis of Human Brain Dynamics,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00779,MRI: RADiCAL: Reconfigurable Major Research Cyberinfrastructure for Advanced Computational Data Analytics and Machine Learning,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00780,Collaborative Research: DASS: Policy Design for Holding AI-Supported Systems Accountable,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00781,"NBIC and DTRA, An Interagency Partnership to Integrate Analyst Capabilities",Article,include,include,exclude,include,include,model consensus
+WS00782,IMPACT OF PROBLEM-BASED LEARNING IN THE LECTURING OF MECHATRONIC ENGINEERS AT THE NATIONAL AUTONOMOUS UNIVERSITY OF MEXICO,Proceedings Paper,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00783,Outsourcing in the digitalization age: transforming business processes for effective growth,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00784,Modelling of an IT enterprise management information system: conceptual foundations and structural-functional model,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00785,"Open data, explainable artificial intelligence and legal conditions for forming trusted data ecosystems",Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00786,Aspect J,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00787,Beyond Open Research: Understanding What Matters for Quality and Reliability,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00788,Academia de Formação: A Criação de uma Plataforma E-LearningTraining Academy: Creating an E-Learning Platform,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00789,GCR: Collaborative Research: Jumpstarting Successful Open-Source Software Projects With Evidence-Based Rules and Structures,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00790,The Smart City as a Field of Innovation: Effects of Public-Private Data Collaboration on the Innovative Performance of Small and Medium-Sized Enterprises in China,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00791,"Learning, Innovation, and Explanation in Self-Organising Multi-Agent Systems",Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00792,Statistical and Machine Learning Methods to Improve Dynamic Treatment Regimens Estimation Using Real World Data.,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00793,Development of a Predictive Model for Forecasting Customer Satisfaction Levels in Enugu Electricity Distribution Company (EEDC) Using Data Mining Techniques.,Article,include,include,include,include,include,model consensus
+WS00794,Enhancing English Language Acquisition through ChatGPT: Use of Technology Acceptance Model in Linguistics,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00795,Methodological Framework for Modelling and Empirical Approaches (Deliverable D1.1 in the H2020 MSCA ITN project SHAPE-IT),Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00796,Software and Skills for Large-Scale Computing: collecting evidence to develop a National Research Software Strategy,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00797,NSF-NSERC: SaTC: CORE: Small: Managing Risks of AI-generated Code in the Software Supply Chain,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00798,Machine Driven Classification of Open Ended Responses,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00799,Assessing the Growth and Challenges of Istanbul's Technology Sector A Comparative Analysis of Key Industry Players,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00800,Gamification in Hotel Reservation Systems: Developing a Web-Based Application,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00801,A Guided Tour Through My Weird Prompts' Best Episodes,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00802,Collaborative Research: High-Resolution Aerial Forest Mapping Infrastructure and Database to Support Forest and Disturbance Ecology Research,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00803,Discovering Hidden Patterns in Technology Management Phenomena: Three Essays on Using Data Analytics for Exploration of Causal Inferences,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00804,EAGER: Bridging the Last Mile; Towards an Assistive Cyberinfrastructure for Accelerating Computationally Driven Science,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00805,The Cycles of Defense Acquisition Reform and What Comes Next,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00806,Assessing Pilot Aeromedical Risk Analysis Using Healthcare Data [Structured Query Language (SQL) and Python Code],Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00807,Collaborative Research: CCRI: New: A Software Refactoring Community Infrastructure,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00808,Advancing Dementia Care: Memory Aid Technology and Data‐Driven Insights for Autonomy at Home,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00809,Evaluation Design for AI-Enabled and Data-Driven Innovation,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00810,josev2046/Hearing-Double-abstract-: Hearing Double: AI-enhanced retrieval of personal audio archives and the reshaping of cultural narratives,Software,,,,,exclude,"not a publication (Software, not screened)"
+WS00811,Web Based Predictive Inventory Healthcare Management System Using Eclat Algorithm and Hierarchical Clustering,Article,include,include,include,include,include,model consensus
+WS00812,Unexpected redundancy and synergy of cis-regulatory elements at the NRL gene locus,Meeting Abstract,,,,,exclude,no abstract (not screened)
+WS00813,Collaborative Research: SHF: Medium: Bug Report Management 2.0,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00814,PopART Simulation to Model the Transmission of HIV in Zambia and South Africa,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00815,Accelerating Regression Testing Through Test Environment Tuning,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00816,Geotutor: Tutor inteligente para la enseñanza aprendizaje de la geometría del espacio en la educación preuniversitaria,research-article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00817,CAREER: Transforming Peer Code Review Environments for Code Learning and High-Quality Feedback,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00818,"Embodiment, Interactions, and Autonomy for Social Robots in Mental Health",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00819,Real time monitoring system for traffic from Twitter stream analysis,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00820,The Architecture of Erasure: A Forensic Audit of the CollectiveOS Expropriation and the Sovereign Isomorphism,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00821,Code smells and quality attributes dataset,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00822,New Statistical Methods for High-Dimensional Association Tests with Applications to Large-Scale Genetic Data,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00823,Research progress on multi-physics field coupling and optimization control technology in the electric arc furnace steelmaking process,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00824,Next generation photovoltaics by nonadiabatic dynamics,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00825,Roadmap AI,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00826,"When Machines Read the News: Data and Journalism in the United States, 1920-2020",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00827,"Products, Platforms, and Open Innovation: Three Essays on Technology Innovation",Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00828,"Instrumental Variables Estimation, Selection of Instruments and Two-Sample Mendelian Randomisation",Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00829,Development and use of flexible project management methods in the tasks of modeling complex information-measuring and control systems. Part 1. Questions of logical modeling with an interdisciplinary approach,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00830,The Smart City as a Field of Innovation: Effects of Public-Private Data Collaboration on the Innovative Performance of Small and Medium-Sized Enterprises in China,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00831,Top Degree Colleges in Hyderabad in 2026: How to Choose the Right College for a Successful Career,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00832,Towards effective semantic annotation for mobile and edge services for Internet-of-Things ecosystems,Article,exclude,exclude,exclude,exclude,exclude,model consensus
+WS00833,NEOMANITAI Compendium - Cognitive Shift + Vibe Coding Domains (401 Terms),Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00834,NEOMANITAI Compendium - Cognitive Shift + Vibe Coding Domains (401 Terms),Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00835,Collaborative Research: Reliable Materials Simulation based on the Knowledgebase of Interatomic Models (KIM),Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00836,CAREER: Enhancing Critical Reflection on Data by Integrating Users' Expectations in Visualization Interaction,Awarded Grant,,,,,exclude,"not a publication (Awarded Grant, not screened)"
+WS00837,Transfer Compass: A Compact Design Framework for Transfer and Adaptation in AI,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00838,"THE COLLECTIVEOS EPOCH: A UNIFIED ARCHITECTURE FOR HUMAN CREATIVITY, AI, AND SCIENTIFIC FOUNDATIONS",Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00839,Predicting Build Flakiness by Classifying CI/CD Log Files,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00840,Development of the Healthcare System in the Context of Transformational Shifts in the National Economy,Dissertation/Thesis,,,,,exclude,no abstract (not screened)
+WS00841,Vehicle-Behavior-Recognition,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00842,The Architecture of Immutable Governance: Eradicating Systemic Drift in Generative Intelligence via Isomorphic Organism Frameworks,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00843,STRAIOCD - Forecasting based on tens of thousands of patterns before hurricanes,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00844,Stratospheric Signatures in Monsoon Cloud Composition: A Re-evaluation of Equatorial Vertical Transport,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00845,Data from: Using spatial-temporal filtering and improved barcoding tools to improve the ecological relevance of pollen meta-barcoding,Data set,,,,,exclude,"not a publication (Data set, not screened)"
+WS00846,Comprehensive Manufacturing Specification and Dynamic Simulation Validation for the Sovereign Hind R1T Bio-Mechanical Vehicle,Data set,,,,,exclude,"not a publication (Data set, not screened)"

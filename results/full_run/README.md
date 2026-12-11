@@ -92,3 +92,27 @@ Prompt hash `fc41d7ee41dd`. No LLM errors, no invalid rule IDs.
 - Per model on the 338 screened papers: gpt-oss-120b 97 include (1 manual review), Gemma-4-31B 94, Qwen3.8-27B 77.
 - EC9 by document type overrode 12 dissertations or book chapters the models would have included.
 - Included by document type: 65 preprints, 4 conference articles, 3 journal articles.
+
+## Web of Science (2026-12-11, H200 GPU 5, about 1.5 hours)
+
+2,282 records in three Excel exports (All Databases), 1,436 duplicates (1,332 already in an earlier database,
+104 within Web of Science), 118 without an abstract, 176 not publications (data sets, grants, patents, software;
+decision 2026-12-11), 552 screened. 344 titles came from Crossref (see `data/wos/README.md`). The first launch
+stopped before screening because WS00769 had no title; it got a placeholder title and the run was restarted.
+Prompt hash `fc41d7ee41dd`. No LLM errors, no invalid rule IDs.
+
+| | Count |
+|---|---|
+| Not screened, no abstract | 118 |
+| Not screened, not a publication (87 data sets, 54 grants, 21 patents, 13 software, 1 data study) | 176 |
+| EC9 by document type | 0 (no theses or books left to screen) |
+| Model consensus: include | 64 |
+| Model consensus: exclude | 488 (papers where an excluding model cited: EC1 474, EC7 205, EC5 159, EC6 120, EC2 16, EC8 5, EC9 3) |
+| Model consensus: manual review | 0 |
+| **Final: include / exclude** | **64 / 782** |
+
+- The three models agree on 490 of 552 papers; 62 are split votes.
+- Per model: gpt-oss-120b 59 include, Gemma-4-31B 85, Qwen3.8-27B 52.
+- Included by document type: 48 articles, 7 preprints, 4 proceedings papers, 2 research articles, 2 early-access
+  articles, 1 review. 42 of the 64 are records whose title came from Crossref.
+- WS00769 (no title, French abstract) was excluded (EC6).
