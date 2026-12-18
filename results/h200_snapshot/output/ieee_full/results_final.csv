@@ -1,0 +1,37 @@
+paper_id,title,model_1_decision,model_2_decision,model_3_decision,final_decision
+IE00001,AI Agentic Systems with Microservices Architecture: Bridging Software Engineering Lifecycle Gaps in Large-Scale Applications,include,include,include,include
+IE00002,A detailed survey of Artificial Intelligence and Software Engineering: Emergent Issues,exclude,exclude,exclude,exclude
+IE00003,Organizational Capabilities Model for Generative Artificial Intelligence Adoption in Software Development within Regulated Financial Environments,exclude,exclude,exclude,exclude
+IE00004,Preferences regarding the application of AI in Python programming training,exclude,exclude,exclude,exclude
+IE00005,Reflections on the Reproducibility of Commercial LLM Performance in Empirical Software Engineering Studies,include,exclude,exclude,exclude
+IE00006,Approximating LLM-Based Prompt Quality Evaluation Using Traditional Machine Learning: A Case Study on Code Generation Prompts,exclude,exclude,exclude,exclude
+IE00007,AI-Assisted Software Engineering Education: Student Practices and an Evidence-Informed Instructional Design,exclude,exclude,exclude,exclude
+IE00008,What Future Computer Science Teachers Think About the Use of GenAI in Programming Lessons? A Case Study,exclude,exclude,exclude,exclude
+IE00009,Enabling Cost-Effective UI Automation Testing with Retrieval-Based LLMs: A Case Study in WeChat,exclude,exclude,exclude,exclude
+IE00010,An empirical study of regression test suite reduction using MHBG_TCS tool,exclude,exclude,exclude,exclude
+IE00011,Structured Knowledge for Complex Domains: A Generative AI Pipeline for Software-Defined Vehicle Application Development,exclude,exclude,exclude,exclude
+IE00012,WIP: AI-Supported Learning Environment for Teaching Software Testing,exclude,exclude,exclude,exclude
+IE00013,Examining Software Engineering Practices in the Pre-AI and Post-AI ERA,exclude,exclude,exclude,exclude
+IE00014,"SoK: Generative AI Across the Secure Software Development Lifecycle—Risks, Defenses, and DevSecOps Integration",exclude,exclude,exclude,exclude
+IE00015,Impact of Code-Generating Artificial Intelligence on Learning and Motivation for User Interface Development in Engineering Students,exclude,exclude,exclude,exclude
+IE00016,FORGE: A Synthesised Framework for Agentic AI in Autonomous Software Engineering,exclude,exclude,exclude,exclude
+IE00017,A Survey of NLP-Based Software Defect Prediction Methods,exclude,exclude,exclude,exclude
+IE00018,The Transitional Computer Science Major in the Era of Artificial Intelligence: A Systems View of Required Course Redesign,exclude,exclude,exclude,exclude
+IE00019,Integrating Machine Learning Classifiers for Automated Release Decision in Kubernetes DevSecOps Pipelines,exclude,exclude,exclude,exclude
+IE00020,A Systematic Literature Review on Improving Software Sustainability through Automated Code Refactoring using Artificial Intelligence: A VS Code Plugin Approach,exclude,exclude,exclude,exclude
+IE00021,Use of Artificial Intelligence Tools in Supervised Professional Practice: an Analysis of Information Systems Engineering Students,exclude,exclude,exclude,exclude
+IE00022,Software Requirements Engineering through Machine Learning Techniques: A Literature Review,exclude,exclude,exclude,exclude
+IE00023,An Exploratory Study of Dataset and Model Management in Open Source Machine Learning Applications,include,include,include,include
+IE00024,Software Metrics Artifacts Making Web Quality Measurable,exclude,exclude,exclude,exclude
+IE00025,Meaning Extraction in a Domotic Assistant Agent Interacting by Means of Natural Language,exclude,exclude,exclude,exclude
+IE00026,Reverse engineering provisional DO-178C certification artifacts with large language models,exclude,exclude,exclude,exclude
+IE00027,WIP: Building Better Builders: Embedding AI Ethics Across the Computer Science Curriculum,exclude,exclude,exclude,exclude
+IE00028,Big data: A requirements engineering perspective,exclude,exclude,exclude,exclude
+IE00029,Poster: ACONA: Active Online Model Adaptation for Predicting Continuous Integration Build Failures,exclude,exclude,exclude,exclude
+IE00030,Retrieval-Augmented Test Generation: How Far Are We?,exclude,include,exclude,exclude
+IE00031,"A Comparative Review of Open-Source Libraries for Concept Drift Detection in Data Streams: MOA, River, CapyMOA, and Frouros",include,include,include,include
+IE00032,"Comparative Analysis of Hardware-Software Co-Design and Virtual Validation Methods for Reducing Energy Consumption, Execution Time and Certification Effort in Automotive Systems",exclude,exclude,exclude,exclude
+IE00033,"Virtual Reality for Digital Transformation: Design Frameworks, Emerging Technologies, and Application Trends",exclude,exclude,exclude,exclude
+IE00034,Semiotic Competencies and Epistemic Dispositions for Computing Education,exclude,exclude,exclude,exclude
+IE00035,TestifAI: Tomography-Based Testing for Deep Learning Systems,include,include,include,include
+IE00036,Keynote Speaker,exclude,exclude,exclude,exclude
