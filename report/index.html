@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filter 1 screening report</title>
+<meta name="claude:search" content="A presentation and data explorer for the first screening filter of a systematic literature review run by three local language models over six bibliographic databases. It walks from the pilot agreements and experiments to the full-run results, and lets the reader switch databases on and off to recompute the funnel, duplicates, model votes and the list of papers. Dark slide deck, bar charts and a searchable table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24162b;--bg3:#2f1f38;--ink:#fff;--mute:#cbbfd6;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#45324f;--ok:#9be3b0;--warn:#ffd27a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:300;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(32px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,42px)}h3{font-size:21px;font-weight:500}
+p{margin:0 0 .8em;max-width:70ch}a{color:var(--rose)}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px)}
+nav.top a{flex:none;color:var(--mute);text-decoration:none;padding:10px 14px;border-radius:8px;font-weight:500}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink);background:var(--bg3)}
+.mute{color:var(--mute)}.rose{color:var(--rose)}.small{font-size:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin:18px 0}
+.fig b{display:block;font:300 clamp(34px,4.6vw,56px)/1 "Inter Tight",sans-serif}
+.fig span{color:var(--mute);font-size:14px}
+.fig.hi b{color:var(--rose)}
+/* deck */
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:thin}
+.slide{flex:0 0 100%;scroll-snap-align:start;background:var(--bg2);border-radius:14px;padding:clamp(20px,3.5vw,44px);min-height:520px;display:flex;flex-direction:column}
+.slide .n{color:var(--dusk);font-size:14px;margin-bottom:14px}
+.slide ul{margin:0 0 .8em;padding-left:1.2em;max-width:75ch}.slide li{margin:.25em 0}
+.deckbar{display:flex;align-items:center;gap:10px;margin-top:14px}
+button,select,input{font:inherit;color:var(--ink)}
+button{background:var(--bg3);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+button:hover{border-color:var(--dusk)}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.dots{display:flex;gap:6px;flex-wrap:wrap}.dots button{min-height:12px;width:12px;padding:0;border-radius:50%}
+.dots button[aria-current=true]{background:var(--rose);border-color:var(--rose)}
+/* bars */
+.bars{display:grid;gap:8px;margin:10px 0}
+.bar{display:grid;grid-template-columns:minmax(90px,220px) minmax(0,1fr) auto;gap:10px;align-items:center}
+.bar .t{height:22px;background:var(--bg3);border-radius:4px;overflow:hidden;display:flex}
+.bar .t i{display:block;height:100%}
+.bar .l{font-size:14px;color:var(--mute);overflow-wrap:anywhere}.bar .v{font-variant-numeric:tabular-nums;font-size:14px;white-space:nowrap}
+.c-inc{background:var(--rose)}.c-exc{background:var(--dusk)}.c-man{background:var(--warn)}.c-d{background:#5b4766}.c-x{background:#6f5a7c}.c-n{background:#8a7896}.c-p{background:#a596b0}.c-ec9{background:#b8a6c6}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:14px;color:var(--mute);margin:6px 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.steps div{background:var(--bg3);border-radius:10px;padding:12px}.steps b{display:block;color:var(--rose);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+/* explorer */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--bg3);border:1px solid var(--line);border-radius:999px;padding:0 14px;min-height:44px;cursor:pointer;user-select:none}
+.chip input{width:18px;height:18px;accent-color:var(--rose)}
+.chip:has(input:checked){border-color:var(--rose)}
+.panel{background:var(--bg2);border-radius:14px;padding:clamp(16px,2.5vw,28px);margin:16px 0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mute);font-weight:500}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+tbody tr.row{cursor:pointer}tbody tr.row:hover{background:var(--bg3)}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:13px;white-space:nowrap}
+.tag.i{background:var(--rose);color:#1a0f1f}.tag.e{background:var(--bg3);color:var(--mute)}.tag.m{background:var(--warn);color:#1a0f1f}
+.vote{display:inline-block;width:22px;text-align:center;border-radius:4px;font-size:13px;font-weight:600}
+.vote.i{background:var(--rose);color:#1a0f1f}.vote.e{background:var(--bg3);color:var(--mute)}.vote.m{background:var(--warn);color:#1a0f1f}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.filters label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+input[type=search],select{background:var(--bg3);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 12px;font-size:16px}
+input[type=search]{width:min(100%,360px)}
+.detail{background:var(--bg3);border-radius:10px;padding:14px;margin:6px 0}
+.detail h4{margin:.6em 0 .2em;font-weight:600}
+.note{border-left:3px solid var(--warn);padding:6px 12px;background:var(--bg2);margin:10px 0;color:var(--mute)}
+.pager{display:flex;gap:10px;align-items:center;margin-top:10px}
+.progress{color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.bar{grid-template-columns:minmax(0,1fr) auto}.bar .l{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="top" aria-label="Sections"><div class="wrap">
+<a href="#pitch">Pitch</a><a href="#explorer">Explore the data</a><a href="#duplicates">Duplicates</a><a href="#papers">Papers</a><a href="#pilot">Pilot</a><a href="#report">Report</a><a href="#files">Files</a>
+</div></nav>
+
+<header class="band"><div class="wrap">
+<h1>Filter 1 cut 11,510 exported records to 761 papers for full-text reading</h1>
+<p class="mute">Systematic literature review on software engineering for AI/ML systems. Screening by title, abstract and keywords with three local models (gpt-oss-120b, Gemma-4-31B, Qwen3.8-27B) and a 2-of-3 majority, tuned on a 30-paper pilot that three human reviewers had labelled. Runs finished on 2026-12-11.</p>
+<div class="figs">
+<div class="fig"><b>11,510</b><span>records exported from 6 databases</span></div>
+<div class="fig"><b>4,204</b><span>duplicates removed before screening</span></div>
+<div class="fig"><b>6,939</b><span>papers screened by the three models</span></div>
+<div class="fig hi"><b>761</b><span>included, forwarded to filter 2</span></div>
+<div class="fig"><b>6</b><span>left for manual review</span></div>
+<div class="fig"><b>0.79</b><span>pilot kappa of the final pipeline vs the reviewer consensus</span></div>
+</div>
+</div></header>
+
+<section class="band" id="pitch" style="background:var(--bg2)"><div class="wrap">
+<h2>From the pilot agreements to the full run</h2>
+<p class="mute">Use the arrows, the dots or the left and right arrow keys.</p>
+<div class="deck" id="deck" tabindex="0" aria-label="Slides">
+
+<article class="slide" style="background:var(--bg)"><div class="n">1 / 12 · Where we started</div>
+<h2>The agreements for the kappa pilot</h2>
+<ul>
+<li><b>Goal:</b> automate filter 1 (title, abstract, keywords) so humans only look at uncertain cases, and measure agreement (Cohen's kappa) with human reviewers.</li>
+<li><b>One paper per call.</b> No other paper in the prompt, so nothing drifts between papers. Batches of 10 or 20 are only checkpoints written to disk.</li>
+<li><b>The model never decides.</b> It returns the inclusion and exclusion rule IDs it matched, an "insufficient information" flag and a rationale. Code derives the decision: any exclusion → exclude; invalid IDs or no rule → manual review; inclusion only → include.</li>
+<li><b>Same rules as the humans:</b> IC1–IC4, EC1–EC9 from <code>data/rules.json</code>. EC9 (books and chapters are not valid inputs) was added for the SLR.</li>
+<li><b>Kappa mapping:</b> AI "manual review" counts as Exclude, because the humans only have Include/Exclude.</li>
+<li><b>Pilot:</b> 30 Scopus papers screened independently by three reviewers (6 Include, 24 Exclude in the consensus).</li>
+</ul></article>
+
+<article class="slide"><div class="n">2 / 12 · The human yardstick</div>
+<h2>Humans agree with each other at kappa 0.51 to 0.79</h2>
+<div class="bars" id="s-hum"></div>
+<p>The 2-of-3 reviewer majority is identical to Reviewer 3's labels on all 30 papers, so those labels are the reference. Nine papers have at least one Include vote; three of them (S0678, S0800, S1206) only one, which makes them genuinely borderline.</p>
+<p class="mute small">Source: results/evaluations/2026-12-10_reviewers-and-consensus.md</p></article>
+
+<article class="slide"><div class="n">3 / 12 · Experiment 1, 2026-12-03</div>
+<h2>Prompt definitions doubled kappa with the first model pair</h2>
+<div class="bars" id="s-prompt"></div>
+<p>Qwen2.5-32B + Llama-3.3-70B, any exclusion wins. <b>guidance</b> adds operational definitions (SE-for-AI vs AI-for-SE, strict IC1, EC1 by default); <b>focus</b> asks the model for the paper's primary focus and code maps it to EC7/EC1/EC5. Guidance fixed the whole AI-for-SE group; four boundary false includes stayed in every variant.</p>
+<p class="mute small">30 papers: one paper moves kappa by about 0.05–0.1. Source: 2026-12-03_prompt-variants.md</p></article>
+
+<article class="slide"><div class="n">4 / 12 · Experiment 2, 2026-12-05</div>
+<h2>The model mattered more than the prompt</h2>
+<div class="bars" id="s-model"></div>
+<p>Same prompt (<b>both</b>), one model at a time. Every newer model's errors are a subset of the older pair's. Qwen3.8 thinking mode took about 5× longer for the same score, so it stays off. Qwen2.5 and Llama-3.3 were dropped.</p>
+<p class="mute small">Source: 2026-12-05_model-comparison.md</p></article>
+
+<article class="slide"><div class="n">5 / 12 · Experiment 3, 2026-12-09</div>
+<h2>Nine worked examples did not help reliably</h2>
+<div class="bars" id="s-ex"></div>
+<p>Mean kappa over the four prompts, without and with the reviewer-labelled examples. Gemma improved, gpt-oss and Qwen got more permissive: the example "testing of AI-based software, include when in doubt" pulled verification papers in, which conflicts with the guidance. Examples were not adopted.</p>
+<p class="mute small">24 runs, 30/30 rows each, no LLM errors. Source: 2026-12-09_worked-examples.md</p></article>
+
+<article class="slide"><div class="n">6 / 12 · Experiments 4 and 5, 2026-12-10</div>
+<h2>Scored for recall, the three-model majority is the robust choice</h2>
+<ul>
+<li>Filter 1 follows "include when in doubt": a wrong include costs one extra full-text read; a wrong exclude loses a paper. So <b>Include recall</b> became the main metric, with Exclude recall (workload saved) and papers forwarded beside kappa.</li>
+<li>All 24 runs re-scored against all three reviewers, plus every two-model pair and the three-model majority.</li>
+<li>The best configurations agree with the reviewer consensus at 0.71–0.89, at least as well as the reviewers agree with each other (0.51–0.79).</li>
+<li>No configuration keeps S0112 (a code-smell tool, 2 of 3 human Includes): every run reads it as AI-for-SE (EC7).</li>
+<li>The majority never beat the best single model on the pilot and was never worse than the median one, so it is the safer bet on an unseen corpus.</li>
+<li><b>Scope decisions:</b> surveys are judged by topic, not excluded for being surveys; EC6 (no empirical validation) still applies to them; testing and verification of AI count as SE-for-AI only when presented as an SE method.</li>
+</ul></article>
+
+<article class="slide"><div class="n">7 / 12 · Experiment 6, confirmation</div>
+<h2>Variant B of the scope text reached kappa 0.79 and forwards 6 papers</h2>
+<div class="bars" id="s-conf"></div>
+<p>The final pipeline (three models, majority, prompt <b>focus</b> plus scope clarification, no examples) run end to end on the pilot. Variant A's "if unsure, choose SE-for-AI" made all three models include two surveys every reviewer excluded; B dropped that tie-break. Every paper B forwards was included by at least one reviewer. About 10 minutes on one H200 GPU.</p></article>
+
+<article class="slide"><div class="n">8 / 12 · Full-run protocol, decided 2026-12-10 and 2026-12-11</div>
+<h2>Every database goes through the same seven steps</h2>
+<div class="steps">
+<div><b>Convert</b>Each export to title, abstract, keywords; ID with a database prefix.</div>
+<div><b>Duplicates inside</b>Same DOI, or same title and abstract.</div>
+<div><b>Duplicates across</b>Same DOI, or same title with year ±1, against all earlier databases.</div>
+<div><b>No abstract</b>Excluded before screening, listed and counted.</div>
+<div><b>Not a publication</b>Data sets, software, grants, patents (Web of Science).</div>
+<div><b>Screen</b>Three models, 2-of-3 majority, prompt hash fc41d7ee41dd.</div>
+<div><b>EC9 by type</b>Books, chapters, theses excluded after the vote.</div>
+</div>
+<p>Order: Scopus, ACM, IEEE Xplore, Engineering Village, Web of Science, Springer. Preprints are screened like any paper. Web of Science titles missing in the export were fetched from Crossref by DOI; Springer abstracts from the Springer Nature Meta API.</p></article>
+
+<article class="slide"><div class="n">9 / 12 · Results per database</div>
+<h2>Where the 11,510 records went</h2>
+<div class="legend" id="s-leg"></div>
+<div class="bars" id="s-funnel"><p class="progress">Loading data…</p></div></article>
+
+<article class="slide"><div class="n">10 / 12 · How the models voted</div>
+<h2>The three models agree on most papers; Gemma includes most often</h2>
+<div class="bars" id="s-votes"><p class="progress">Loading data…</p></div>
+<p id="s-agree" class="mute"></p></article>
+
+<article class="slide"><div class="n">11 / 12 · Inclusion rate</div>
+<h2>Springer includes far less than the other databases</h2>
+<div class="bars" id="s-rate"><p class="progress">Loading data…</p></div>
+<p>Springer's Advanced Search cannot restrict to title and abstract, so two title searches were used (software engineering in the title, or AI/ML in the title). The AI/ML search brings many AI application papers that the models exclude under EC1 and EC5. Estimated on the titles of earlier includes, a title-restricted search may miss about half of the eligible Springer studies; many of them reach the corpus through Scopus.</p></article>
+
+<article class="slide" style="background:var(--bg)"><div class="n">12 / 12 · Next</div>
+<h2>Open points to decide with the advisor</h2>
+<ul>
+<li><b>6 papers for manual review:</b> SC01236, EV00275, SP01764, SP02156, SP02701, SP03237.</li>
+<li><b>Borderline EC6 exclusions:</b> papers excluded 2-to-1 only on "no empirical validation", e.g. SC00173 "Engineering Management for AI-Driven Software Quality Assurance" (gpt-oss include, Gemma and Qwen EC6). Review this group by hand?</li>
+<li><b>Springer:</b> confirm whether the AI/ML search had a content-type filter (only the software engineering export has chapters and books); the recall estimate can be recomputed with the exact query.</li>
+<li><b>Validation:</b> the prompts were tuned on the same 30 papers, so pilot scores are optimistic. A held-out labelled sample from the full run would give an honest kappa.</li>
+<li><b>Filter 2:</b> same rules on the full text of the 761 included papers (not built yet).</li>
+</ul></article>
+</div>
+<div class="deckbar"><button id="prev" aria-label="Previous slide">Previous</button><div class="dots" id="dots"></div><button id="next" aria-label="Next slide">Next</button></div>
+</div></section>
+
+<section class="band" id="explorer"><div class="wrap">
+<h2>Explore the full run by database</h2>
+<p class="mute">Turn databases on and off: every number, chart and the paper list below follow the selection.</p>
+<div class="chips" id="dbchips"></div>
+<p class="progress" id="load">Loading 11,510 records…</p>
+<div class="note" id="ordernote" hidden></div>
+<div class="figs" id="kfigs"></div>
+<div class="panel"><h3>Funnel</h3><div class="legend" id="leg"></div><div class="bars" id="funnel"></div>
+<div class="scroll"><table id="ftable"></table></div></div>
+<div class="cols">
+<div class="panel"><h3>Votes per model (screened papers)</h3><div class="bars" id="mvotes"></div><p id="agree" class="mute small"></p></div>
+<div class="panel"><h3>Exclusion rules cited by an excluding model</h3><p class="mute small">Papers excluded by consensus; a paper can cite several rules.</p><div class="bars" id="rules"></div></div>
+<div class="panel"><h3>Included papers by document type</h3><div class="bars" id="itypes"></div></div>
+<div class="panel"><h3>Included papers by year</h3><div class="bars" id="iyears"></div></div>
+</div>
+</div></section>
+
+<section class="band" id="duplicates" style="background:var(--bg2)"><div class="wrap">
+<h2>Duplicates: which database already had the paper</h2>
+<p class="mute">Rows: the database being converted. Columns: where the original was found. The diagonal is duplicates inside the database. Duplicates were checked in run order, so a later database only drops papers already held by an earlier one.</p>
+<div class="scroll"><table id="dupmat"></table></div>
+<h3 style="margin-top:22px">How duplicates were matched</h3>
+<div class="bars" id="dupmatch"></div>
+<h3 style="margin-top:22px">Excluded before screening</h3>
+<div class="scroll"><table id="prescreen"></table></div>
+</div></section>
+
+<section class="band" id="papers"><div class="wrap">
+<h2>Every record, with the three votes</h2>
+<div class="filters">
+<label>Search title, ID or DOI<input type="search" id="q" placeholder="e.g. quality assurance"></label>
+<label>Final decision<select id="fdec"><option value="">Any</option><option value="include">Include</option><option value="exclude">Exclude</option><option value="manual review">Manual review</option></select></label>
+<label>Stage<select id="fst"><option value="">Any</option><option value="S">Screened</option><option value="EC9">EC9 by type</option><option value="SPLIT">Split vote</option><option value="D">Duplicate inside</option><option value="X">Duplicate of earlier</option><option value="N">No abstract</option><option value="P">Not a publication</option></select></label>
+</div>
+<p class="mute small" id="count"></p>
+<div class="scroll"><table class="stack" id="list"><thead><tr><th>ID</th><th>Title</th><th>Year</th><th>Type</th><th>Votes</th><th>Final</th><th>Reason</th></tr></thead><tbody></tbody></table></div>
+<div class="pager"><button id="pp">Previous page</button><span id="pinfo" class="mute"></span><button id="np">Next page</button></div>
+<p class="mute small">Votes: gpt-oss-120b, Gemma-4-31B, Qwen3.8-27B (i include, e exclude, m manual review). Click a screened paper to read its abstract and the three rationales.</p>
+</div></section>
+
+<section class="band" id="pilot" style="background:var(--bg2)"><div class="wrap">
+<h2>The 30 pilot papers: humans against the final pipeline</h2>
+<p class="mute">Final pipeline run of 2026-12-10 (variant B). Reviewer 3's labels equal the reviewers' majority. Highlighted rows: the pipeline and the majority disagree.</p>
+<div class="scroll"><table class="stack" id="ptable"><thead><tr><th>ID</th><th>Title</th><th>R1</th><th>R2</th><th>R3</th><th>gpt-oss</th><th>Gemma</th><th>Qwen</th><th>Final</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section class="band" id="report"><div class="wrap">
+<h2>Report</h2>
+<div class="cols">
+<div>
+<h3>Method</h3>
+<p>Each paper is sent alone to each of three models served locally with vLLM on an H200 GPU, at temperature 0, with the SLR's rules and the paper's title, abstract and keywords. The model returns matched rule IDs and a rationale; code derives include, exclude or manual review and validates every rule ID against <code>data/rules.json</code>. The final decision is the 2-of-3 majority; a paper with no majority goes to manual review.</p>
+<p>Final configuration (decided 2026-12-10): gpt-oss-120b (reasoning medium), Gemma-4-31B-it and Qwen3.8-27B (thinking off), prompt <b>focus</b> with the scope clarification (variant B), no worked examples. The same prompt (hash fc41d7ee41dd) and rules were used for all six databases.</p>
+<h3>Decisions taken during the full run</h3>
+<ul>
+<li>Duplicates are removed before screening, inside each database and against every earlier one (DOI, or title with year ±1), so no paper is screened twice.</li>
+<li>Papers without an abstract are excluded before screening and counted.</li>
+<li>EC9 extends to PhD and master's theses and is applied in code from the export's document type after the vote; the document type is not given to the models.</li>
+<li>Preprints are screened like any other paper (2026-12-11).</li>
+<li>Web of Science records that are not publications (data sets, software, grants, patents) are excluded before screening; 344 missing titles were filled from Crossref by DOI.</li>
+<li>Springer exports have no abstracts; they were fetched from the Springer Nature Meta API (3,922 of 3,984 DOIs). Springer chapters, collections and reference work entries are EC9.</li>
+</ul>
+</div>
+<div>
+<h3>Caveats</h3>
+<ul>
+<li>The pilot has 30 papers and 6 consensus Includes; one paper moves kappa by about 0.05–0.1, and the prompt was designed on these same papers. Pilot scores are optimistic.</li>
+<li>S0112 (two of three human Includes) is missed by every configuration; the models read code-smell tools as AI-for-SE.</li>
+<li>EC6 (no empirical validation) is judged from the abstract only, which is where most split votes fall; filter 2 reads the full text.</li>
+<li>Springer was searched by title only (Springer Link has no title-and-abstract field). The recall estimate (about half of eligible Springer studies missed, a lower bound) used only part of the search terms. Only the software engineering export has chapters and books, which suggests a content-type filter in one search.</li>
+<li>Duplicate matching by title and year can merge different papers with generic titles; 274 Engineering Village proceedings volumes matched Scopus conference-review records, which are not studies.</li>
+<li>The Scopus run started before the no-abstract rule; the one paper without an abstract had its votes ignored.</li>
+</ul>
+<h3>Run facts</h3>
+<ul>
+<li>No LLM errors and no invalid rule IDs in any database.</li>
+<li>Run times on one H200 GPU: Scopus about 5 h 45 min, Engineering Village about 1 h, Web of Science about 1.5 h, ACM 20 min, IEEE 10 min; Springer about 3.5 h split over three GPUs.</li>
+</ul>
+</div></div>
+</div></section>
+
+<section class="band" id="files" style="background:var(--bg2)"><div class="wrap">
+<h2>Where everything is</h2>
+<ul>
+<li>Code and results: <a href="https://github.com/FelpsManzoni/llm-rsl-filter/pull/6">GitHub pull request #6</a>, branch <code>feat/scopus-full-run</code>.</li>
+<li>Per database: <code>data/&lt;db&gt;/</code> (papers, metadata, duplicates, no_abstract) and <code>results/full_run/&lt;db&gt;/</code> (per-model CSVs with rationales, final_screening.csv).</li>
+<li>Pilot experiments: <code>results/evaluations/</code> and <code>results/runs/</code>. Raw H200 outputs and logs: <code>results/h200_snapshot/</code>.</li>
+<li>This page and its data: <code>report/</code> (rebuild the data with <code>python report/build_data.py</code>).</li>
+<li>Shared folder: <a href="https://drive.google.com/drive/folders/1VptjR8H1nqmKIjishs3DIVsuI-8Tf77v">Google Drive results folder</a>.</li>
+</ul>
+</div></section>
+
+<script>
+{
+const DBS=[["scopus","Scopus"],["acm","ACM"],["ieee","IEEE Xplore"],["ev","Engineering Village"],["wos","Web of Science"],["springer","Springer"]];
+const NAME=Object.fromEntries(DBS);
+const PRE={SC:"scopus",AC:"acm",IE:"ieee",EV:"ev",WS:"wos",SP:"springer"};
+const MODELS=["gpt-oss-120b","Gemma-4-31B","Qwen3.8-27B"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>n.toLocaleString("en-US");
+const $=id=>document.getElementById(id);
+const bars=(el,items,max,suffix="")=>{max=max||Math.max(1,...items.map(x=>x[1]));el.innerHTML=items.map(([l,v,cls,txt])=>`<div class="bar"><div class="l">${esc(l)}</div><div class="t"><i class="${cls||"c-exc"}" style="width:${(100*v/max).toFixed(2)}%"></i></div><div class="v">${esc(txt??(typeof v==="number"&&v%1?v.toFixed(2):fmt(v))+suffix)}</div></div>`).join("")};
+const SEG=[["d","Duplicate inside","c-d"],["x","Duplicate of earlier","c-x"],["n","No abstract","c-n"],["p","Not a publication","c-p"],["ec9","EC9 by type","c-ec9"],["exc","Excluded by models","c-exc"],["man","Manual review","c-man"],["inc","Included","c-inc"]];
+const legend=el=>el.innerHTML=SEG.map(s=>`<span><i class="${s[2]}"></i>${s[1]}</span>`).join("");
+const stack=(el,rows)=>{const max=Math.max(...rows.map(r=>r[1].total));el.innerHTML=rows.map(([l,c])=>`<div class="bar"><div class="l">${esc(l)}</div><div class="t" style="width:${(100*c.total/max).toFixed(2)}%">${SEG.map(s=>c[s[0]]?`<i class="${s[2]}" title="${s[1]}: ${fmt(c[s[0]])}" style="width:${(100*c[s[0]]/c.total).toFixed(3)}%"></i>`:"").join("")}</div><div class="v">${fmt(c.inc)} of ${fmt(c.total)}</div></div>`).join("")};
+
+/* static slide charts (numbers from results/evaluations) */
+bars($("s-hum"),[["Reviewer 3 vs Reviewer 2",.79,"c-inc"],["Reviewer 3 vs Reviewer 1",.71,"c-inc"],["Reviewer 1 vs Reviewer 2",.51,"c-exc"]],1);
+bars($("s-prompt"),[["baseline",.267],["focus",.444],["guidance",.561,"c-inc"],["both (guidance + focus)",.561,"c-inc"]],1);
+bars($("s-model"),[["gpt-oss-120b",.792,"c-inc"],["Gemma-4-31B",.706,"c-inc"],["Qwen3.8-27B",.706,"c-inc"],["Qwen3.8-27B thinking",.706],["Llama-3.3-70B FP8",.5],["Qwen2.5-32B",.306]],1);
+bars($("s-ex"),[["gpt-oss without",.687,"c-inc"],["gpt-oss with",.596],["Gemma without",.706,"c-inc"],["Gemma with",.779],["Qwen3.8 without",.728,"c-inc"],["Qwen3.8 with",.649]],1);
+bars($("s-conf"),[["Before clarification · 7 forwarded",.71],["Variant A · 8 forwarded",.63],["Variant B, adopted · 6 forwarded",.79,"c-inc"]],1);
+legend($("s-leg"));legend($("leg"));
+
+/* deck */
+const deck=$("deck"),slides=[...deck.children];
+$("dots").innerHTML=slides.map((_,i)=>`<button aria-label="Slide ${i+1}"></button>`).join("");
+const dots=[...$("dots").children];
+let cur=0;
+const go=i=>{cur=Math.max(0,Math.min(slides.length-1,i));deck.scrollTo({left:slides[cur].offsetLeft-deck.offsetLeft,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})};
+const mark=()=>{const i=Math.round(deck.scrollLeft/(slides[0].offsetWidth+16));cur=i;dots.forEach((d,j)=>d.setAttribute("aria-current",j===i))};
+deck.addEventListener("scroll",()=>requestAnimationFrame(mark));mark();
+dots.forEach((d,i)=>d.addEventListener("click",()=>go(i)));
+$("prev").addEventListener("click",()=>go(cur-1));$("next").addEventListener("click",()=>go(cur+1));
+addEventListener("keydown",e=>{if(e.target.closest("input,select,textarea"))return;const r=$("pitch").getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key==="ArrowRight"){go(cur+1);e.preventDefault()}if(e.key==="ArrowLeft"){go(cur-1);e.preventDefault()}});
+
+/* chips */
+let sel=new Set(DBS.map(d=>d[0]));
+try{const s=JSON.parse(localStorage.getItem("f1-dbs"));if(Array.isArray(s)&&s.length)sel=new Set(s.filter(x=>NAME[x]))}catch(e){}
+$("dbchips").innerHTML=DBS.map(([k,n])=>`<label class="chip"><input type="checkbox" id="db-${k}" value="${k}" ${sel.has(k)?"checked":""}>${n}</label>`).join("")+`<button id="dball">All</button>`;
+
+let R=[],page=0;const PS=50,detailCache={};
+const cat=r=>r[5]==="D"?"d":r[5]==="X"?"x":r[5]==="N"?"n":r[5]==="P"?"p":r[7].startsWith("EC9")?"ec9":r[6]==="include"?"inc":r[6]==="manual review"?"man":"exc";
+const count=rs=>{const c={total:rs.length,d:0,x:0,n:0,p:0,ec9:0,exc:0,man:0,inc:0};rs.forEach(r=>c[cat(r)]++);return c};
+const split=r=>r[5]==="S"&&r[7]==="model consensus"&&new Set([r[8],r[9],r[10]]).size>1;
+
+function slidesFromData(){
+  const rows=DBS.map(([k,n])=>[n,count(R.filter(r=>r[0]===k))]);rows.push(["Total",count(R)]);
+  stack($("s-funnel"),rows);
+  const scr=R.filter(r=>r[5]==="S");
+  bars($("s-votes"),MODELS.map((m,i)=>[m+" include votes",scr.filter(r=>r[8+i]==="i").length,"c-inc"]).concat([["Final includes (majority + EC9)",R.filter(r=>r[6]==="include").length,"c-exc"]]));
+  const cons=scr.filter(r=>r[7]==="model consensus"),sp=cons.filter(split).length;
+  $("s-agree").textContent=`All three models voted the same way on ${fmt(cons.length-sp)} of ${fmt(cons.length)} papers decided by consensus; ${fmt(sp)} were split votes.`;
+  bars($("s-rate"),DBS.map(([k,n])=>{const s=R.filter(r=>r[0]===k&&r[5]==="S"),i=s.filter(r=>r[6]==="include").length;return[n,100*i/s.length,k==="springer"?"c-exc":"c-inc",`${(100*i/s.length).toFixed(1)}% (${fmt(i)} of ${fmt(s.length)})`]}),25);
+}
+
+function render(){
+  try{localStorage.setItem("f1-dbs",JSON.stringify([...sel]))}catch(e){}
+  const rs=R.filter(r=>sel.has(r[0]));
+  const c=count(rs),scr=rs.filter(r=>r[5]==="S");
+  $("kfigs").innerHTML=[["Exported",c.total],["Duplicates",c.d+c.x],["Excluded before screening",c.n+c.p],["Screened",scr.length],["Included",c.inc,"hi"],["Manual review",c.man]].map(([l,v,h])=>`<div class="fig ${h||""}"><b>${fmt(v)}</b><span>${l}</span></div>`).join("");
+  const orphan=rs.filter(r=>r[5]==="X"&&!sel.has(PRE[r[12].slice(0,2)]));
+  $("ordernote").hidden=!orphan.length;
+  $("ordernote").textContent=orphan.length?`${fmt(orphan.length)} of the selected duplicates were dropped because a database you turned off already had them. In a run without that database they would have been screened, so the counts here describe the actual run, not a run of the selection alone.`:"";
+  const rows=DBS.filter(d=>sel.has(d[0])).map(([k,n])=>[n,count(rs.filter(r=>r[0]===k))]);
+  if(rows.length>1)rows.push(["Selection",c]);
+  stack($("funnel"),rows);
+  $("ftable").innerHTML=`<thead><tr><th>Database</th>${["Exported","Dup. inside","Dup. earlier","No abstract","Not publ.","Screened","EC9","Include","Exclude","Manual"].map(h=>`<th class="num">${h}</th>`).join("")}</tr></thead><tbody>`+rows.map(([n,k])=>`<tr><td>${esc(n)}</td>${[k.total,k.d,k.x,k.n,k.p,k.ec9+k.exc+k.man+k.inc,k.ec9,k.inc,k.total-k.d-k.x-k.inc-k.man,k.man].map(v=>`<td class="num">${fmt(v)}</td>`).join("")}</tr>`).join("")+"</tbody>";
+  const mx=Math.max(1,scr.length);
+  $("mvotes").innerHTML="";
+  bars($("mvotes"),MODELS.flatMap((m,i)=>[[m+" include",scr.filter(r=>r[8+i]==="i").length,"c-inc"],[m+" manual",scr.filter(r=>r[8+i]==="m").length,"c-man"]]).filter(x=>x[1]||!x[0].endsWith("manual")),mx);
+  const cons=scr.filter(r=>r[7]==="model consensus"),sp=cons.filter(split).length;
+  $("agree").textContent=cons.length?`Unanimous on ${fmt(cons.length-sp)} of ${fmt(cons.length)} consensus papers (${(100*(cons.length-sp)/cons.length).toFixed(1)}%); ${fmt(sp)} split votes. Bars scale to ${fmt(scr.length)} screened papers.`:"";
+  const rc={};scr.filter(r=>r[7]==="model consensus"&&r[6]==="exclude").forEach(r=>r[11].split(";").filter(Boolean).forEach(x=>rc[x]=(rc[x]||0)+1));
+  bars($("rules"),Object.entries(rc).sort((a,b)=>b[1]-a[1]));
+  const inc=rs.filter(r=>r[6]==="include"),tc={},yc={};
+  inc.forEach(r=>{tc[r[4]||"unknown"]=(tc[r[4]||"unknown"]||0)+1;yc[r[3]||"?"]=(yc[r[3]||"?"]||0)+1});
+  bars($("itypes"),Object.entries(tc).sort((a,b)=>b[1]-a[1]).map(x=>[x[0],x[1],"c-inc"]));
+  bars($("iyears"),Object.entries(yc).sort((a,b)=>a[0]<b[0]?1:-1).map(x=>[x[0],x[1],"c-inc"]));
+  page=0;list();
+}
+
+function dupViews(){
+  const m={};R.filter(r=>r[5]==="D"||r[5]==="X").forEach(r=>{const o=PRE[r[12].slice(0,2)];m[r[0]]??={};m[r[0]][o]=(m[r[0]][o]||0)+1});
+  $("dupmat").innerHTML=`<thead><tr><th>Converted ↓ / found in →</th>${DBS.map(d=>`<th class="num">${d[1]}</th>`).join("")}<th class="num">Total</th></tr></thead><tbody>`+DBS.map(([k,n])=>{const row=m[k]||{};const t=Object.values(row).reduce((a,b)=>a+b,0);return`<tr><td>${n}</td>${DBS.map(d=>`<td class="num"${d[0]===k&&row[d[0]]?' style="color:var(--rose)"':""}>${row[d[0]]?fmt(row[d[0]]):""}</td>`).join("")}<td class="num">${fmt(t)}</td></tr>`}).join("")+"</tbody>";
+  const mo={};R.filter(r=>r[5]==="D"||r[5]==="X").forEach(r=>{const k=r[13]||"other";mo[k]=(mo[k]||0)+1});
+  bars($("dupmatch"),Object.entries(mo).sort((a,b)=>b[1]-a[1]));
+  const pre=R.filter(r=>r[5]==="N"||r[5]==="P"),g={};
+  pre.forEach(r=>{const k=r[0]+"|"+(r[5]==="N"?"No abstract":"Not a publication")+"|"+(r[4]||"unknown");g[k]=(g[k]||0)+1});
+  $("prescreen").innerHTML="<thead><tr><th>Database</th><th>Reason</th><th>Document type</th><th class='num'>Records</th></tr></thead><tbody>"+Object.entries(g).sort().map(([k,v])=>{const[a,b,c]=k.split("|");return`<tr><td>${NAME[a]}</td><td>${b}</td><td>${esc(c)}</td><td class="num">${fmt(v)}</td></tr>`}).join("")+"</tbody>";
+}
+
+let shown=[];
+function filtered(){
+  const q=$("q").value.trim().toLowerCase(),fd=$("fdec").value,fs=$("fst").value;
+  return R.filter(r=>sel.has(r[0])&&(!fd||r[6]===fd)&&(!fs||(fs==="EC9"?r[7].startsWith("EC9"):fs==="SPLIT"?split(r):fs==="S"?r[5]==="S":r[5]===fs))&&(!q||(r[1]+" "+r[2]+" "+r[14]+" "+r[12]).toLowerCase().includes(q)));
+}
+const reasonTxt=r=>r[5]==="D"||r[5]==="X"?`duplicate of ${r[12]} (${r[13]})`:r[7];
+function list(){
+  shown=filtered();const pages=Math.max(1,Math.ceil(shown.length/PS));page=Math.min(page,pages-1);
+  $("count").textContent=`${fmt(shown.length)} records match.`;
+  $("pinfo").textContent=`Page ${page+1} of ${pages}`;
+  $("pp").disabled=page===0;$("np").disabled=page>=pages-1;
+  $("list").tBodies[0].innerHTML=shown.slice(page*PS,page*PS+PS).map((r,i)=>`<tr class="${r[5]==="S"?"row":""}" data-i="${page*PS+i}" ${r[5]==="S"?'tabindex="0"':""}><td>${esc(r[1]||"—")}</td><td>${esc(r[2])}${r[14]?`<br><a href="https://doi.org/${esc(r[14])}" class="small">${esc(r[14])}</a>`:""}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td><td>${r[5]==="S"?[8,9,10].map(j=>`<span class="vote ${r[j]}">${r[j]}</span>`).join(" "):""}</td><td><span class="tag ${r[6][0]}">${esc(r[6])}</span></td><td class="small">${esc(reasonTxt(r))}</td></tr>`).join("");
+}
+async function open(tr){
+  const r=shown[+tr.dataset.i];if(!r||r[5]!=="S")return;
+  const nx=tr.nextElementSibling;if(nx&&nx.classList.contains("dt")){nx.remove();return}
+  const d=document.createElement("tr");d.className="dt";d.innerHTML=`<td colspan="7"><div class="detail progress">Loading ${esc(NAME[r[0]])} details…</div></td>`;tr.after(d);
+  try{
+    detailCache[r[0]]??=fetch(`data/detail_${r[0]}.json`).then(x=>x.json());
+    const x=(await detailCache[r[0]])[r[1]]||["","",["","",""]];
+    d.firstChild.innerHTML=`<div class="detail"><h4>Abstract</h4><p>${esc(x[0])}</p>${x[1]?`<h4>Keywords</h4><p>${esc(x[1])}</p>`:""}${MODELS.map((m,j)=>`<h4>${m}: <span class="vote ${r[8+j]}">${r[8+j]}</span></h4><p class="small">${esc(x[2][j])}</p>`).join("")}${r[11]?`<p class="mute small">Exclusion rules cited by excluding models: ${esc(r[11])}</p>`:""}</div>`;
+  }catch(e){d.firstChild.innerHTML=`<div class="detail">Could not load the details file.</div>`}
+}
+$("list").addEventListener("click",e=>{if(e.target.closest("a"))return;const tr=e.target.closest("tr.row");if(tr)open(tr)});
+$("list").addEventListener("keydown",e=>{const tr=e.target.closest("tr.row");if(tr&&(e.key==="Enter"||e.key===" ")){e.preventDefault();open(tr)}});
+["q","fdec","fst"].forEach(id=>$(id).addEventListener("input",()=>{page=0;list()}));
+$("pp").addEventListener("click",()=>{page--;list()});$("np").addEventListener("click",()=>{page++;list()});
+$("dbchips").addEventListener("change",e=>{if(!e.target.value)return;e.target.checked?sel.add(e.target.value):sel.delete(e.target.value);render()});
+$("dball").addEventListener("click",()=>{sel=new Set(DBS.map(d=>d[0]));DBS.forEach(d=>$("db-"+d[0]).checked=true);render()});
+addEventListener("claude:export",e=>e.detail.setRows("#list",filtered().map(r=>({Database:NAME[r[0]],ID:r[1],Title:r[2],Year:r[3],"Document type":r[4],"gpt-oss-120b":r[8],"Gemma-4-31B":r[9],"Qwen3.8-27B":r[10],Final:r[6],Reason:reasonTxt(r),DOI:r[14]}))));
+
+async function loadJSON(url,onp){
+  const res=await fetch(url);const rd=res.body.getReader();const parts=[];let got=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;onp(got)}
+  return JSON.parse(new TextDecoder().decode(await new Blob(parts).arrayBuffer()));
+}
+(async()=>{
+  try{
+    R=await loadJSON("data/papers.json",g=>$("load").textContent=`Loading 11,510 records… ${(g/1048576).toFixed(1)} MB received`);
+    $("load").hidden=true;slidesFromData();dupViews();render();
+  }catch(e){$("load").textContent="Could not load data/papers.json."}
+  try{
+    const P=await fetch("data/pilot.json").then(x=>x.json());
+    const H={I:"i",E:"e"};
+    $("ptable").tBodies[0].innerHTML=P.map(p=>{const bad=H[p[4]]!==p[8];return`<tr${bad?' style="background:var(--bg3)"':""}><td>${esc(p[0])}</td><td>${esc(p[1])}</td>${[2,3,4].map(j=>`<td><span class="vote ${H[p[j]]}">${H[p[j]]}</span></td>`).join("")}${[5,6,7,8].map(j=>`<td><span class="vote ${p[j]}">${p[j]}</span></td>`).join("")}</tr>`}).join("");
+  }catch(e){}
+})();
+}
+</script>
+</body>
+</html>
