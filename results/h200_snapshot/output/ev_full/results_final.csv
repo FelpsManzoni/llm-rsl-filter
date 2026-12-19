@@ -1,0 +1,339 @@
+paper_id,title,model_1_decision,model_2_decision,model_3_decision,final_decision
+EV00001,An intelligent mobile application testing experience report,include,include,include,include
+EV00002,Driverless Vehicles: A case study in applied artificial intelligence,include,include,include,include
+EV00003,Bridging the Gap: Physical PCI Device Integration Into SystemC-TLM Virtual Platforms,include,include,exclude,include
+EV00004,Artificial Intelligence System Codesign with Native American Communities for Tribal Emergency Management,exclude,exclude,exclude,exclude
+EV00005,"Operationalizing AI: Empirical Evidence on MLOps Practices, User Satisfaction, and Organizational Context",include,include,include,include
+EV00006,Towards Reliable Vector Database Management Systems: A Software Testing Roadmap for 2030,include,include,include,include
+EV00007,SelfHeal: Empirical Fix Pattern Analysis and Bug Repair in LLM Agents,include,exclude,include,include
+EV00008,"Proceedings - 2019 10th International Workshop on Empirical Software Engineering in Practice, IWESEP 2019",exclude,exclude,exclude,exclude
+EV00009,"Proceedings - 2019 IEEE/ACM Symposium on Software Engineering in Africa, SEiA 2019",exclude,exclude,exclude,exclude
+EV00010,"18th IFIP WG 9.2, 9.6/11.7, 11.6/SIG 9.2.2 International Summer School on Privacy and Identity Management, Privacy and Identity 2023",exclude,exclude,exclude,exclude
+EV00011,Implementing ethics in AI: An industrial multiple case study,include,include,include,include
+EV00012,"Enhancing Sentiment Analysis with Collaborative AI: Architecture, Predictions, and Deployment Strategies",include,include,include,include
+EV00013,"20th International Conference on Software Technologies, ICSOFT 2025",exclude,exclude,exclude,exclude
+EV00014,Automated File-Level Logging Generation for Machine Learning Applications using LLMs: A Case Study using GPT-4o Mini,exclude,exclude,exclude,exclude
+EV00015,Implementing AI Ethics in Practice: An Empirical Evaluation of the RESOLVEDD Strategy1,include,include,include,include
+EV00016,Machine learning software engineering in practice: An industrial case study,include,include,include,include
+EV00017,From Design to Development: Engineering a Multi-LLM Agentic AI System,include,include,include,include
+EV00018,A simplified machine learning product carbon footprint evaluation tool,exclude,include,include,include
+EV00019,An Adaptation of the Spiral Model for the Integration of Hypothesis- and Data-Driven Workflows,include,include,include,include
+EV00020,Quantum Software Engineering in Practice: FPGA and AI Integration for Quantum Certification,exclude,exclude,exclude,exclude
+EV00021,"Stop, Collaborate, and.. . Lessons Learned from Collaborative Human-AI System Development",include,include,include,include
+EV00022,GenAI-Assisted Knowledge Generation: A Case Study on Human-Machine Collaboration Through the SECI Model,exclude,exclude,exclude,exclude
+EV00023,Artificial intelligence aided course scheduling system,include,include,exclude,include
+EV00024,Understanding the Complexity and Its Impact on Testing in ML-Enabled Systems,include,include,include,include
+EV00025,"Yet Another MBSE Methodology (YAMM): A Devops and Empirically-Based Unified-Modeling, Design, Analysis, and Optimization Methodology for Software-Centric Data Systems",include,include,include,include
+EV00026,Can Chatgpt Advance Software Testing Intelligence? A Case Study on Metamorphic Testing,exclude,exclude,exclude,exclude
+EV00027,Code Generation for Machine Learning using Model-Driven Engineering and SysML,include,include,include,include
+EV00028,Can ChatGPT advance software testing intelligence? An experience report on metamorphic testing,exclude,exclude,exclude,exclude
+EV00029,"Towards Safe, Explainable, and Regulated Autonomous Driving",include,include,include,include
+EV00030,Interpretable machine learning for predicting the heat transfer coefficient in micro-channel flow boiling,exclude,exclude,exclude,exclude
+EV00031,Models in the Cloud: Exploring Next Generation Environmental Software Systems,exclude,exclude,exclude,exclude
+EV00032,Synergy in Silicon: The Evolution and Potential of Academia-Industry Collaboration in AI and Software Engineering,exclude,exclude,exclude,exclude
+EV00033,Exploring the Challenges of Implementing a Secure and Agile Software Development Process in a European Automotive Industry,exclude,exclude,exclude,exclude
+EV00034,"Scalable Software Testing in Fast Virtual Platforms: Leveraging SystemC, QEMU and Containerization",exclude,include,exclude,exclude
+EV00035,AI-Tutoring in Software Engineering Education,exclude,exclude,exclude,exclude
+EV00036,"12th International Scientific and Practical Conference on Environment. Technology. Resources, 2019",exclude,exclude,exclude,exclude
+EV00037,RegOps as an Agile Response to Regulatory Pressure,exclude,include,exclude,exclude
+EV00038,ChatCollab: Exploring Collaboration Between Humans and AI Agents in Software Teams,include,exclude,exclude,exclude
+EV00039,Public-private funding models in open source software development: A case study on scikit-learn,include,exclude,exclude,exclude
+EV00040,Deep state inference: Toward behavioral model inference of black-box software systems,exclude,exclude,exclude,exclude
+EV00041,Privacy-Aware Smart Home Interface Framework,exclude,exclude,exclude,exclude
+EV00042,Identifying and managing technical debt in database normalization using machine learning and trade-off analysis,exclude,exclude,exclude,exclude
+EV00043,Open-Source Tools for the Fabrication and Characterization of Organic Electronics,exclude,exclude,exclude,exclude
+EV00044,Metamorphic Testing and Exploration for Machine Learning Credit Score Models,include,include,include,include
+EV00045,A Framework for the Adoption of Agile Software Development Methodologies in Botswana,exclude,exclude,exclude,exclude
+EV00046,Machine learning techniques for software analysis of unlabelled program modules,exclude,exclude,exclude,exclude
+EV00047,Machine learning agents to support efficent production management: Application to the Goliat’s asset,exclude,exclude,exclude,exclude
+EV00048,Neural Change Prediction: Relating Software Changes to Their Effects and Vice Versa,exclude,exclude,exclude,exclude
+EV00049,+TrajVis: a visual clinical decision support system to translate artificial intelligence trajectory models in the precision management of chronic kidney disease,include,include,include,include
+EV00050,CTML: A Comprehensive Framework for Continuous Testing in Machine Learning Operations,include,include,include,include
+EV00051,Real-Time Computational Feedback Systems for Enriched Music Pedagogy,exclude,exclude,exclude,exclude
+EV00052,A model-driven approach to machine learning and software modeling for the IoT,include,include,include,include
+EV00053,Data Quality Antipatterns for Software Analytics,include,exclude,exclude,exclude
+EV00054,"Machine-Learning-Enabled Multiscale Modeling for Catalysis and Engineering: From Data, Algorithms to Software Applications",exclude,exclude,exclude,exclude
+EV00055,CREEPING BODIES: Digital Mediation and Embodied Experience — A Series of Three Case Studies,exclude,exclude,exclude,exclude
+EV00056,Test Case Generation from State Machine with OCL Constraints Using Search-Based Techniques,exclude,exclude,exclude,exclude
+EV00057,Proposal of an electronic health record integrated to an artificial intelligence system for early detection of sepsis,exclude,exclude,exclude,exclude
+EV00058,Accelerating DevSafeOps for Autonomous Driving via Generative-AI and Synthetic Data,include,exclude,include,include
+EV00059,Strain-Resolved Metagenomic Analysis of the Premature Infant Microbiome and Other Natural Microbial Communities,exclude,exclude,exclude,exclude
+EV00060,Mind the Metrics: Patterns for Telemetry-Aware In-IDE AI Application Development using Model Context Protocol (MCP),exclude,exclude,exclude,exclude
+EV00061,Autoregressive and Machine Learning Driven Production Forecasting - Midland Basin Case Study,exclude,exclude,exclude,exclude
+EV00062,Mind the Metrics: Patterns for Telemetry-Aware In-IDE AI Application Development using Model Context Protocol (MCP),exclude,exclude,exclude,exclude
+EV00063,Artificial Intelligence Solutions in the Support of Decision Making Processes of Software Houses. Case Study Analysis,exclude,exclude,exclude,exclude
+EV00064,Software engineering for fairness: A case study with hyperparameter optimization,include,include,include,include
+EV00065,Independent ethical assessment of text classification models: A hate speech detection case study,include,include,include,include
+EV00066,Closed-Loop Autonomous Software Development via Jira-Integrated Backlog Orchestration: A Case Study in Deterministic Control and Safety-Constrained Automation,exclude,exclude,exclude,exclude
+EV00067,Automated categorization of pre-trained models for software engineering: A case study with a Hugging Face dataset,include,exclude,exclude,exclude
+EV00068,A case study on the transformative potential of AI in software engineering on LeetCode and ChatGPT,exclude,exclude,exclude,exclude
+EV00069,Holistic Cyber Threat Modeling for Machine Learning-Based Systems: A Case Study in Healthcare,include,include,include,include
+EV00070,Artificial Intelligence as a Catalyst for Innovation in Software Engineering,exclude,exclude,exclude,exclude
+EV00071,A Survey on Artificial Intelligence for Source Code: A Dialogue Systems Perspective,exclude,exclude,exclude,exclude
+EV00072,AI-Conducted Interviews in Empirical Software Engineering: An Experience Report,exclude,exclude,exclude,exclude
+EV00073,AI-Augmented Research Software Engineering: A Structured Experience Report from the Development of a Python Package,exclude,exclude,exclude,exclude
+EV00074,AI in Software Engineering: A Survey on Project Management Applications,exclude,exclude,exclude,exclude
+EV00075,Machine learning for software engineering: A systematic mapping,exclude,exclude,exclude,exclude
+EV00076,Machine Learning and the Science of Software Engineering,exclude,exclude,exclude,exclude
+EV00077,AI-Enhanced Mutation Testing in Software Engineering,exclude,exclude,exclude,exclude
+EV00078,Automated data validation: an industrial experience report,include,include,exclude,include
+EV00079,Developers’ Perceptions on the Impact of ChatGPT in Software Development: A Survey,exclude,exclude,exclude,exclude
+EV00080,How Generative Artificial Intelligence Tools Can Improve the Quality of Software Produced by Software Development Teams,exclude,exclude,exclude,exclude
+EV00081,The State of Generative AI in Software Development: Insights from Literature and a Developer Survey,exclude,exclude,exclude,exclude
+EV00082,Design and research of virtual reality course management system based on artificial intelligence,exclude,exclude,exclude,exclude
+EV00083,Action Research Study on Soldier Led Software Development to Reduce Security Vulnerabilities,exclude,exclude,exclude,exclude
+EV00084,The application of artificial intelligence in software engineering: A review challenging conventional wisdom,exclude,exclude,exclude,exclude
+EV00085,Deep Learning in Software Engineering,exclude,exclude,exclude,exclude
+EV00086,Artificial Intelligence Techniques for Security Vulnerability Prevention,exclude,exclude,exclude,exclude
+EV00087,"Generative AI in Software Testing: Practitioners’ Perspectives on the Benefits, Challenges, Opportunities, and Risks",exclude,exclude,exclude,exclude
+EV00088,Machine Learning Application Development: Practitioners' Insights,include,include,include,include
+EV00089,Bringing Order Amidst Chaos: On the Role of Artificial Intelligence in Secure Software Engineering,exclude,exclude,exclude,exclude
+EV00090,Expectations vs Reality - A Secondary Study on AI Adoption in Software Testing,exclude,exclude,exclude,exclude
+EV00091,From data to experience: Framework for managing artificial intelligence system development projects,include,include,include,include
+EV00092,MACHINE LEARNING OPERATIONS: A SURVEY ON MLOPS TOOL SUPPORT,include,include,include,include
+EV00093,Developing LLM-based Multi-Agent Systems in Software Engineering: A Mixed-Method Experience Report,include,include,include,include
+EV00094,Agentic Artificial Intelligence Simulators for Leadership and Ethical Decision-Making Development: Evidence from a Field Experiment in Agile Software Engineering Teams,exclude,exclude,exclude,exclude
+EV00095,Teaching Machine Learning to Software Engineers,exclude,include,exclude,exclude
+EV00096,"Proceedings - 2019 IEEE/ACM Joint 7th International Workshop on Conducting Empirical Studies in Industry and 6th International Workshop on Software Engineering Research and Industrial Practice, CESSER-IP 2019",exclude,exclude,exclude,exclude
+EV00097,Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey,exclude,exclude,exclude,exclude
+EV00098,Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey,exclude,exclude,exclude,exclude
+EV00099,"A Survey on Adversarial Machine Learning for Code Data: Realistic Threats, Countermeasures, and Interpretations",exclude,exclude,exclude,exclude
+EV00100,"Evaluating Agentic Artificial Intelligence: A Comprehensive Survey of Metrics, Benchmarks, and Methodologies",exclude,exclude,exclude,exclude
+EV00101,Empirical Insights from AI-Powered Software Engineering in Practice,exclude,exclude,exclude,exclude
+EV00102,A survey of machine learning for big code and naturalness,exclude,exclude,exclude,exclude
+EV00103,Toward Accurate and Practical AI Assistants in Software Development,include,exclude,exclude,exclude
+EV00104,Artificial Intelligence in Medicine: Measuring Respondents’ Trust in Artificial Intelligence for Better Patient Care,exclude,exclude,exclude,exclude
+EV00105,"From Coding to Curation: Reconfiguring Software Engineering Roles amid Generative AI, Low-Code/No-Code Platforms, and AIOps",exclude,exclude,exclude,exclude
+EV00106,An Empirical Study of Generative AI Adoption in Software Engineering,exclude,exclude,exclude,exclude
+EV00107,Software engineers vs. machine learning algorithms: An empirical study assessing performance and reuse tasks,exclude,exclude,exclude,exclude
+EV00108,"ESBMC: A SURVEY OF ITS EVOLUTION, INTEGRATION, AND FUTURE DIRECTIONS IN FORMAL SOFTWARE VERIFICATION",exclude,exclude,exclude,exclude
+EV00109,HAAS: A Policy-Aware Framework for Adaptive Task Allocation Between Humans and Artificial Intelligence Systems,include,include,exclude,include
+EV00110,Lessons Learned from the Use of Generative AI in Engineering and Quality Assurance of a WEB System for Healthcare,exclude,exclude,exclude,exclude
+EV00111,An experience report on machine learning reproducibility: Guidance for practitioners and tensorflow model garden contributors,include,include,include,include
+EV00112,Web Based User Interface Testing and Test Automation: Exploring the Current Market Challenges,exclude,exclude,exclude,exclude
+EV00113,A Survey on Machine Learning Techniques for Source Code Analysis,exclude,exclude,exclude,exclude
+EV00114,Towards a robust and trustworthy machine learning system development,include,exclude,exclude,exclude
+EV00115,Machine learning techniques for software quality assurance: A survey,exclude,exclude,exclude,exclude
+EV00116,Human-Centered AI Transformation: Exploring Behavioral Dynamics in Software Engineering,exclude,include,exclude,exclude
+EV00117,Leveraging Large Language Models for Assessments Grading and Personalised Feedback Generation: A Case of Software Engineering,exclude,exclude,exclude,exclude
+EV00118,Enhancing Architecture Frameworks by Including Modern Stakeholders and their Views/Viewpoints,include,include,include,include
+EV00119,Analysis of Comments Given in Documents Inspection in Software Development PBL and Investigation of the Impact on Students,exclude,exclude,exclude,exclude
+EV00120,A First Look at Fairness of Machine Learning Based Code Reviewer Recommendation,exclude,exclude,exclude,exclude
+EV00121,Security of Language Models for Code: A Systematic Literature Review,exclude,exclude,exclude,exclude
+EV00122,Study of software developers' experience using the Github Copilot Tool in the software development process,exclude,exclude,exclude,exclude
+EV00123,A review on oracle issues in machine learning,exclude,exclude,include,exclude
+EV00124,Requirements for Active Assistance of Natural Questions in Software Architecture,exclude,exclude,exclude,exclude
+EV00125,Empirical Studies on Automated Software Testing Practices,exclude,exclude,exclude,exclude
+EV00126,Some things never change: how far generative AI can really change software engineering practice,exclude,exclude,exclude,exclude
+EV00127,COMPARING SOFTWARE DEVELOPERS WITH CHATGPT: AN EMPIRICAL INVESTIGATION,exclude,exclude,exclude,exclude
+EV00128,Analyzing offline social engagements: An empirical study of meetup events related to Software development,exclude,exclude,exclude,exclude
+EV00129,AI-powered software testing tools: A systematic review and empirical assessment of their features and limitations,exclude,exclude,exclude,exclude
+EV00130,"Exploring the Impact of Generative Artificial Intelligence on Software Development in the IT Sector: Preliminary Findings on Productivity, Efficiency and Job Security",exclude,exclude,exclude,exclude
+EV00131,Reusability in MLOps: Leveraging Ports and Adapters to Build a Microservices Architecture for the Maritime Domain,include,include,include,include
+EV00132,The SPACE of AI: Real-World Lessons on AI’s Impact on Developers,exclude,exclude,exclude,exclude
+EV00133,"Security for Machine Learning-based Software Systems: a survey of threats, practices and challenges",exclude,exclude,exclude,exclude
+EV00134,"Investigating and Enhancing Online Software Development Resources: Automated Responses, Semantic Search, and Tagging in Video Tutorials",exclude,exclude,exclude,exclude
+EV00135,Using Visual Analytics to Support Artificial Intelligence Development,include,exclude,exclude,exclude
+EV00136,A SURVEY ON GPT-3,exclude,exclude,exclude,exclude
+EV00137,"Code and Architectural Debt in Artificial Intelligence-Enabled Systems: On the Prevalence, Severity, Impact, and Management Strategies",include,include,include,include
+EV00138,The Machine Learning Canvas: Empirical Findings on Why Strategy Matters More Than AI Code Generation,include,include,include,include
+EV00139,Practitioner Insights on Fairness Requirements in the AI Development Life Cycle: An Interview Study,include,include,include,include
+EV00140,Generative AI in Evidence-Based Software Engineering: A White Paper,exclude,exclude,exclude,exclude
+EV00141,AI Advocate: Educational Path to Transform Squads to the Future,exclude,exclude,exclude,exclude
+EV00142,More Rigorous Software Engineering Would Improve Reproducibility in Machine Learning Research,include,include,include,include
+EV00143,THE IMPACT OF ARTIFICIAL INTELLIGENCE ON ENTERPRISE SOFTWARE USER ROLES,exclude,exclude,exclude,exclude
+EV00144,A Preliminary Study on the Impact of AI in the Creativity and Collaboration in Software Teams,exclude,exclude,exclude,exclude
+EV00145,Impact of Artificial Intelligence on Universities in the Asia-Pacific Region,exclude,exclude,exclude,exclude
+EV00146,CodeLabeller: A Web-based Code Annotation Tool for Java Design Patterns and Summaries,include,include,exclude,include
+EV00147,From Metrics to Meaning: Advancing Evaluation Frameworks for Robust and Human-Centric AI,include,include,include,include
+EV00148,Empirical Characterization of Logging Smells in Machine Learning Code,include,include,include,include
+EV00149,Perceptions and Challenges of AI-Driven Code Reviews: A Qualitative Exploration of Developer Experiences,exclude,exclude,exclude,exclude
+EV00150,Knowledge Augmented Complex Problem Solving with Large Language Models: A Survey,exclude,exclude,exclude,exclude
+EV00151,Empirical study on the software engineering practices in open source ML package repositories,include,include,include,include
+EV00152,Large Language Models for Software Engineering: A Reproducibility Crisis,exclude,exclude,exclude,exclude
+EV00153,On the Relation between Code Quality and Machine Learning Performance: A Large-scale Empirical Study,include,include,include,include
+EV00154,Do Not Take It for Granted: Comparing Open-Source Libraries for Software Development Effort Estimation,exclude,exclude,exclude,exclude
+EV00155,Risk Model of Machine Learning Based Software Project Development - a Multinational Empirical Study Using Modified Delphi-Ahp Method,include,include,include,include
+EV00156,Generative AI as a Cognitive Abstraction in Software Engineering: Evidence from Academic and Industrial Practice,exclude,exclude,exclude,exclude
+EV00157,"Comparative Analysis of AI-Driven Security Approaches in DevSecOps: Challenges, Solutions, and Future Directions",exclude,exclude,exclude,exclude
+EV00158,Debugging Learning Algorithms Understanding and Correcting Machine Learning Models =,include,include,include,include
+EV00159,Evidence-Driven Decision Support for AI Model Selection in Research Software Engineering,include,include,include,include
+EV00160,Empirical study: Detecting Code Smells with machine learning,exclude,exclude,exclude,exclude
+EV00161,An Empirical Study on Self-correcting Large Language Models for Data Science Code Generation,include,exclude,exclude,exclude
+EV00162,Empirical Studies on Code Refactoring Practices in Software Development Process,exclude,exclude,exclude,exclude
+EV00163,Evidence-Driven Decision Support for AI Model Selection in Research Software Engineering,include,include,include,include
+EV00164,Integrating AI into Requirements Quality Learning in Software Engineering Education: A TPACK-Guided Empirical Study,exclude,exclude,exclude,exclude
+EV00165,"Exploring the Problems, their Causes and Solutions of AI Pair Programming: A Study on GitHub and Stack Overflow",exclude,exclude,exclude,exclude
+EV00166,Seven Principles for Rapid-Response Data Science: Lessons Learned from Covid-19 Forecasting,include,include,include,include
+EV00167,(R)evolution of Programming: Vibe Coding as a Post-Coding Paradigm,exclude,exclude,exclude,exclude
+EV00168,Implementing Large Language Model and Retrieval Augmented Generation Based Solutions: Developers’ Perception of Best Practices,include,include,include,include
+EV00169,"Agentic AI for Code Quality: A Four-Agent Machine Learning System for Repository Refactoring, Public RAG, Groq Reasoning, and Reinforcement Learning",exclude,exclude,exclude,exclude
+EV00170,A Simpler and More Efficient Approach Towards Search in Software Analytics,exclude,exclude,exclude,exclude
+EV00171,Project Archetypes: A Blessing and a Curse for AI Development,include,include,include,include
+EV00172,Learning software configuration spaces: A systematic literature review,exclude,exclude,exclude,exclude
+EV00173,From Challenge to Change: Design Principles for AI Transformations,include,include,exclude,include
+EV00174,Software issues report for bug fixing process: An empirical study of machine-learning libraries,include,include,include,include
+EV00175,Beyond Models: Reflections on Engineering AI-enabled Systems in a Project-Based Course,include,include,include,include
+EV00176,Data-Centric AI for Software Performance Engineering - Predicting Workload Dependent and Independent Performance of Software Systems Using Machine Learning Based Approaches,exclude,exclude,exclude,exclude
+EV00177,A Causal-Comparative Study of Security Vulnerabilities in AI-Generated Versus Human-Generated Source Code From GitHub,exclude,exclude,exclude,exclude
+EV00178,Single-pulse classifier for the LOFAR Tied-Array All-sky Survey,exclude,exclude,exclude,exclude
+EV00179,Strategic Motivators for Ethical AI System Development: An Empirical and Holistic Model,exclude,include,include,include
+EV00180,"Run, forest, run? On randomization and reproducibility in predictive software engineering",include,exclude,exclude,exclude
+EV00181,Single-pulse classifier for the LOFAR tied-array all-sky survey,exclude,exclude,exclude,exclude
+EV00182,Comparative Analysis of Test Coverage Metrics in Agile vs. Traditional Software Development,exclude,exclude,exclude,exclude
+EV00183,Influence of IT Developers' Skills and AI Interest on Organizations' Adoption of AI in Business Processes: A Quantitative Analysis,exclude,exclude,exclude,exclude
+EV00184,Classifying Financial Software Development Documentation in Knowledge Discovery Systems,exclude,include,exclude,exclude
+EV00185,From Adoption to Deployment: A Qualitative Study on AI Integration in Software Development Practice,include,include,include,include
+EV00186,Multimodal AI Code Assistants for the Next Generation of Software Development,include,exclude,exclude,exclude
+EV00187,Data Collection and Quality Challenges in Deep Learning: A Data-Centric AI Perspective,exclude,exclude,include,exclude
+EV00188,A LITERATURE REVIEW OF RECENT ADVANCES IN SOFTWARE DESIGN AND ARCHITECTURE,exclude,exclude,exclude,exclude
+EV00189,The Impact of LLMs Usage on Learning Outcomes for Software Development Students: A Focus on Prompt Engineering,exclude,exclude,exclude,exclude
+EV00190,"CARRS: A Constraint-Aware, Real-Time Routing System for Emergency Vehicles in Urban Environments",exclude,include,include,include
+EV00191,An Empirical Study on Multi-source Cross-Project Defect Prediction Using Machine Learning,exclude,exclude,exclude,exclude
+EV00192,Software Engineering for Responsible AI: An Empirical Study and Operationalised Patterns,include,include,include,include
+EV00193,Quantum Reinforcement Learning: Recent Advances and Future Directions,exclude,exclude,exclude,exclude
+EV00194,Programming skills in the industry 4.0: are chemical engineering students able to face new problems?,exclude,exclude,exclude,exclude
+EV00195,Survey On Systemic Security Risks in Vibe Coding and Autonomous Development Workflows,exclude,exclude,exclude,exclude
+EV00196,Cybersecurity and data privacy considerations for digital energy platforms,exclude,exclude,exclude,exclude
+EV00197,"Automated Self-Admitted Technical Debt Tracking, Classification, and Repayment for Sustainable Software Development",exclude,exclude,exclude,exclude
+EV00198,MentalGame: Predicting Personality-Job Fitness for Software Developers Using Multi-Genre Games and Machine Learning Approaches,exclude,exclude,exclude,exclude
+EV00199,Software Metrics and Machine Learning for Software Security,exclude,exclude,exclude,exclude
+EV00200,"The stack overflow recommendations dataset (SORD) – A large-scale curated dataset of recommendations related stack overflow questions, answers and comments",exclude,exclude,exclude,exclude
+EV00201,Integrating History and Software Engineering: A STEM-Based Approach to Teaching,exclude,exclude,exclude,exclude
+EV00202,RESHAPING THE SDLC FOR DATA- AND AI-CENTRIC SYSTEMS,exclude,exclude,exclude,exclude
+EV00203,Certifiably Trustworthy Deep Learning Systems at Scale,exclude,exclude,exclude,exclude
+EV00204,"Formal methods and software engineering for DL Security, safety and productivity for DL systems development",exclude,exclude,exclude,exclude
+EV00205,Creating an App Outline and Co-Design Guidelines for Artificially Intelligent Driven Software to Support CBTp Practitioners Working With Clients Experiencing First Episode Psychosis,include,include,exclude,include
+EV00206,Sustainability of Open-Source Machine Learning Robustness Assessment Tools: A Repository Mining Study,include,include,include,include
+EV00207,Leveraging Text Generation for Enhanced User Story Quality,exclude,exclude,exclude,exclude
+EV00208,Improvement in Software Maintainability Prediction Using Data Balancing and Machine Learning,exclude,exclude,exclude,exclude
+EV00209,Automatically classifying source code using tree-based approaches,exclude,exclude,exclude,exclude
+EV00210,Aware but Unprepared: Measuring the Security Awareness–Behavior Gap in Student Use of LLM-Generated Code with Bifröst,exclude,exclude,exclude,exclude
+EV00211,Perspective on AI and quantum open-source software,include,include,exclude,include
+EV00212,Offshore software maintenance outsourcing predicting clients proposal using supervised learning,exclude,exclude,exclude,exclude
+EV00213,AI Skills Improve Job Prospects: Causal Evidence from a Hiring Experiment,exclude,exclude,exclude,exclude
+EV00214,Software Fairness: An Analysis and Survey,include,include,include,include
+EV00215,AIGCodeSet: A New Annotated Dataset for AI Generated Code Detection,include,exclude,exclude,exclude
+EV00216,Chapter 11: Legal Requirements Analysis: A Regulatory Compliance Perspective,exclude,exclude,exclude,exclude
+EV00217,AI EDUCATION IN A MIRROR: CHALLENGES FACED BY ACADEMIC AND INDUSTRY EXPERTS,exclude,exclude,exclude,exclude
+EV00218,Challenges and Barriers of Using Low Code Software for Machine Learning,include,include,include,include
+EV00219,An Empirical Study of Deep Learning Sentiment Detection Tools for Software Engineering in Cross-Platform Settings,exclude,exclude,exclude,exclude
+EV00220,Does In-IDE Calibration of Large Language Models work at Scale?,include,exclude,exclude,exclude
+EV00221,Machine Learning Validation Pipelines: From Tabular Benchmarking to Conformal Calibration and Execution-Grounded Agentic Testing,include,include,include,include
+EV00222,Datasheets for Earth Science Datasets,exclude,include,exclude,exclude
+EV00223,"17th International Conference on Software Technologies, ICSOFT 2022",exclude,exclude,exclude,exclude
+EV00224,On Supporting Android Software Developers and Testers,exclude,exclude,exclude,exclude
+EV00225,"Hazards in Deep Learning Testing: Prevalence, Impact and Recommendations",include,include,include,include
+EV00226,Large Language Models for Cyber Security: A Systematic Literature Review,exclude,exclude,exclude,exclude
+EV00227,Learn to Code Sustainably: An Empirical Study on LLM-based Green Code Generation,exclude,exclude,exclude,exclude
+EV00228,Psychological Aspects of Pair Programming A Mixed-methods Experimental Study,exclude,exclude,exclude,exclude
+EV00229,Bridging Behavioral Biometrics and Source Code Stylometry: A Survey of Programmer Attribution,exclude,exclude,exclude,exclude
+EV00230,The State of Practice for Security Unit Testing: Towards Data Driven Strategies to Shift Security into Developer's Automated Testing Workflows,exclude,exclude,exclude,exclude
+EV00231,Achieving Molecular Modeling Precision and Autonomy With Machine Learning,exclude,include,exclude,exclude
+EV00232,"Classification, Challenges, and Automated Approaches to Handle Non-Functional Requirements in ML-Enabled Systems: A Systematic Literature Review",exclude,include,include,include
+EV00233,Non-Functional Requirements for Machine Learning Systems,include,include,include,include
+EV00234,Run-Time Analysis and Security of Multi-Language Systems,exclude,include,exclude,exclude
+EV00235,Automating UML Models Refactoring using Search-Based Algorithms,exclude,exclude,exclude,exclude
+EV00236,The impact of healthcare 4.0 technologies on healthcare supply chain performance: Extending the organizational information processing theory,exclude,exclude,exclude,exclude
+EV00237,Harnessing Pre-trained Generalist Agents for Software Engineering Tasks,exclude,exclude,exclude,exclude
+EV00238,"From Data to Disparity: The Role of Biased AI in Shaping Predictive Policing Outcomes, a Qualitative Study",exclude,exclude,exclude,exclude
+EV00239,Cognitively Informed Human-GenAI Interaction,exclude,exclude,exclude,exclude
+EV00240,Tests as Specifications Towards Better Code Completion,exclude,exclude,exclude,exclude
+EV00241,Job Anxiety in Post-Secondary Computer Science Students Caused by Artificial Intelligence,exclude,exclude,exclude,exclude
+EV00242,Persona-Based Requirements Engineering for Explainable Multi-Agent Educational Systems: A Scenario Simulator for Clinical Reasoning Training,include,include,include,include
+EV00243,A Digital Game Maturity Model,exclude,exclude,exclude,exclude
+EV00244,Concern-Based Management of Design Debt,exclude,exclude,exclude,exclude
+EV00245,From Requirements to Runtime: Evaluating Large Language Models as Strategic Assistants for Agile Product Owners,exclude,exclude,exclude,exclude
+EV00246,"Understanding Student Acceptance, Trust, and Attitudes Toward AI-Generated Images for Educational Purposes",exclude,exclude,exclude,exclude
+EV00247,"Equityware: Designing Responsible AI Driven Wearables for Safety, Health, and Well-Being",exclude,exclude,exclude,exclude
+EV00248,Toward Data-Driven Discovery of Software Vulnerabilities,exclude,exclude,exclude,exclude
+EV00249,A data collection of UML diagrams in PlantUML notation mined from open-source software,exclude,exclude,exclude,exclude
+EV00250,"The Effects of GitHub Copilot on Computing Students’ Programming Effectiveness, Efficiency, and Processes in Brownfield Programming Tasks",exclude,exclude,exclude,exclude
+EV00251,"PhysioKit: Open-source, Low-cost Physiological Computing Toolkit for Single and Multi-user Studies",exclude,exclude,exclude,exclude
+EV00252,Employees’ Acceptance of AI Integrated CRM System: Development of a Conceptual Model,exclude,exclude,exclude,exclude
+EV00253,On Experimentation in Software-Intensive Systems,exclude,exclude,exclude,exclude
+EV00254,An Empirical Study of AI Generated Text Detection Tools,exclude,include,exclude,exclude
+EV00255,Moving Forward: A Review of Autonomous Driving Software and Hardware Systems,exclude,exclude,exclude,exclude
+EV00256,Optimizing Virtual Reality User Experience With Balanced Integration of Quality Attributes,include,include,include,include
+EV00257,Dialogue Management for On-Demand API Documentation,include,include,include,include
+EV00258,Progress and perspectives on agricultural remote sensing research and applications in China,exclude,exclude,exclude,exclude
+EV00259,The End of an Era: Can Ai Subsume Software Developers? Evaluating Chatgpt and Copilot Capabilities Using Leetcode Problems,exclude,exclude,exclude,exclude
+EV00260,"Endoshare: A Publicly Available, Surgeons-Friendly Solution to De-Identify and Manage Surgical Videos",exclude,exclude,exclude,exclude
+EV00261,Using Voice and Biofeedback to Predict User Engagement during Product Feedback Interviews,exclude,exclude,exclude,exclude
+EV00262,A Systematic Literature Review of the Use of GenAI Assistants for Code Comprehension: Implications for Computing Education Research and Practice,exclude,exclude,exclude,exclude
+EV00263,Which Economic Tasks are Performed with AI? Evidence from Millions of Claude Conversations,exclude,exclude,exclude,exclude
+EV00264,An empirical dataset combining repository metrics and pipeline workflows for predictive software analytics,exclude,exclude,exclude,exclude
+EV00265,FairPrep: Promoting data to a first-class citizen in studies on fairness-enhancing interventions,include,include,include,include
+EV00266,Transpiler Autotuning with Predictive Models for Quantum Circuit Optimization,exclude,exclude,exclude,exclude
+EV00267,Future of AI Models: A Computational perspective on Model collapse,exclude,exclude,exclude,exclude
+EV00268,Towards Evaluation Engineering: An Empirical Study of ML Evaluation Harnesses in the Wild,include,include,include,include
+EV00269,What Will Replace Pull Requests? Rethinking Software Collaboration for AI Agents,exclude,exclude,exclude,exclude
+EV00270,Evaluating AIGC Detectors on Code Content,include,exclude,exclude,exclude
+EV00271,Teaching Agile Requirements Engineering: A Stakeholder Simulation with Generative AI,exclude,exclude,exclude,exclude
+EV00272,Toward the Design of Interactive Storytelling Games That Teach Computational Thinking,exclude,exclude,exclude,exclude
+EV00273,Strategic Use of Scrum Framework on BPMS Projects,exclude,exclude,exclude,exclude
+EV00274,FairBalance: How to Achieve Equalized Odds With Data Pre-processing,exclude,include,include,include
+EV00275,Integrated workflows and interfaces for data-driven semi-empirical electronic structure calculations,manual review,include,exclude,manual review
+EV00276,"VERIFICATION-CONDITIONED USE: A QUALITATIVE STUDY ON HOW GENERATIVE AI RESHAPES LEARNING, AUTONOMY, AND MARKET ENTRY FOR JUNIOR SOFTWARE DEVELOPERS",exclude,exclude,exclude,exclude
+EV00277,Integrated workflows and interfaces for data-driven semi-empirical electronic structure calculations,exclude,include,exclude,exclude
+EV00278,DeepFork: Supervised prediction of info diffusion,exclude,exclude,exclude,exclude
+EV00279,Workload Prediction with Regression for over and under Provisioning Problems in Multi-agent Dynamic Resource Provisioning Framework,exclude,exclude,exclude,exclude
+EV00280,Adaptive AI Interface for Augmenting Human Cognitive Task,exclude,exclude,exclude,exclude
+EV00281,UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning,include,include,exclude,include
+EV00282,A data mining study of predictive models among stack overflow developers: What makes them earn more?,exclude,exclude,exclude,exclude
+EV00283,Comparative Separation: Evaluating Separation on Comparative Judgment Test Data,include,include,include,include
+EV00284,On the Suitability of Hugging Face Hub for Empirical Studies,exclude,exclude,exclude,exclude
+EV00285,Enhancing Source Code Security with LLMs: Demystifying The Challenges and Generating Reliable Repairs,exclude,exclude,exclude,exclude
+EV00286,Bug Report Quality Prediction and the Impact of Including Videos on the Bug Reporting Process,exclude,exclude,exclude,exclude
+EV00287,"AI-SEPS 2019 - Proceedings of the 6th ACM SIGPLAN International Workshop on AI-Inspired and Empirical Methods for Software Engineering on Parallel Computing Systems, co-located with SPLASH 2019",exclude,exclude,exclude,exclude
+EV00288,Quantum Algorithm Software for Condensed Matter Physics,exclude,exclude,exclude,exclude
+EV00289,A COVID-19 Induced Shift: From Introducing High School Females to Computing Careers to an Assessment of Technological Readiness Among STEM Teachers,exclude,exclude,exclude,exclude
+EV00290,From Human-Centric to Agentic Code Review: The Impact of Different Generations of Generative AI Technology on Review Quality,exclude,exclude,exclude,exclude
+EV00291,HUMAN-AI PROGRAMMING ROLE OPTIMIZATION DEVELOPING A PERSONALITY-DRIVEN SELF-DETERMINATION FRAMEWORK,exclude,exclude,exclude,exclude
+EV00292,A Dataset for GitHub Repository Deduplication: Extended Description,exclude,exclude,exclude,exclude
+EV00293,Understanding the Challenges of Development Teams Employing Kubernetes for AI/ML Containerized Applications,include,include,include,include
+EV00294,"Does Naive Cross-Validation Inflate Software Energy-Regression Prediction? A Leakage-Aware, Statistically-Gated, Cross-Project Empirical Study",include,exclude,exclude,exclude
+EV00295,"Designing AI Experiences: Boundary Representations, Collaborative Processes, and Data Tools",include,exclude,include,include
+EV00296,Chasing Shadows: Pitfalls in LLM Security Research,include,include,include,include
+EV00297,Adoption Intentions and Functional Requirements of Big Data–Driven Smart Farming Systems: An Empirical Study in Taiwan,exclude,exclude,exclude,exclude
+EV00298,Pimp My LLM: Leveraging Variability Modeling to Tune Inference Hyperparameters,include,include,include,include
+EV00299,Navigating the Messiness to Lead Product Innovation and Change From the Global Development Centers of a Tech MNC: A Systemic Multilevel Empirical Global Study,exclude,exclude,exclude,exclude
+EV00300,USeR: A Web-based User Story eReviewer for Assisted Quality Optimizations,exclude,exclude,exclude,exclude
+EV00301,Algorithmic Interpretability for Language Models,exclude,exclude,exclude,exclude
+EV00302,Auto-SPT: Automating Semantic Preserving Transformations for Code,include,exclude,exclude,exclude
+EV00303,piRank: A Probabilistic Intent Based Ranking Framework for Facebook Search,include,include,exclude,include
+EV00304,Efficient Story Point Estimation With Comparative Learning,exclude,exclude,exclude,exclude
+EV00305,Order-Leading Branch and Bound for Neural Network Verification,include,include,include,include
+EV00306,I Can Find You in Seconds! Leveraging Large Language Models for Code Authorship Attribution,exclude,exclude,exclude,exclude
+EV00307,Connecting online criminal behavior with machine Connecting online criminal behavior with machine learning: Using authorship attribution to analyze and link potential online traffickers,exclude,include,exclude,exclude
+EV00308,Unraveling Code Clone Dynamics in Deep Learning Frameworks,include,include,include,include
+EV00309,Towards Automated Experiments in Software Intensive Systems,exclude,exclude,exclude,exclude
+EV00310,"Deep Neural Networks for Detection of Rare Events, Novelties, and Data Augmentation in Multimodal Data Streams",exclude,exclude,exclude,exclude
+EV00311,Predicting post-release defects with knowledge units (KUs) of programming languages: an empirical study,exclude,exclude,exclude,exclude
+EV00312,How Can AI Augment Access to Justice? Public Defenders’ Perspectives on AI Adoption,exclude,exclude,exclude,exclude
+EV00313,Towards Understanding Modern Multi-Language Software Systems,exclude,exclude,exclude,exclude
+EV00314,SELFEVOLVE: A Code Evolution Framework via Large Language Models,include,exclude,exclude,exclude
+EV00315,How Can AI Augment Access to Justice? Public Defenders' Perspectives on Responsible AI Adoption,exclude,exclude,exclude,exclude
+EV00316,"Stand-Alone Complex or Vibercrime? Exploring the adoption and innovation of GenAI tools, coding assistants, and agents within cybercrime ecosystems",exclude,exclude,exclude,exclude
+EV00317,Toward a tactical pilot’s assistant: A framework for integrating models of intelligent behavior,exclude,exclude,include,exclude
+EV00318,Enhancing Collaborative Design Through Process Feedback with Motivational Interviewing: Can AI Play a Role?,exclude,exclude,exclude,exclude
+EV00319,Enhancing Autonomous Driving Safety Analysis with Generative AI: A Comparative Study on Automated Hazard and Risk Assessment,exclude,exclude,exclude,exclude
+EV00320,Using Machine Learning and Graph Mining Approaches to Improve Software Requirements Quality: An Empirical Investigation,exclude,exclude,exclude,exclude
+EV00321,An Empirical Study of Vulnerabilities in Python Packages and Their Detection,exclude,exclude,exclude,exclude
+EV00322,Understanding and Improving Deep Learning Models for Vulnerability Detection,include,exclude,exclude,exclude
+EV00323,Tangling Pull Requests: Curating a Commit Untangling Dataset from Merged PRs,include,exclude,exclude,exclude
+EV00324,AI-Based Measurement of Innovation: Mapping Expert Insight into Large Language Model Applications,exclude,include,exclude,exclude
+EV00325,"From Code Smells to Best Practices: Tackling Resource Leaks in PyTorch, TensorFlow, and Keras",include,include,include,include
+EV00326,Mitigation of Data Scarcity Issues for Semantic Classification in a Virtual Patient Dialogue Agent,exclude,exclude,exclude,exclude
+EV00327,On The Impact of Merge Request Deviations on Code Review Practices,exclude,exclude,exclude,exclude
+EV00328,Understanding Scaling Laws for Recommendation Models,exclude,exclude,exclude,exclude
+EV00329,Towards the Development of a Cohesive Design-Driven Code Quality Metrics,exclude,exclude,exclude,exclude
+EV00330,Advancing Language Equity and Sample Efficiency in Task-Oriented Dialogue Systems,exclude,exclude,exclude,exclude
+EV00331,Detecting Test Flakiness Without Rerunning Tests,exclude,exclude,exclude,exclude
+EV00332,"Modular learning component attacks: Today’s reality, tomorrow’s challenge",exclude,exclude,exclude,exclude
+EV00333,Mechanical Characterization of Stone Masonry Walls of Porto Region: Experimental and Numerical Contributions,exclude,exclude,exclude,exclude
+EV00334,Early prediction for merged vs abandoned code changes in modern code reviews,exclude,exclude,exclude,exclude
+EV00335,Towards an Intelligent System for Software Traceability Datasets Generation,exclude,exclude,exclude,exclude
+EV00336,"Utilizing Static and Dynamic Software Analysis to Aid Cost Estimation, Software Visualization, and Test Quality Management",exclude,exclude,exclude,exclude
+EV00337,Privacy Preservation in Android Ecosystem,exclude,exclude,exclude,exclude
+EV00338,Security implications of digitalization: The dangers of data colonialism and the way towards sustainable and sovereign management of environmental data,exclude,exclude,exclude,exclude

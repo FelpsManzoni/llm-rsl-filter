@@ -1,0 +1,1261 @@
+paper_id,title,model_1_decision,model_2_decision,model_3_decision,final_decision
+SP00001,Industry-Academia Collaboration in Software Engineering: Action Research in Case Studies,exclude,exclude,exclude,exclude
+SP00002,Case Studies: Machine Learning Approaches for Software Development Effort Estimation,exclude,exclude,exclude,exclude
+SP00003,Software Test Automation Through AI: A Case Study of IT Industry in Sri Lanka,exclude,exclude,exclude,exclude
+SP00004,Evaluating the quality of GenAI applications in software engineering: a multi-case study,include,include,include,include
+SP00005,Artificial Intelligence Applications in Software Development: A Bibliometric Approach,exclude,exclude,exclude,exclude
+SP00006,“Bottleneck Analysis in Software Development: A Case Study Using Process Mining”,exclude,exclude,exclude,exclude
+SP00007,"Perspective of software engineering researchers on machine learning practices regarding research, review, and education",include,exclude,exclude,exclude
+SP00008,The Role of Artificial Intelligence in Enhancing Software Development Processes,exclude,exclude,exclude,exclude
+SP00009,Using Artificial Intelligence to Improve the Prototyping Planning Phase in Software Development,exclude,exclude,exclude,exclude
+SP00010,Enhancing Software Development Efficiency Through Artificial Intelligence,exclude,exclude,exclude,exclude
+SP00011,"Large Language Model Assisted Software Engineering: Prospects, Challenges, and a Case Study",exclude,exclude,exclude,exclude
+SP00012,Symmetric bug prediction in software requirement by machine learning algorithms,exclude,exclude,exclude,exclude
+SP00013,Measuring the Impact of Incorporation for the Artificial Intelligence (AI) Tools into Software Development Lifecycle for Improving Software System Projects,exclude,exclude,exclude,exclude
+SP00014,Generative Artificial Intelligence for Requirements Engineering in Software Development – Analysis of the State-of-the-Art,exclude,exclude,exclude,exclude
+SP00015,Energy-Efficient Software Architecture Patterns for Sustainable AI Systems: A Framework for Green Machine Learning Deployment,include,include,include,include
+SP00016,Trust in artificial intelligence-based follow-up in hospital information systems: development and validation of a new scale,exclude,exclude,exclude,exclude
+SP00017,"Case Study on Smart Education During a Global Pandemic: A Hybrid, International Course on Global Software Engineering",exclude,exclude,exclude,exclude
+SP00018,AI in Software Testing: Automated Error Identification and Resolution,exclude,exclude,exclude,exclude
+SP00019,Multi-modal Summarization in Model-Based Engineering: Automotive Software Development Case Study,exclude,exclude,exclude,exclude
+SP00020,Reporting in large-scale agile organizations: insights and recommendations from a case study in software development,exclude,exclude,exclude,exclude
+SP00021,Application of Artificial Intelligence in Software Development Life Cycle: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00022,AI-Powered Chatbots and the Transformation of Work: Findings from a Case Study in Software Development and Software Engineering,exclude,exclude,exclude,exclude
+SP00023,Improving Artificial Intelligence Tools to Ensure Quality in Medical Software Testing: A Literature Review,exclude,exclude,exclude,exclude
+SP00024,Cloud-Native Software Development Life Cycle: A Case Study with Italian Ministry of Justice,exclude,exclude,exclude,exclude
+SP00025,Teaching Research Design in Software Engineering,exclude,exclude,exclude,exclude
+SP00026,Dynamic Requirement Prioritization in Software Development Using Artificial Intelligence,exclude,exclude,exclude,exclude
+SP00027,Foundations of Machine Learning for Software Engineering,exclude,exclude,exclude,exclude
+SP00028,AI-driven cybersecurity framework for software development based on the ANN-ISM paradigm,exclude,exclude,exclude,exclude
+SP00029,The Use of Artificial Intelligence as an Assistant in Software Development to Enhance Learning and Academic Performance in University Students,exclude,exclude,exclude,exclude
+SP00030,Case study on which relations to use for clustering-based software architecture recovery,exclude,exclude,exclude,exclude
+SP00031,An Agile Approach for Managing Microservices-Based Software Development: Case Study in FinTech,exclude,exclude,exclude,exclude
+SP00032,Integrated Infrastructure Investment Project Management System Development for Mega Projects Case Study of Türkiye,exclude,exclude,exclude,exclude
+SP00033,Empirical Research in Software Engineering — A Literature Survey,exclude,exclude,exclude,exclude
+SP00034,A survey on large language models for software engineering,exclude,exclude,exclude,exclude
+SP00035,Design and Software Engineering Experience Report: Designing and Implementing Data Registration via File Import in an Administrative e-Commerce System,exclude,exclude,exclude,exclude
+SP00036,Sustainability Driven Product-Service Systems Development: A Case Study in a Capital Goods Manufacturing Company,exclude,exclude,exclude,exclude
+SP00037,"Using a Chinese Learning Application for Case Studies in OO Programming, Database Systems, and Software Engineering Courses",exclude,exclude,exclude,exclude
+SP00038,Intellectual Analytics in Software Development: Improving Release Quality Through Error Detection and Prevention with Artificial Intelligence,exclude,exclude,exclude,exclude
+SP00039,Data Science and Empirical Software Engineering,exclude,exclude,exclude,exclude
+SP00040,"A RAMI 4.0 View of Predictive Maintenance: Software Architecture, Platform and Case Study in Steel Industry",exclude,include,exclude,exclude
+SP00041,Crossing Industry Boundaries: A Case Study on Enhancing Medical Devices Software Development Using Automotive SPICE® Practices,exclude,exclude,exclude,exclude
+SP00042,Forecasting the software engineering model’s effort estimation using constructive cost estimation models,include,exclude,exclude,exclude
+SP00043,Exercise Perceptions: Experience Report from a Secure Software Development Course,exclude,exclude,exclude,exclude
+SP00044,Problem-Based Learning Applied to Software Engineering: An Experience Report of The Software Residence,exclude,exclude,exclude,exclude
+SP00045,Designing a Syllabus for a Course on Empirical Software Engineering,exclude,exclude,exclude,exclude
+SP00046,Large language models for qualitative research in software engineering: exploring opportunities and challenges,exclude,exclude,exclude,exclude
+SP00047,Software Architecture for an ORC Turbine – Case Study for an Intelligent Technical System in the Era of the Internet of Things,exclude,exclude,exclude,exclude
+SP00048,Large language models in software development learning,exclude,exclude,exclude,exclude
+SP00049,Revolutionizing Software Development: The Transformative Influence of Machine Learning Integrated SDLC Model,exclude,exclude,exclude,exclude
+SP00050,Challenges and opportunities of utilizing design thinking in the industry 4.0 era: based on the case study of industry wastewater treatment system development project process,exclude,exclude,exclude,exclude
+SP00051,Introduction to Handbook on Artificial Intelligence-Empowered Applied Software Engineering—VOL.1: Novel Methodologies to Engineering Smart Software Systems,exclude,exclude,exclude,exclude
+SP00052,"Assertions in software testing: survey, landscape, and trends",exclude,exclude,exclude,exclude
+SP00053,AI and Teamwork in Agile Software Development: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00054,A Systematic Literature Review of Machine Learning Applications in Software Engineering,exclude,exclude,exclude,exclude
+SP00056,An Analysis of Software Development for Agile Machine Learning Methodologies,include,exclude,exclude,exclude
+SP00057,Software Test Automation Using Selenium and Machine Learning,exclude,exclude,exclude,exclude
+SP00058,Usage of Machine Learning in Software Testing,exclude,exclude,exclude,exclude
+SP00059,A Case Study of Improving a Very Small Entity with an Agile Software Development Based on the Basic Profile of the ISO/IEC 29110,exclude,exclude,exclude,exclude
+SP00060,HireGenius: Automated Interviewing System for Software Engineers,exclude,exclude,exclude,exclude
+SP00061,Exploring autonomous software testing techniques: a systematic review,exclude,exclude,exclude,exclude
+SP00062,Integrating Generative Artificial Intelligence as a Learning Assistant in Software Engineering: Evaluating Developer Productivity with Cost-Benefit Analysis,exclude,exclude,exclude,exclude
+SP00063,Paths and Strategies for Reshaping the Teaching Process of Software Engineering Courses Under the Background of AI,exclude,exclude,exclude,exclude
+SP00064,Intelligent Software Engineering: The Significance of Artificial Intelligence Techniques in Enhancing Software Development Lifecycle Processes,exclude,exclude,exclude,exclude
+SP00065,A Study on the State of Artificial Intelligence in the Design Phase of Software Engineering,exclude,exclude,exclude,exclude
+SP00066,AI-Enhanced Secure Software Development Lifecycle and Secure Requirements Engineering,exclude,exclude,exclude,exclude
+SP00067,Teaching Survey Research in Software Engineering,exclude,exclude,exclude,exclude
+SP00068,The Ethical Concerns Raised Using AI Tools on Software Development Systems,exclude,exclude,exclude,exclude
+SP00069,A generative AI-driven cybersecurity framework for small and medium enterprises software development: an ANN-ISM approach,exclude,exclude,exclude,exclude
+SP00070,Streamlining medical software development with CARE lifecycle and CARE agent: an AI-driven technology readiness level assessment tool,include,exclude,include,include
+SP00071,"Human-Centered Software Engineering: Balancing Interaction, Artificial Intelligence, and Human Value",exclude,exclude,exclude,exclude
+SP00072,Using AI-Driven Code Refactoring to Reduce Carbon Emissions of Software Development,exclude,exclude,exclude,exclude
+SP00073,An Intelligent Journey to Machine Learning Applications in Component-Based Software Engineering,exclude,exclude,exclude,exclude
+SP00074,Software Architectures for Edge Analytics: A Survey,exclude,exclude,exclude,exclude
+SP00075,"Enhancing software development effort estimation with a cloud-based data framework using use case points, fuzzy logic, and machine learning",exclude,exclude,exclude,exclude
+SP00076,Exploration of experimental teaching mode of software testing course based on OBE concept and deep learning,exclude,exclude,exclude,exclude
+SP00077,Intelligent System and Framework for Integrating Machine Learning with Software Development for Predictive Banking Logistics,include,include,include,include
+SP00078,Hybrid Approach Using Artificial Intelligence for Software Systems Development Tasks,exclude,exclude,exclude,exclude
+SP00079,Exploring the Frontier of Software Engineering Education with Chatbots,exclude,exclude,exclude,exclude
+SP00080,"The Significance of AI Technologies to Enhance Productivity, Efficiency, and Software Quality Within the Software Development Process",exclude,exclude,exclude,exclude
+SP00081,Linguistic fuzzy consensus model for collaborative development of fuzzy cognitive maps: a case study in software development risks,include,exclude,exclude,exclude
+SP00082,Software Testing: A Tertiary Survey of the Literature,exclude,exclude,exclude,exclude
+SP00083,Predictive Modeling and Analysis of Software Engineer Salary Using Machine Learning,exclude,exclude,exclude,exclude
+SP00084,A Survey and Insights on Modern Game Development Processes for Software Engineering Education,exclude,exclude,exclude,exclude
+SP00085,Exploring data management challenges and solutions in agile software development: a literature review and practitioner survey,exclude,exclude,exclude,exclude
+SP00086,Survey on identification and prediction of security threats using various deep learning models on software testing,exclude,exclude,exclude,exclude
+SP00087,A Literature Survey of Assertions in Software Testing,exclude,exclude,exclude,exclude
+SP00088,Research on the Construction of the Graduate Course “Advanced Software Engineering”,exclude,exclude,exclude,exclude
+SP00090,AI-Based Software Testing,exclude,exclude,exclude,exclude
+SP00091,Application of Machine Learning in Software Testing of Healthcare Domain,exclude,exclude,exclude,exclude
+SP00092,Software Architectural Styles Prediction from Requirement Documents Using NLP and Machine Learning,exclude,exclude,exclude,exclude
+SP00093,Navigating the Growing Field of Research on AI for Software Testing – The Taxonomy for AI-Augmented Software Testing and an Ontology-Driven Literature Survey,exclude,exclude,exclude,exclude
+SP00094,User feedback in continuous software engineering: revealing the state-of-practice,exclude,exclude,exclude,exclude
+SP00095,Automatic Extraction of Software Requirements Using Machine Learning,exclude,exclude,exclude,exclude
+SP00096,Machine Learning Software Engineering Based on Multi-view Modeling with Patterns and MLOps,exclude,exclude,exclude,exclude
+SP00097,How GenAI Reshapes Software Testing: Changes in Process and Roles,exclude,exclude,exclude,exclude
+SP00098,"Deep learning-based software engineering: progress, challenges, and opportunities",exclude,exclude,exclude,exclude
+SP00099,Development of Software Architecture and Machine Learning Modules of Robo-Advisor System for Personalized Investment Portfolio Generation,include,include,include,include
+SP00100,Software Engineering Smart Energy Systems,exclude,exclude,exclude,exclude
+SP00102,Enhancing Path Testing with Eye-Tracking: A Human-Centric Approach to Functional Software Testing,exclude,exclude,exclude,exclude
+SP00103,From interaction to evolution: A behavior-driven framework for automated software requirements elicitation,exclude,exclude,exclude,exclude
+SP00104,Empirical Insights into the Usage of Generative AI in Software Engineering,exclude,exclude,exclude,exclude
+SP00105,Recommendation Framework for Generative AI-Assisted Software Development,exclude,exclude,exclude,exclude
+SP00106,Exploring the Impact of Software Engineering Concepts on Sustainable Engineering Education,exclude,exclude,exclude,exclude
+SP00107,Enterprise Architecture-Based Project Model for AI Service System Development,exclude,exclude,exclude,exclude
+SP00108,Sampling in software engineering research: a critical review and guidelines,exclude,exclude,exclude,exclude
+SP00109,A maturity model for integrating large language models to address key challenges in software engineering education,exclude,exclude,exclude,exclude
+SP00110,Coding for sustainability? Investigating how sustainable practices emerge in software development,exclude,exclude,exclude,exclude
+SP00111,Automatic semantic analysis of software requirements through machine learning and ontology approach,exclude,exclude,exclude,exclude
+SP00112,Reconsidering Requirements Engineering: Human–AI Collaboration in AI-Native Software Development,exclude,exclude,exclude,exclude
+SP00113,The role of team diversity in AI systems development,exclude,include,include,include
+SP00114,AI-enchanced Crowdsourcing as an Element of Information Systems Development,exclude,exclude,exclude,exclude
+SP00115,Value-Based Adoption of ChatGPT in Agile Software Development: A Survey Study of Nordic Software Experts,exclude,exclude,exclude,exclude
+SP00116,Generative AI for Software Development: Study on Current Utilization in Upper Austria,exclude,exclude,exclude,exclude
+SP00117,Explainable AI for ICT: System and Software Architecture,exclude,exclude,exclude,exclude
+SP00118,Emotional Dynamics in Software Engineering: A Comprehensive Review of Cognitive Skills and Affective States,exclude,exclude,exclude,exclude
+SP00120,A systematic review of transfer learning in software engineering,exclude,exclude,exclude,exclude
+SP00121,A Robust and Intelligent Machine Learning Algorithm for Software Testing,exclude,exclude,exclude,exclude
+SP00122,AI-Powered Secure Software Development and Best Practice Static Code Analysis: Automated Vulnerability Detection,exclude,exclude,exclude,exclude
+SP00123,From Change Requests to Backlog Items: LLM-Supported Requirements Transformation in Agile Software Development,exclude,exclude,exclude,exclude
+SP00124,Designing Interactive Workshops for Software Engineering Educators,exclude,exclude,exclude,exclude
+SP00125,"Aligning AI Governance, AI Development Lifecycle, and Systems Development Lifecycle Processes",exclude,exclude,exclude,exclude
+SP00126,Applications of Machine Learning Techniques for Software Engineering Learning and Early Prediction of Students’ Performance,exclude,exclude,exclude,exclude
+SP00127,Data Mining for Software Engineering: A Survey,exclude,exclude,exclude,exclude
+SP00128,Mapping the landscape of deep learning in software testing: a bibliometric analysis,exclude,exclude,exclude,exclude
+SP00129,A dissection of agile software development in changing scenario and the sustainable path ahead,exclude,exclude,exclude,exclude
+SP00130,Towards a Software Architecture Design Support Tool for Compliance with the EU AI Act,include,include,include,include
+SP00131,Artificial Intelligence Software Architecture in the Field of Cardiology and Application in the Cardio Vessel Project Using CJM and Customer Development Methods,exclude,include,exclude,exclude
+SP00132,Integrating AI for Knowledge Management in Software Engineering,exclude,exclude,exclude,exclude
+SP00133,Development of Agentic Workflows with LangGraph for Software Development Life Cycle Automation,exclude,exclude,exclude,exclude
+SP00134,Security Assurance in the Software Development Process: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00135,Meaningful human control: actionable properties for AI system development,exclude,exclude,exclude,exclude
+SP00136,Constrained adversarial learning for automated software testing: a literature review,exclude,exclude,exclude,exclude
+SP00137,Applying GUITAR Tool to Enhance Software Requirements Validation,exclude,exclude,exclude,exclude
+SP00138,Bias in algorithms of AI systems developed for COVID-19: A scoping review,exclude,exclude,exclude,exclude
+SP00139,Gender Equality in Software Engineering Education – A Study of Female Participation in Customer-Driven Projects,exclude,exclude,exclude,exclude
+SP00140,In Search for a Software Application for CAD Modelling of Biomechatronic Devices for Injury Recovery,exclude,exclude,exclude,exclude
+SP00141,Analyzing Generative AI’s Impact on Graph Theory and Software Testing: A Comparative Study,exclude,exclude,exclude,exclude
+SP00142,A Fused Back Translation and BERT Model for Optimizing Software Requirements Classification,exclude,exclude,exclude,exclude
+SP00143,The Application of Machine Learning and Deep Learning Algorithms for Estimation of Software Development Effort (SDE),exclude,exclude,exclude,exclude
+SP00144,Speech Synthesis Software Architecture for the Chechen Language,exclude,include,include,include
+SP00145,The Evolution of Empirical Methods in Software Engineering,exclude,exclude,exclude,exclude
+SP00147,Intelligent techniques for predictive analytics in Agile software development,exclude,exclude,exclude,exclude
+SP00148,Resilient Software Development of Intelligent Services in Cloud Environments,include,include,include,include
+SP00149,Software requirement engineering over the federated environment in distributed software development process,exclude,exclude,exclude,exclude
+SP00150,Between Policy and Practice: GenAI Adoption in Agile Software Development Teams,exclude,exclude,exclude,exclude
+SP00151,EEG-Based Mental Workload Classification Using Machine Learning in Software Engineering Tasks: A Methodological Approach,include,exclude,exclude,exclude
+SP00152,A Mathematical Model for the Selection of Software Requirements Elicitation Techniques,exclude,exclude,exclude,exclude
+SP00153,Software Architecture in the Age of Agentic AI,exclude,exclude,exclude,exclude
+SP00154,Ignite: democratising software engineering at TCS,exclude,exclude,exclude,exclude
+SP00155,A Generative AI Based Architecture for Data Seeding in Software Testing,exclude,exclude,exclude,exclude
+SP00156,Recommendation systems-based software requirements elicitation process—a systematic literature review,exclude,exclude,exclude,exclude
+SP00157,Quantum software engineering and potential of quantum computing in software engineering research: a review,exclude,exclude,exclude,exclude
+SP00158,AI in Software Testing: The Asynchronous Evolution of Research and Industry Adoption,exclude,exclude,exclude,exclude
+SP00160,Rooting Formal Methods Within Higher Education Curricula for Computer Science and Software Engineering — A White Paper —,exclude,exclude,exclude,exclude
+SP00161,"Towards a Software Engineering Framework for the Design, Construction and Deployment of Machine Learning-Based Solutions in Digitalization Processes",exclude,exclude,exclude,exclude
+SP00162,Using LLMs to Analyze Software Requirements for Software Testing: A Comparative Study,exclude,exclude,exclude,exclude
+SP00163,Assess AI Models and AI System Development Issues,exclude,exclude,exclude,exclude
+SP00164,SIAD: a low-latency AI-driven software architecture for anomaly detection in industrial IoT environments,include,include,include,include
+SP00165,Data-Driven Software Engineering: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00166,Explainable multi-agent AI systems for intelligent software engineering and business automation,include,exclude,exclude,exclude
+SP00167,"The who, what, how of software engineering research: a socio-technical framework",exclude,exclude,exclude,exclude
+SP00168,Enhancing software development education through gamification and experiential learning with genially,exclude,exclude,exclude,exclude
+SP00169,Prediction of Learning Styles in Software Development Students,exclude,exclude,exclude,exclude
+SP00171,An Extensive Survey on Sentiment Analysis and Opinion Mining: A Software Engineering Perspective,exclude,exclude,exclude,exclude
+SP00172,Code generation with large language models: a survey from neural program synthesis to autonomous software development,exclude,exclude,exclude,exclude
+SP00173,Peer code review in research software development: The research software engineer perspective,exclude,exclude,exclude,exclude
+SP00174,A Taxonomic View of the Fundamental Concepts of Quantum Computing–A Software Engineering Perspective,exclude,exclude,exclude,exclude
+SP00175,Introduction to Software Engineering for Games in Serious Contexts,exclude,exclude,exclude,exclude
+SP00176,Bots in Software Development: A Systematic Literature Review and Thematic Analysis,exclude,exclude,exclude,exclude
+SP00177,Hybrid Model of Tourism Recommendation Software Development,exclude,include,exclude,exclude
+SP00178,Trends in Software Engineering: A Bibliometric Study,exclude,exclude,exclude,exclude
+SP00179,Implementing AI Ethics in a Software Engineering Project-Based Learning Environment - The Case of WIMMA Lab,exclude,include,exclude,exclude
+SP00180,Meexuu framework: integrating disability interaction principles for inclusive software development,exclude,exclude,exclude,exclude
+SP00181,Awareness Aspects and Effects on Coordination and Information Sharing in the Domain of Software Engineering as CSCW: An Ethnographic Study,exclude,exclude,exclude,exclude
+SP00182,Blockchain technology and software engineering practices: a systematic review of literature using topic modelling approach,exclude,exclude,exclude,exclude
+SP00183,Operationalizing responsible AI through gated governance: a quality-centric framework for the software development lifecycle,include,include,include,include
+SP00184,Quantifying adoption: A SEM study of quantum software technology in software development,exclude,exclude,exclude,exclude
+SP00185,TruDevOps: Towards Pairing Agile Software Development Curriculum with AI-Agile DevOps,exclude,exclude,exclude,exclude
+SP00186,"Recommender Systems Development: A Comprehensive Overview of Architecture, DSLs, and Tools",include,include,include,include
+SP00187,Perceived diversity in software engineering: a systematic literature review,exclude,exclude,exclude,exclude
+SP00188,Bibliometric Literature Review on Software Development Productivity and Observability,exclude,exclude,exclude,exclude
+SP00189,Rule-Based Chatbot Integration into Software Engineering Course,exclude,exclude,exclude,exclude
+SP00190,Software Development Analytics in Practice: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00191,Software Architectures for AI Systems: State of Practice and Challenges,exclude,exclude,exclude,exclude
+SP00192,Knowledge Acquisition During Software Development: Modeling with Anti-patterns,exclude,exclude,exclude,exclude
+SP00193,Integrating Conversational Assistants Within Software Development Environments: An Extensible Approach,exclude,exclude,exclude,exclude
+SP00194,Estimating Factors of Agile Software Development Using Fuzzy Logic: A Survey,exclude,exclude,exclude,exclude
+SP00195,From user stories to architectural blueprints: an AI-augmented NLP pipeline for large-scale agile software engineering,exclude,exclude,exclude,exclude
+SP00196,"AI-Oriented Software Engineering (AIOSE): Challenges, Opportunities, and New Directions",exclude,exclude,exclude,exclude
+SP00197,Towards a Software Development Framework for Interconnected Science Ecosystems,exclude,exclude,exclude,exclude
+SP00198,Introducing AI Code Generators in Agile Software Testing,exclude,exclude,exclude,exclude
+SP00199,Surviving As a Software Engineer,exclude,exclude,exclude,exclude
+SP00200,Towards understanding barriers and mitigation strategies of software engineers with non-traditional educational and occupational backgrounds,exclude,exclude,exclude,exclude
+SP00201,Generative AI in Software Engineering: Enhancing Development and Innovation,exclude,exclude,exclude,exclude
+SP00202,Towards integrated dashboards for better management of human-centric issues in software development,exclude,exclude,exclude,exclude
+SP00203,3D Modeling: Top-Down Strategy to Create Assemblies of Rigid Bodies in a Cloud CAD Software Application,exclude,exclude,exclude,exclude
+SP00204,Women’s Role in Software Engineering - An Empirical Study,exclude,exclude,exclude,exclude
+SP00205,Human-Centered Software Engineering: Rethinking the Interplay of Human–Computer Interaction and Software Engineering in the Age of Digital Transformation,exclude,exclude,exclude,exclude
+SP00206,Does Industry 5.0 Reproduce Gender (In)equalities at Organisations? Understanding the Interaction of Human Resources and Software Development Teams in Supplying Human Capitals,exclude,exclude,exclude,exclude
+SP00207,Guidelines for using financial incentives in software-engineering experimentation,exclude,exclude,exclude,exclude
+SP00208,Software Development and AI Augmentation,exclude,exclude,exclude,exclude
+SP00209,Analysis of Software Requirements Elicitation Techniques for Medical Information Systems: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00210,Effort Estimation in Agile Software Development Context: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00211,The Role of AI and ML in Modern Software Testing,exclude,exclude,exclude,exclude
+SP00212,Threats to Instrument Validity Within “in Silico” Research: Software Engineering to the Rescue,exclude,exclude,exclude,exclude
+SP00213,A framework for designing software engineering project-based learning experiences based on the 4 C/ID model,exclude,exclude,exclude,exclude
+SP00214,Data preparation and quality for code-centric generative software engineering tasks: a systematic literature review,include,exclude,exclude,exclude
+SP00215,Search-Based Secure Software Testing: A Survey,exclude,exclude,exclude,exclude
+SP00216,ROS package search for robot software development: a knowledge graph-based approach,exclude,exclude,exclude,exclude
+SP00217,Cross Fertilization in Software Engineering,exclude,exclude,exclude,exclude
+SP00218,Software Engineering,exclude,exclude,exclude,exclude
+SP00219,The Tree of Thingies: An Interactive Approach to Taxonomy-Based Learning in Software Engineering,exclude,exclude,exclude,exclude
+SP00220,Robotic Process Automation in Software Testing: Challenges and Open Research Directions,exclude,exclude,exclude,exclude
+SP00221,Human Aspects in Software Development: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00222,Technical Review and Data Analysis of Expert System Development,exclude,exclude,exclude,exclude
+SP00223,Meta-predictive ensembles of LLM pipelines for automated named entity recognition in aerospace software requirements,exclude,exclude,exclude,exclude
+SP00224,RePizer: a framework for prioritization of software requirements,exclude,exclude,exclude,exclude
+SP00225,"Towards AI-Augmented Software Engineering Automated Code Generation, Formal Verification, and Sustainable Maintenance",exclude,exclude,exclude,exclude
+SP00226,Exploring the Potential of Chatbot-Assisted Software Testing: Towards Intelligent and Automated Testing,exclude,exclude,exclude,exclude
+SP00227,China’s Cloud-Based Global Meteorological Early Warning System: Development and Applications,exclude,exclude,exclude,exclude
+SP00228,Empirical Characterization on Computer Science and Software Engineering Semiospheres: A Chile and India Comparison,exclude,exclude,exclude,exclude
+SP00229,A Measurement Model for Technical and Soft Skills in Software Architecture: A GQM-Based Approach,exclude,exclude,exclude,exclude
+SP00230,Transforming natural language into code: advancing automated code synthesis for software development,exclude,exclude,exclude,exclude
+SP00231,DevOps-Based Software Engineering for the Cloud,exclude,exclude,exclude,exclude
+SP00232,Individual Educational Sovereignty as a Compass for State Education Systems. Development and Networking Using the Example of the Digital Learning Campus—An Impulse,exclude,exclude,exclude,exclude
+SP00233,A Comparative Study of Soft Skills Evaluation for Software Developers Using Video Games,exclude,exclude,exclude,exclude
+SP00234,Transforming Software Development with Generative AI: Empirical Insights on Collaboration and Workflow,exclude,exclude,exclude,exclude
+SP00235,Automating Innovation: AI’s Impact on Software Development Lifecycle,exclude,exclude,exclude,exclude
+SP00236,Quality 4.0 in Software Engineering: Incorporating Scaled Agile Insights to a Framework Proposal,exclude,exclude,exclude,exclude
+SP00237,The Power of Models for Software Engineering,exclude,exclude,exclude,exclude
+SP00238,Enhancing software requirements classification: a comparative study of deep learning model integration with embedding techniques,exclude,exclude,exclude,exclude
+SP00239,Software Architecture for Agentic AI: Challenges and Way Ahead,exclude,exclude,exclude,exclude
+SP00240,A Review of Estimation in Software Engineering,exclude,exclude,exclude,exclude
+SP00241,Roads Ahead to Diversity and Inclusion by Software Engineering,exclude,exclude,exclude,exclude
+SP00242,Software Testing and Test Case Optimization: Concepts and Trends,exclude,exclude,exclude,exclude
+SP00243,"AppChallenge: Integrating Software Engineering, Business Development, and Coaching in Challenge-Based Learning",exclude,exclude,exclude,exclude
+SP00244,A Review of Compiler Optimization Techniques and Comparative Analysis for RISC-V Software Development,exclude,exclude,exclude,exclude
+SP00245,Three decades of the OO-Method: fostering conceptual-model software engineering,exclude,exclude,exclude,exclude
+SP00246,Exploring the Application of Classical and Intelligent Software Testing in Medicine: A Literature Review,exclude,exclude,exclude,exclude
+SP00247,Developing a New Optimization-Based Black-Box Software Testing Tool Using a Neural Network Improved with Adam Optimizer and Boundary Value Analysis,exclude,exclude,exclude,exclude
+SP00248,Sentiment Analysis Using LLMs: A Systematic Mapping Study in Software Engineering,exclude,exclude,exclude,exclude
+SP00249,Ethical Software Engineering,exclude,exclude,exclude,exclude
+SP00250,Validation of Global Software Development Based Cost Estimation Models and Cost Driver: An Empirical Study,exclude,exclude,exclude,exclude
+SP00251,Ernst Denert Software Engineering Award 2022,exclude,exclude,exclude,exclude
+SP00252,Understanding peer review of software engineering papers,exclude,exclude,exclude,exclude
+SP00253,A Systematic Assessment of Maturity Models for AI/ML-Based Software Development,include,include,include,include
+SP00254,Software Architecture Debt Management Automation Using Specialized HyperAutomation Techniques for BFSI Enterprises,exclude,exclude,exclude,exclude
+SP00255,State of the Art on User Story Mapping and Scenarios to Specify Software Requirements,exclude,exclude,exclude,exclude
+SP00256,Non-technical Factors in Software Engineering Within the Context of Industry 4.0,exclude,exclude,exclude,exclude
+SP00257,Mapping Source Code to Software Architecture by Leveraging Large Language Models,exclude,exclude,exclude,exclude
+SP00258,Open source software development tool installation,exclude,exclude,exclude,exclude
+SP00259,Software testing for extended reality applications: a systematic mapping study,exclude,exclude,exclude,exclude
+SP00260,Responsive inclusive design (RiD): a new model for inclusive software development,exclude,exclude,exclude,exclude
+SP00261,Interruptibility of software developers and its prediction using psycho-physiological sensors: a replication,exclude,exclude,exclude,exclude
+SP00262,Insight on Millet: A Potential Candidate for Climate-Resilient Food System Development,exclude,exclude,exclude,exclude
+SP00263,Quantum Software Engineering Issues and Challenges: Insights from Practitioners,exclude,exclude,exclude,exclude
+SP00264,Discrete Event Simulation Based Approach for Cyber Physical Logistics System Development,exclude,exclude,exclude,exclude
+SP00265,Criteria for Sustainable AI Software: Development and Evaluation of Sustainable AI Products,exclude,include,exclude,exclude
+SP00266,An interview study about the use of logs in embedded software engineering,exclude,exclude,exclude,exclude
+SP00267,Research software engineering accelerates the translation of biomedical research for health,exclude,exclude,exclude,exclude
+SP00268,Quantifying effectiveness of team recommendation for collaborative software development,exclude,exclude,exclude,exclude
+SP00270,Cybersecurity Awareness Training for Industrial Software Developers via a Serious Game for Code Review,exclude,exclude,exclude,exclude
+SP00271,ArchHypo.AI: An LLM-Based Tool for Managing Software Architecture Uncertainty with Hypothesis Engineering in Agile Boards,exclude,exclude,exclude,exclude
+SP00272,A weight optimized artificial neural network for automated software test oracle,exclude,exclude,exclude,exclude
+SP00273,Analysing app reviews for software engineering: a systematic literature review,exclude,exclude,exclude,exclude
+SP00274,Mitigating omitted variable bias in empirical software engineering,exclude,exclude,exclude,exclude
+SP00275,Challenges of Integrating Sustainability into Software Engineering Education: Experiences in Building European Software Engineers for the Green Deal Programme,exclude,exclude,exclude,exclude
+SP00276,Context-Driven Analysis for AI-Enhanced Solutions: Extracting Requirements for System Development and Operational Use,exclude,exclude,include,exclude
+SP00277,The Future of Software Development,exclude,exclude,exclude,exclude
+SP00278,Knowledge-guided reinforcement learning for self-adaptive software engineering and multi-objective quality optimization,exclude,exclude,exclude,exclude
+SP00279,Software engineering standards for epidemiological models,exclude,exclude,exclude,exclude
+SP00280,The realist approach for evaluation of computational intelligence in software engineering,exclude,exclude,exclude,exclude
+SP00281,Contributions of Software Engineering to Digital Health in Brasil for Older Adults,exclude,exclude,exclude,exclude
+SP00282,Analysis of Development Tool Usage in Software Engineering Classes,exclude,exclude,exclude,exclude
+SP00283,Beyond Coding: How Students Use Generative AI Across the Full Software Development Lifecycle,exclude,exclude,exclude,exclude
+SP00284,A Requirements Engineering Perspective to AI-Based Systems Development: A Vision Paper,exclude,exclude,exclude,exclude
+SP00285,Computational intelligence for estimating software development effort: a systematic mapping study,exclude,exclude,exclude,exclude
+SP00286,The Unfulfilled Potential of Data-Driven Decision Making in Agile Software Development,exclude,exclude,exclude,exclude
+SP00287,Nature-inspired metaheuristic methods in software testing,exclude,exclude,exclude,exclude
+SP00288,Enhancing Software Architecture with Ontologies and Controlled Natural Language,exclude,exclude,exclude,exclude
+SP00289,Embedding Ethics in Coding: A Software Engineering Approach to Data Security and Privacy in Event Management Apps,exclude,exclude,exclude,exclude
+SP00290,From Black-Box to Glass-Box: Explainable AI for Applied Intelligent Software Systems Across the Software Development Life Cycle,exclude,exclude,exclude,exclude
+SP00291,Business Analytics Continuance in Software Development Projects – A Preliminary Analysis,exclude,exclude,exclude,exclude
+SP00292,Leveraging Conversational AI for Accelerating User-Driven Software Testing,exclude,exclude,exclude,exclude
+SP00293,Review of Risk Management in Software Development Process,exclude,exclude,exclude,exclude
+SP00294,Automatic team recommendation for collaborative software development,exclude,exclude,exclude,exclude
+SP00295,Ethics in the Software Development Process: from Codes of Conduct to Ethical Deliberation,exclude,exclude,exclude,exclude
+SP00296,Supporting the Integration of Privacy-Enhancing Technologies into the Software Development Life Cycle,exclude,exclude,exclude,exclude
+SP00297,"Current AI-Based Software Engineering, Strengths and Weaknesses - Results from a MLR",exclude,exclude,exclude,exclude
+SP00298,The Potential of Large Language Models in Automating Software Testing: From Generation to Reporting,exclude,exclude,exclude,exclude
+SP00299,DevOpsUse: A Community-Oriented Methodology for Societal Software Engineering,exclude,exclude,exclude,exclude
+SP00300,Evaluating multi-LLM pipelines for early-stage software requirements elicitation,exclude,exclude,exclude,exclude
+SP00301,A systematic decision-making framework for tackling quantum software engineering challenges,exclude,exclude,exclude,exclude
+SP00302,An ontology-based metamodel for the analysis and management of social debt in software development teams,exclude,exclude,exclude,exclude
+SP00303,Influence of the Software Development Project Context on the Requirements Elicitation Techniques Selection,exclude,exclude,exclude,exclude
+SP00304,A practical guide on conducting eye tracking studies in software engineering,exclude,exclude,exclude,exclude
+SP00305,Positive Side-Effects of Evaluating a Software Architecture,exclude,exclude,exclude,exclude
+SP00306,Requirements management methods and practices for improving the quality of agile software development processes: a review of the literature,exclude,exclude,exclude,exclude
+SP00307,Understanding the Skills Gap Between Higher Education Institutions and the Software Engineering Industry,exclude,exclude,exclude,exclude
+SP00308,Automated User Story to UML Diagram Transformation: Leveraging NLP in Agile Software Engineering,exclude,exclude,exclude,exclude
+SP00309,Agile Software Development,exclude,exclude,exclude,exclude
+SP00310,Cognitive Assistants for Integrated System/Software Engineering,exclude,exclude,exclude,exclude
+SP00311,Software Engineering for AI-Driven Building Operation,include,exclude,exclude,exclude
+SP00312,Ecosystem of Health Care Software Engineering in 2050,exclude,exclude,exclude,exclude
+SP00313,"Review of Geochemical Modelling Approaches in Groundwater of Arid Regions: Software, Applications, Challenges, and Recommendations",exclude,exclude,exclude,exclude
+SP00314,Registered reports in software engineering,exclude,exclude,exclude,exclude
+SP00315,The Design Science Paradigm as a Frame for Empirical Software Engineering,exclude,exclude,exclude,exclude
+SP00316,"Multi-Agent Chatbot for Early Chronic Kidney Disease Using FLOWISE No-Code Platform, Democratising Health Software Development",include,include,include,include
+SP00317,Leveraging on Generative AI to Teach Undergraduate Software Engineering: A Collaborative Prompt Catalogue,exclude,exclude,exclude,exclude
+SP00318,Teaching Software Metrology: The Science of Measurement for Software Engineering,exclude,exclude,exclude,exclude
+SP00319,"The democratization of software engineering: evolution, definition, and the future of low-code and no-code platforms",exclude,exclude,exclude,exclude
+SP00320,Search-based Software Testing for Drone Applications: An Experience with the Simulink Environment,exclude,exclude,exclude,exclude
+SP00321,Multi-agent AI Framework for Developer Assistance: A New Paradigm in Software Engineering Automation,exclude,exclude,exclude,exclude
+SP00322,Designing responsible AI competencies for software engineers: an exploratory pilot evaluation of a UbD-based professional development program on AI ethics awareness,exclude,include,exclude,exclude
+SP00323,Integrating AI and knowledge systems to automate bug reporting in software testing,exclude,exclude,exclude,exclude
+SP00324,Quantum Software Engineering Landscape and Challenges,exclude,exclude,exclude,exclude
+SP00325,Large Language Models for Software Engineering: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00326,ARM-AI: A Multi-agent Architectural Paradigm for Autonomous Risk Management in Software Engineering,exclude,exclude,exclude,exclude
+SP00327,Transdisciplinary Software Development for Early Crisis Detection,exclude,exclude,exclude,exclude
+SP00328,AI Interaction Design Driven Software Engineering: An Exploratory Experimental Teaching Method,include,include,include,include
+SP00329,Ontology Driven Software Development for Better Understanding and Maintenance of Software System,exclude,exclude,exclude,exclude
+SP00330,Reactive Middleware for Effective Requirement Change Management of Cloud-Based Global Software Development,exclude,exclude,exclude,exclude
+SP00331,Designing Ethical AI Companions for Software Engineering Education: Lessons from a Supervised Chatbot for UML Learning,exclude,exclude,exclude,exclude
+SP00332,Agile meets quantum: a novel genetic algorithm model for predicting the success of quantum software development project,exclude,exclude,exclude,exclude
+SP00333,Conflict Measurement in Software Development: Systematic Literature Mapping,exclude,exclude,exclude,exclude
+SP00334,Optimization in Software Engineering: A Pragmatic Approach,exclude,exclude,exclude,exclude
+SP00335,“Fright Not and Be Dispersed!” Investigating the Influence of Cultural Dimensions on Communication and Collaboration in Software Development,exclude,exclude,exclude,exclude
+SP00336,Analysing the Role of Generative AI in Software Engineering - Results from an MLR,exclude,exclude,exclude,exclude
+SP00337,Analyzing the Adoption of LLMs to Support Software Architecture: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00338,Studying the advancement in debugging practice of professional software developers,exclude,exclude,exclude,exclude
+SP00339,"Mind the gap: gender, micro-inequities and barriers in software development",exclude,exclude,exclude,exclude
+SP00340,Ontology-based NLP tool for tracing software requirements and conceptual models: an empirical study,exclude,exclude,exclude,exclude
+SP00341,LSTM-based deep learning for spatial–temporal software testing,exclude,exclude,exclude,exclude
+SP00342,Game development software engineering process life cycle: a systematic review,exclude,exclude,exclude,exclude
+SP00343,Natural Language Processing for Automated Software Requirements Analysis and Management,exclude,exclude,exclude,exclude
+SP00344,Objectives and Challenges in Finnish Software Companies 2018 - Interview of 99 Finnish Software Development Firms,exclude,exclude,exclude,exclude
+SP00345,"Buddy, Not Crutch: Ethical Use of Zero-Shot Prompting with Public LLMs for Software Engineering Technical Interview Preparation",exclude,exclude,exclude,exclude
+SP00346,Generation of Software Requirements from User Feedback Combining ML and LLMs,exclude,exclude,exclude,exclude
+SP00347,Towards a Closer Collaboration Between Practice and Research in Agile Software Development Workshop: A Summary and Research Agenda,exclude,exclude,exclude,exclude
+SP00348,Observations of Global Software Engineering Classes During the Pandemic: Students’ Perspective,exclude,exclude,exclude,exclude
+SP00349,Benefitting from the Grey Literature in Software Engineering Research,exclude,exclude,exclude,exclude
+SP00350,Co-design and Software Architecture,exclude,exclude,exclude,exclude
+SP00351,Ethical Framework for the Software Development Process: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00352,A Concept and a Multitenant Web Application for Interactive Software Architecture Analysis,exclude,exclude,exclude,exclude
+SP00353,Security Compliance in Model-Driven Software Development,exclude,exclude,exclude,exclude
+SP00354,Virtual Infrastructure Twins: Software Testing Platforms for Computing-Instrument Ecosystems,exclude,exclude,exclude,exclude
+SP00355,Development of a Dataset for the Evaluation of the Correlation of EDA and HRV with Stress Detection in Software Developers,exclude,include,exclude,exclude
+SP00356,Big Data and software engineering: prospects for mutual enrichment,exclude,exclude,exclude,exclude
+SP00357,Evolution of a Software Engineering Project Course: From Traditional Development to AI-Integrated Practice,exclude,exclude,exclude,exclude
+SP00358,Software architectures for big data: a systematic literature review,exclude,exclude,exclude,exclude
+SP00359,Bridging the gap between GPDR and software development: the MATERIALIST framework,exclude,exclude,exclude,exclude
+SP00360,A Systematic Review of Metamodelling in Software Engineering,exclude,exclude,exclude,exclude
+SP00362,SADAMLS: Software Architecture for the Development of Adaptive Mobile Learning Systems,include,include,exclude,include
+SP00363,Multi-label software requirement smells classification using deep learning,exclude,exclude,exclude,exclude
+SP00364,ESCOPlus 2.0: A Tool for ESCO Taxonomy Updating via Software Engineering Online Job Ads,exclude,exclude,exclude,exclude
+SP00365,Identifying Quality Indicators in Student Self-Reflections in Software Engineering,exclude,exclude,exclude,exclude
+SP00366,Towards Risk-Driven Security Requirements Management in Agile Software Development,exclude,exclude,exclude,exclude
+SP00367,AI-Powered Toolchain Framework for Agile Software Development in Startups,exclude,exclude,exclude,exclude
+SP00368,History of Software Engineering,exclude,exclude,exclude,exclude
+SP00369,Data mining for software engineering and humans in the loop,exclude,exclude,exclude,exclude
+SP00370,Software development in the age of intelligence: embracing large language models with the right approach,exclude,exclude,exclude,exclude
+SP00371,Natural language ambiguity resolution by intelligent semantic annotation of software requirements,exclude,exclude,exclude,exclude
+SP00372,A Taxonomy for Design Decisions in Software Architecture Documentation,exclude,exclude,exclude,exclude
+SP00373,"Software Engineering, Across Two Centuries",exclude,exclude,exclude,exclude
+SP00374,Trace Link Recovery for Software Architecture Documentation,exclude,exclude,exclude,exclude
+SP00375,From perception to performance: An empirical study of student team collaboration and success in an agile software engineering course,exclude,exclude,exclude,exclude
+SP00376,"Software architecture of the internet of things (IoT) for smart city, healthcare and agriculture: analysis and improvement directions",exclude,exclude,exclude,exclude
+SP00377,Exploration and future prospects of intelligent supervision technology and system development in biological laboratories,exclude,exclude,exclude,exclude
+SP00378,Risk Assessment in Agile Software Development,exclude,exclude,exclude,exclude
+SP00379,Examining the Software Developers’ Perception in Open-Source Software of Blockchain Project Using Association Rules Mining,exclude,exclude,exclude,exclude
+SP00380,The Impact of SDGs on University Innovation in Higher Education: An Agenda for Sustainable System Development in Digital Age,exclude,exclude,exclude,exclude
+SP00381,An overview of quantum software engineering in Latin America,exclude,exclude,exclude,exclude
+SP00382,2nd QuASD Workshop: Managing Quality in Agile and Rapid Software Development Processes,exclude,exclude,exclude,exclude
+SP00383,Software Testing on Microservices-Based Systems: A Systematic Literature Review and Thematic Analysis,exclude,exclude,exclude,exclude
+SP00385,Strengthening an Agile Software Development Environment Using ISO/IEC 29110 as a Reference Standard,exclude,exclude,exclude,exclude
+SP00386,Cyber—physical systems development for construction applications,exclude,exclude,exclude,exclude
+SP00387,Evaluating Large Language Models for Software Testing: A Systematic Review of Metrics and Practices,exclude,exclude,exclude,exclude
+SP00388,The Eco-label Blue Angel for Software—Development and Components,exclude,exclude,exclude,exclude
+SP00389,"Programming Language Selection in Software Engineering: Results from an Adapted MLR Focused on Go, Haskell, Python and Rust",exclude,exclude,exclude,exclude
+SP00390,DAnTE: A Taxonomy for the Automation Degree of Software Engineering Tasks,exclude,exclude,exclude,exclude
+SP00391,Navigating social debt and its link with technical debt in large-scale agile software development projects,exclude,exclude,exclude,exclude
+SP00392,Automated quantum software engineering,exclude,exclude,exclude,exclude
+SP00393,Deep-transfer learning inspired natural language processing system for software requirements classification,exclude,exclude,exclude,exclude
+SP00394,"Challenges, adaptations, and fringe benefits of conducting software engineering research with human participants during the COVID-19 pandemic",exclude,exclude,exclude,exclude
+SP00395,Grouping related stack overflow comments for software developer recommendation,exclude,exclude,exclude,exclude
+SP00396,Investigating the Need of Hybrid Integration of ERNN and BMO in Software Testing Effort Estimation,exclude,exclude,exclude,exclude
+SP00397,The role of model checking in software engineering,exclude,exclude,exclude,exclude
+SP00398,Software Testing in the DevOps Context: A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00399,SQUAD: software testing for quantum distributed learning software,exclude,include,include,include
+SP00400,Software engineering whispers: The effect of textual vs. graphical software design descriptions on software design communication,exclude,exclude,exclude,exclude
+SP00401,Towards ‘Human/System Synergistic Development’: How Emergent System Characteristics Change Software Development,include,include,exclude,include
+SP00402,ARP–GWO: an efficient approach for prioritization of risks in agile software development,exclude,exclude,exclude,exclude
+SP00403,Gendered citation practices in software engineering reference lists: a replication study,exclude,exclude,exclude,exclude
+SP00404,Design and Implementation of an AI Agent-Based Collaborative Platform for Software Engineering Education,exclude,exclude,exclude,exclude
+SP00405,Secure and Sustainable Software Engineering Framework and Best Practices for Blockchain Applications,exclude,exclude,exclude,exclude
+SP00406,Feasibility Study of Software Engineering Aspects of Bigdata Analytics Applications for Academicians,exclude,exclude,exclude,exclude
+SP00407,Supporting Reflection on Sustainable Software Design Decisions in Software Engineering Education: An Evaluation of a Socratic Chatbot,exclude,exclude,exclude,exclude
+SP00408,A Standard Driven Software Architecture for Fully Autonomous Vehicles,exclude,exclude,include,exclude
+SP00409,Software Engineering Reliability in the Era of Generic and Agentic AI,exclude,exclude,exclude,exclude
+SP00410,Underwater detection and repair reinforcement technologies for reservoir-dam systems: development status and research challenges,exclude,exclude,exclude,exclude
+SP00411,Social Sustainability Approaches for Software Development: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00412,Exploring the inhibitors for competitive AI software development through cloud driven transformation,exclude,exclude,exclude,exclude
+SP00413,An Automated Ontology-Based Requirements Traceability Technique in Agile Software Development Context,exclude,exclude,exclude,exclude
+SP00414,A Software Architecture for Developing Disease Registries,exclude,exclude,exclude,exclude
+SP00415,Digital Transformation of Software Development: Implications for the Future of Work,exclude,exclude,exclude,exclude
+SP00416,Software test results exploration and visualization with continuous integration and nightly testing,exclude,exclude,exclude,exclude
+SP00417,Sensor Networks and Personal Health Data Management: Software Engineering Challenges,exclude,exclude,exclude,exclude
+SP00418,Leveraging Learning Factories for Mechatronic Systems Development: A Collaborative Approach,exclude,exclude,exclude,exclude
+SP00419,Assistive Solutions in Software Development for Individuals With Hearing Impairment,exclude,exclude,exclude,exclude
+SP00420,Adoption of Docker Containers as an Infrastructure for Deploying Software Applications: A Review,exclude,exclude,exclude,exclude
+SP00421,The Use of ChatGPT to Teach Coding Inhibits Software Development or Supplements Coding Education,exclude,exclude,exclude,exclude
+SP00422,Securing the open-source ecosystem: AI-enhanced and explainable supply chain security for reliable software development,exclude,exclude,exclude,exclude
+SP00423,An assessment of student satisfaction with e-learning: An empirical study with computer and software engineering undergraduate students in Turkey under pandemic conditions,exclude,exclude,exclude,exclude
+SP00424,The Impact of AI Advancement on Software Development Labor Market: Empirical Evidence from the United States,exclude,exclude,exclude,exclude
+SP00425,Exploring the Relations Between Net Benefits of IT Projects and CIOs’ Perception of Quality of Software Development Disciplines,exclude,exclude,exclude,exclude
+SP00426,Development of recommendation systems for software engineering: the CROSSMINER experience,include,exclude,exclude,exclude
+SP00427,Assessing Current HMI Designs and Exploring AI Potential for Future Air-Defence System Development,exclude,exclude,exclude,exclude
+SP00428,The Gender Pay Gap Among Indian Software Developers,exclude,exclude,exclude,exclude
+SP00429,Teaching Formal Methods to Software Engineers through Collaborative Learning (Short Paper),exclude,exclude,exclude,exclude
+SP00430,Assessing ABET’s Outcomes Through a Software Engineering Capstone Course,exclude,exclude,exclude,exclude
+SP00431,A Cost Estimating Method for Agile Software Development,exclude,exclude,exclude,exclude
+SP00432,Agency Perceptions and Trust in Generative AI: A Longitudinal Study on Software Engineers,exclude,exclude,exclude,exclude
+SP00433,Automated Detection and Mitigation of Requirement Bad Smells in Software Requirement Specifications,exclude,exclude,exclude,exclude
+SP00434,Automated training-set creation for software architecture traceability problem,exclude,exclude,exclude,exclude
+SP00436,Stability prediction of the software requirements specification,exclude,exclude,exclude,exclude
+SP00437,Effect of Business Strategy on Accounting Information System Development,exclude,exclude,exclude,exclude
+SP00438,Software Testing from Manual to AI-Driven Automation,exclude,exclude,exclude,exclude
+SP00439,Evaluating pre-trained models for user feedback analysis in software engineering: a study on classification of app-reviews,exclude,exclude,exclude,exclude
+SP00440,Responsible Software Engineering: Requirements and Goals,exclude,exclude,exclude,exclude
+SP00441,.NET/C# instrumentation for search-based software testing,exclude,exclude,exclude,exclude
+SP00442,Improving Requirement Traceability by Leveraging Video Game Simulations in Search-Based Software Engineering,exclude,exclude,exclude,exclude
+SP00443,A fuzzy-AHP-based approach to select software architecture based on quality attributes (FASSA),exclude,exclude,exclude,exclude
+SP00444,Leveraging AI-driven multi-agents for next-generation software testing: a lattice-based cross-industry automation framework,exclude,exclude,exclude,exclude
+SP00445,Cautious Optimism: The Influence of Generative AI Tools in Software Development Projects,exclude,exclude,exclude,exclude
+SP00446,Assistance to Autonomy: A Systematic Literature Review of Agentic AI Across the Software Development Life Cycle,include,exclude,exclude,exclude
+SP00447,An Empirical Investigation on Business Analytics in Software and Systems Development Projects,exclude,exclude,exclude,exclude
+SP00448,Guidelines for empirical studies in software engineering involving large language models,exclude,exclude,exclude,exclude
+SP00449,Generative-AI-Powered TA BOT for Enhanced Personalized Support in Software Engineering Education,exclude,exclude,exclude,exclude
+SP00450,Operationalising the EU AI Act in Software Engineering: A Systematic Mapping Study with a Focus on Healthcare,exclude,include,include,include
+SP00451,Biometric Measurement in Software Engineering,exclude,exclude,exclude,exclude
+SP00452,Responsible Software Engineering,exclude,exclude,exclude,exclude
+SP00453,Supporting software engineering managers in talent retention: The Brazilian context,exclude,exclude,exclude,exclude
+SP00454,User Experience Requirement Creation at Early Phases of System Development Life Cycle for Quick Turnaround,exclude,exclude,exclude,exclude
+SP00455,Human-Centered Software Engineering for Changing Contexts of Use,exclude,exclude,exclude,exclude
+SP00456,Honor and Ambition: Shanghai High People’s Court Undertakes the Project of AI Assistive Software Development,exclude,exclude,exclude,exclude
+SP00457,Challenges of Low-Code/No-Code Software Development: A Literature Review,exclude,exclude,exclude,exclude
+SP00458,Big Data Software Architectures: An Updated Review,exclude,exclude,exclude,exclude
+SP00459,Expert System for Software Architecture Selection,exclude,exclude,exclude,exclude
+SP00460,Comparing Proficiency of ChatGPT and Bard in Software Development,exclude,exclude,exclude,exclude
+SP00461,Principled Flipped Learning Paradigm for Laboratory Courses in Software Engineering,exclude,exclude,exclude,exclude
+SP00462,An enhanced salp swarm optimizer boosted by local search algorithm for modelling prediction problems in software engineering,exclude,exclude,exclude,exclude
+SP00463,Constraining peripheral perception in instant messaging during software development by continuous work context extraction,exclude,exclude,exclude,exclude
+SP00464,Designing and Implementing a Blockchain Course in Software Engineering Curricula: A Teacher’s Perspective,exclude,exclude,exclude,exclude
+SP00465,On the preferences of quality indicators for multi-objective search algorithms in search-based software engineering,exclude,exclude,exclude,exclude
+SP00466,Using Active Learning to Teach Software Engineering in Game Design Courses,exclude,exclude,exclude,exclude
+SP00467,Combating toxic language: A review of LLM-based strategies for software engineering,exclude,exclude,exclude,exclude
+SP00468,Quantum Software Development Lifecycle,exclude,exclude,exclude,exclude
+SP00469,Decision Support System Development for IT Project Management Automation to Support the LEAN Philosophy,exclude,exclude,exclude,exclude
+SP00470,System Development of Operation Ecological Chain of E-commerce Service Outsourcing Enterprises Under Data Mining Technology,exclude,exclude,exclude,exclude
+SP00471,Soft Computing Based Software Testing – A Concise Travelogue,exclude,exclude,exclude,exclude
+SP00472,Towards AI-Assisted Correctness-by-Construction Software Development,exclude,exclude,exclude,exclude
+SP00473,Data-Driven Analysis of Gender Fairness in the Software Engineering Academic Landscape,exclude,exclude,exclude,exclude
+SP00474,Accurate and robust ambiguity detection in software requirements documents using a GloVe-BiLSTM deep learning framework with data augmentation,exclude,exclude,exclude,exclude
+SP00475,Triangulating Prompt Engineering Effectiveness for Edge Case Detection: Integrating Expert Quality Review with Association Rule Mining in LLM-Driven Software Testing,exclude,exclude,exclude,exclude
+SP00476,Grand Challenges in Software Engineering for Games in Serious Contexts,exclude,exclude,exclude,exclude
+SP00477,Addressing Challenges in AI-Based Systems Development: A Proposal of Adapted Requirements Engineering Process,exclude,exclude,exclude,exclude
+SP00478,Dynamic Prioritization of Software Requirements for Incremental Software Development,exclude,exclude,exclude,exclude
+SP00479,Software Testing with Statistical Partial Oracles,include,include,include,include
+SP00480,Challenges for Quantum Software Engineering: An Industrial Application Scenario Perspective,exclude,exclude,exclude,exclude
+SP00481,An exploratory study of Twitter messages about software applications,exclude,exclude,exclude,exclude
+SP00482,"Software engineering techniques for statically analyzing mobile apps: research trends, characteristics, and potential for industrial adoption",exclude,exclude,exclude,exclude
+SP00483,Governing the commons: code ownership and code-clones in large-scale software development,exclude,exclude,exclude,exclude
+SP00484,Transparency and accountability in frontier AI systems: developing robust explainability frameworks for high-stakes decision-making,exclude,include,exclude,exclude
+SP00486,Extracting Software Requirements from Unstructured Documents,exclude,exclude,exclude,exclude
+SP00487,Visualization of Software Development Provenance,exclude,exclude,exclude,exclude
+SP00488,An Organisational Culture Framework to Guide the Transition to an Agile Software Development Methodology,exclude,exclude,exclude,exclude
+SP00490,Exploring Gender Bias In Remote Pair Programming Among Software Engineering Students: The twincode Original Study And First External Replication,exclude,exclude,exclude,exclude
+SP00491,Pattern Based Software Architecture for Predictive Maintenance,include,exclude,include,include
+SP00492,QoS-Based Formation of Software Architectures in the Internet of Things,exclude,exclude,exclude,exclude
+SP00493,Bringing Diversity in Software Engineering Education from the Middle East and Africa,exclude,exclude,exclude,exclude
+SP00494,Software Architecture for IoT-Based Solutions,exclude,exclude,exclude,exclude
+SP00495,Preliminary PHM System Development for Harmonic Drives in Electromechanical Flight Control Systems,exclude,exclude,exclude,exclude
+SP00496,Explainable mutual fund recommendation system developed based on knowledge graph embeddings,exclude,exclude,exclude,exclude
+SP00497,Human-Machine Interactions and Agility in Software Development,exclude,exclude,exclude,exclude
+SP00498,Lab Package Development as a Means for Educating Software Engineering Students,exclude,exclude,exclude,exclude
+SP00499,AI-Enabled Pipeline for Software Architecture Smell Detection: SMASH,exclude,exclude,exclude,exclude
+SP00500,Aligning DevOps Concepts with Agile Models of the Software Development Life Cycle (SLDC) in Pursuit of Continuous Regulatory Compliance,exclude,exclude,exclude,exclude
+SP00501,Product backlog optimization technique in agile software development using clustering algorithm,exclude,exclude,exclude,exclude
+SP00502,Evaluation and Prediction of Human Software Developers’ Perception of Large Language Models Suggestions Using GitHub Data,exclude,exclude,exclude,exclude
+SP00503,DiverGet: a Search-Based Software Testing approach for Deep Neural Network Quantization assessment,include,include,include,include
+SP00504,Effective Non-invasive Runway Monitoring System Development Using Dual Sensor Devices,exclude,exclude,exclude,exclude
+SP00505,Secure Software Development Frameworks and Standards: A Critical Analysis of National and International Standards,exclude,exclude,exclude,exclude
+SP00506,Evolution from Monolithic to Microservices Architecture: A New Era in Software Architecture,exclude,exclude,exclude,exclude
+SP00507,Automatically Proving Purpose Limitation in Software Architectures,exclude,exclude,exclude,exclude
+SP00508,Incremental regularized Data Density-Based Clustering neural networks to aid in the construction of effort forecasting systems in software development,exclude,exclude,exclude,exclude
+SP00510,Green Cybersecurity: An Evaluation of Antivirus Energy Consumption and Implications for Sustainable Software Engineering,exclude,exclude,exclude,exclude
+SP00511,"LLMs’ reshaping of people, processes, products, and society in software development: a qualitative exploration with early adopters",exclude,exclude,exclude,exclude
+SP00512,Software testing strategy selection by using multi-attribute decision-making approach based on generalized bipolar fuzzy aggregation operators,exclude,exclude,exclude,exclude
+SP00513,A Creative Approach to Reducing Ambiguity In Scenario-based Software Architecture Analysis,exclude,exclude,exclude,exclude
+SP00514,Optimization of software development life cycle process to minimize the delivered defect density,exclude,exclude,exclude,exclude
+SP00515,Diversifying Software Architecture for Sustainability: A Value-Based Perspective,exclude,exclude,exclude,exclude
+SP00516,Current Trends in Automotive Software Architectures,exclude,exclude,exclude,exclude
+SP00517,Hybrid Framework for Software Development Project Management: Contracting Modalities,exclude,exclude,exclude,exclude
+SP00518,Tweep: A System Development to Detect Depression in Twitter Posts,exclude,exclude,exclude,exclude
+SP00519,A problem-oriented systems approach to primary care system development: development and initial testing of the problem-oriented primary care system development record,exclude,exclude,exclude,exclude
+SP00520,An Empirical Investigation on the Challenges in Scientific Workflow Systems Development,exclude,exclude,exclude,exclude
+SP00521,Character-level Perturbations in Software Requirements : Evaluating Transformer Models Robustness Across Learning Paradigms and Classification Tasks,exclude,exclude,exclude,exclude
+SP00522,An Empirical Basis for Software Architecture Research,exclude,exclude,exclude,exclude
+SP00523,An Ant Colony Optimization Algorithm Based Automated Generation of Software Test Cases,exclude,exclude,exclude,exclude
+SP00524,An NLP-based quality attributes extraction and prioritization framework in Agile-driven software development,exclude,exclude,exclude,exclude
+SP00525,"ScrumOntoBDD: Agile software development based on scrum, ontologies and behaviour-driven development",exclude,exclude,exclude,exclude
+SP00526,The entrepreneurial logic of startup software development: A study of 40 software startups,exclude,exclude,exclude,exclude
+SP00527,On user rationale in software engineering,exclude,exclude,exclude,exclude
+SP00528,Effort estimation in agile software development using experimental validation of neural network models,exclude,exclude,exclude,exclude
+SP00529,Continuous Software Engineering in the Wild,exclude,exclude,exclude,exclude
+SP00530,Concept for a generic modular software architecture for the integration of quality relevant data and sample implementation for a laser sintering system,exclude,exclude,exclude,exclude
+SP00531,Challenges and Opportunities in Quantum Software Architecture,exclude,exclude,exclude,exclude
+SP00532,Description of the Impact and Success/Failure Factors of Software Products Released by UTN Graduates in the Systems and Software Engineering Careers,exclude,exclude,exclude,exclude
+SP00533,Mining conflicting opinions from user reviews: a semantic rule-based framework for software requirements engineering,exclude,exclude,exclude,exclude
+SP00534,Towards Better Collaborative Governance of AI Systems Development and Use – the CoAIG Framework,exclude,include,exclude,exclude
+SP00535,Mining the Software Engineering Forums: What’s New and What’s Left,exclude,exclude,exclude,exclude
+SP00536,Prioritizing image processing and big data analytics factors for software development using DEMATEL-choquet method in bipolar complex fuzzy context,exclude,exclude,exclude,exclude
+SP00537,A Novel Approach to the Team Estimations in the Agile Software Development,exclude,exclude,exclude,exclude
+SP00538,The first twenty years of agent-based software development with JADE,exclude,include,exclude,exclude
+SP00539,Software architecture for pervasive critical health monitoring system using fog computing,exclude,exclude,exclude,exclude
+SP00540,Software Testing Education and Industry Needs - Report from the ENACTEST EU Project,exclude,exclude,exclude,exclude
+SP00541,Software Engineering and Reducing Construction Fatalities: An Example of the Use of Chatbot,exclude,exclude,exclude,exclude
+SP00542,On Technical Debt in Software Testing - Observations from Industry,exclude,exclude,exclude,exclude
+SP00544,How to Build a Recommendation System for Software Engineering,exclude,exclude,exclude,exclude
+SP00545,Ten Years of Teaching Empirical Software Engineering in the Context of Energy-Efficient Software,exclude,exclude,exclude,exclude
+SP00546,Towards an understanding of large language models in software engineering tasks,exclude,exclude,exclude,exclude
+SP00547,Experience of Mixed Learning Strategies in Teaching Lean Software Development to Third Year Undergraduate Students,exclude,exclude,exclude,exclude
+SP00548,Modelling guidance in software engineering: a systematic literature review,exclude,exclude,exclude,exclude
+SP00549,Utilization of pre-trained language models for adapter-based knowledge transfer in software engineering,include,exclude,exclude,exclude
+SP00550,Improving the Design and Implementation of Digital Twins with Model-Driven Software Development,exclude,exclude,exclude,exclude
+SP00551,A Program-Output Estimator for Software Testing Using Program Analysis and Deep Learning Algorithms,exclude,exclude,exclude,exclude
+SP00552,An ensemble-based model for predicting agile software development effort,exclude,exclude,exclude,exclude
+SP00553,Software requirements testing approaches: a systematic literature review,exclude,exclude,exclude,exclude
+SP00554,HBA-DT: A Hybrid Metaheuristic Honey Badger and Decision Table Tool for Automated Black-Box Software Testing Optimization,exclude,exclude,exclude,exclude
+SP00555,Process mining applications in software engineering,exclude,exclude,exclude,exclude
+SP00556,Hackathons as a Part of Software Engineering Education: CASE in Tools Example,exclude,exclude,exclude,exclude
+SP00557,Suspicious Model Detection to Improve Model-Based System Development,exclude,exclude,exclude,exclude
+SP00558,Software Testing Basics,exclude,exclude,exclude,exclude
+SP00559,Software Requirements Selection with Incomplete Linguistic Preference Relations,exclude,exclude,exclude,exclude
+SP00560,Design of the Structure and Software Architecture of a Mobile Research Robot with Variable Geometry,exclude,exclude,exclude,exclude
+SP00561,Agile Knowledge Engineering for Mission Critical Software Requirements,exclude,exclude,exclude,exclude
+SP00562,Centralized Classroom Data Repository for Learning Analytics in Software Engineering Education,exclude,exclude,exclude,exclude
+SP00563,Reducing the Uncertainty of Agile Software Development Using a Random Forest Classification Algorithm,exclude,exclude,exclude,exclude
+SP00564,"GreenDevLoop: Power-Aware Software Development with CI/CD, AI, and Feedback",exclude,exclude,exclude,exclude
+SP00565,Programmers Aren’t Obsolete Yet: Observations from a Trial Edition of a Course on Responsible LLM-Based Software Development,exclude,exclude,exclude,exclude
+SP00567,ChatGPT Acceptance and Use Among Software Developers in the Philippines: A Structural Equation Modeling Approach Based on Extended UTAUT,exclude,exclude,exclude,exclude
+SP00568,Deriving Successful Factors for Practical AI System Development Projects Using Assurance Case,exclude,include,exclude,exclude
+SP00569,IFEJM: New Intuitionistic Fuzzy Expert Judgment Method for Effort Estimation in Agile Software Development,exclude,exclude,exclude,exclude
+SP00570,Towards a Taxonomy and Software Architecture for Data Processing and Contextualization for the Internet of Things,exclude,exclude,exclude,exclude
+SP00571,Collaborative LLM agents for flexible software development of intelligent industrial robot control systems,exclude,exclude,exclude,exclude
+SP00572,Insights into software development approaches: mining Q &A repositories,exclude,exclude,exclude,exclude
+SP00573,The Competency Model Framework for Open Source Software Developers,exclude,exclude,exclude,exclude
+SP00574,iCS-EFS: Identify Code Smells Using an Ensemble Method and Feature Subspace for Green Software Development,exclude,exclude,exclude,exclude
+SP00575,Exploring the Challenges and Software Risks of Agile Methodologies in Software Development,exclude,exclude,exclude,exclude
+SP00577,Features of Intelligent Systems Development for Platforms Telegram and Android,exclude,include,exclude,exclude
+SP00578,A holistic strategy for choosing software requirements through multi-criteria intuitionistic fuzzy TOPSIS,exclude,exclude,exclude,exclude
+SP00579,"Automated Data Extraction in Software Engineering SLRs: Promise, Pitfalls, and the Role of Human Oversight",exclude,exclude,exclude,exclude
+SP00580,Risk factors in software development projects: a systematic literature review,exclude,exclude,exclude,exclude
+SP00581,Energy-Efficient Software Development Through Algorithm Optimization,exclude,exclude,exclude,exclude
+SP00582,Improving Software Engineering Research Through Experimentation Workbenches,exclude,exclude,exclude,exclude
+SP00583,"A Look at Usability, Accessibility and Cybersecurity Standards in Software Development",exclude,exclude,exclude,exclude
+SP00584,Software Engineers,exclude,exclude,exclude,exclude
+SP00585,Quantum Software Testing: Current Trends and Emerging Proposals,exclude,exclude,exclude,exclude
+SP00586,An efficient blending model for classifying security-related software vulnerabilities into software development life cycle phases,exclude,exclude,exclude,exclude
+SP00588,Towards Mixed-Criticality Software Architectures for Centralized HPC Platforms in Software-Defined Vehicles: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00589,Enhancing the Validation of Human Factors in User Interface Software Testing with AI,exclude,exclude,exclude,exclude
+SP00590,Structuring and Optimization of Personalized Context for Large Language Models in Software Developer’s Support,exclude,exclude,exclude,exclude
+SP00591,Applying Leaderboards for Quality Improvement in Software Development Projects,exclude,exclude,exclude,exclude
+SP00592,Topic modeling in software engineering research,exclude,exclude,exclude,exclude
+SP00593,Fundamentals of Software Engineering,exclude,exclude,exclude,exclude
+SP00594,Can Engineered GenAI Prompts Help Students Write Better Software Requirements?,exclude,exclude,exclude,exclude
+SP00595,Scaling Software Testing with AI/ML,exclude,exclude,exclude,exclude
+SP00596,Software requirement optimization using a fuzzy artificial chemical reaction optimization algorithm,exclude,exclude,exclude,exclude
+SP00597,Software Development Effort Estimation Using UML Activity Models with Regression Analysis,exclude,exclude,exclude,exclude
+SP00598,NERSE: Named Entity Recognition in Software Engineering as a Service,exclude,exclude,exclude,exclude
+SP00599,A Multi-variant Benchmark for Microservice Systems in Software Engineering Research,exclude,exclude,exclude,exclude
+SP00601,An Exploratory Study on Usage of Process Mining in Agile Software Development,exclude,exclude,exclude,exclude
+SP00602,Opportunities in Robotic Process Automation by and for Model-Driven Software Engineering,exclude,exclude,exclude,exclude
+SP00603,CyberSecurity Challenges for Software Developer Awareness Training in Industrial Environments,exclude,exclude,exclude,exclude
+SP00604,How have Ethics been Addressed in the Software Development Lifecycle? A Systematic Mapping Study,exclude,exclude,exclude,exclude
+SP00605,How students use generative AI for software testing: An observational study,exclude,exclude,exclude,exclude
+SP00606,"Sustained software development, not number of citations or journal choice, is indicative of accurate bioinformatic software",exclude,exclude,exclude,exclude
+SP00607,"LLM-Based MaSE, A Software Development Framework for Developing Multi-agent Systems",exclude,exclude,exclude,exclude
+SP00608,"Data-Driven Elicitation, Assessment and Documentation of Quality Requirements in Agile Software Development",exclude,exclude,exclude,exclude
+SP00609,Responsible Software Engineering Practices Toward AI Readiness and Trustworthy Systems,exclude,exclude,exclude,exclude
+SP00610,Fundamentals of Software Engineering,exclude,exclude,exclude,exclude
+SP00611,Computational Solutions for Supporting Systematic Reviews in Software Engineering: a Comprehensive Overview,exclude,exclude,exclude,exclude
+SP00612,Software testing and Android applications: a large-scale empirical study,exclude,exclude,exclude,exclude
+SP00613,Leaf-GP: an open and automated software application for measuring growth phenotypes for arabidopsis and wheat,include,include,include,include
+SP00614,Pathways for statically mining the Model-View-Controller software architecture on mobile applications,exclude,exclude,exclude,exclude
+SP00615,Ethical Software Engineering,exclude,exclude,exclude,exclude
+SP00616,Software Testing Approach for Digital Twin Verification and Validation,exclude,exclude,exclude,exclude
+SP00617,Tasks Decomposition Approaches in Crowdsourcing Software Development,exclude,exclude,exclude,exclude
+SP00618,Analysing gender pay disparities and structural barriers among software developers: a cross-country study,exclude,exclude,exclude,exclude
+SP00619,Faster Software Development Cycles using Graph-based Code Similarity Analysis,exclude,exclude,exclude,exclude
+SP00620,Software Engineering for Edge Computing,exclude,exclude,exclude,exclude
+SP00621,Situation analytics — at the dawn of a new software engineering paradigm,exclude,exclude,exclude,exclude
+SP00622,A Knowledge Management Method for Frascati-Compatible R&D Conceptualization in Multi-project Software Engineering Organizations,exclude,exclude,exclude,exclude
+SP00623,A Gap Between Automated Service Composition Research and Software Engineering Development Practice: Service Descriptions,exclude,exclude,exclude,exclude
+SP00624,Ethical Software Engineering,exclude,exclude,exclude,exclude
+SP00625,Using Flow Tools to Enact Control in Software Development Projects: A Cross-case Analysis,exclude,exclude,exclude,exclude
+SP00626,Leveraging Requirements Elicitation through Software Requirement Patterns and LLMs,exclude,exclude,exclude,exclude
+SP00627,"Security Built-In, not Bolted-On: A Structured Taxonomy for Early Secure Software Development",exclude,exclude,exclude,exclude
+SP00628,How Can Metaheuristics Help Software Engineers?,exclude,exclude,exclude,exclude
+SP00629,Privacy Knowledge Base for Supporting Decision-Making in Software Development,exclude,exclude,exclude,exclude
+SP00630,Status Report on Automotive Software Development,exclude,exclude,exclude,exclude
+SP00631,Recent Trends in Software Development: Low-Code Solutions,exclude,exclude,exclude,exclude
+SP00632,Classification of Crowd-Based Software Requirements via Unsupervised Learning,exclude,exclude,exclude,exclude
+SP00633,The Software Application WEB API for the Measurement and the Control of the Quality of the Air,exclude,exclude,exclude,exclude
+SP00634,Towards Integrating Data-Driven Requirements Engineering into the Software Development Process: A Vision Paper,exclude,exclude,exclude,exclude
+SP00635,HumaniSE: Approaches to Achieve More Human-Centric Software Engineering,exclude,exclude,exclude,exclude
+SP00636,Towards quality-centric software development: a SPICE-aligned MCDM perspective,exclude,exclude,exclude,exclude
+SP00637,Object-Oriented Software Testing: A Review,exclude,exclude,exclude,exclude
+SP00638,Lessons Learned in a Decade of Research Software Engineering GPU Applications,exclude,exclude,exclude,exclude
+SP00639,A Critical Examination of Multi-criteria Decision-Making in Software Engineering,exclude,exclude,exclude,exclude
+SP00640,Towards understanding the impact of data bugs on deep learning models in software engineering,include,include,include,include
+SP00641,Focusing on Software Development Outcomes Instead of Outputs,exclude,exclude,exclude,exclude
+SP00642,QAExtractor: A Quality Attributes Extraction Framework in Agile-Based Software Development,exclude,exclude,exclude,exclude
+SP00643,Exploring the Role of AI in Hybrid Work Within Software Engineering,exclude,exclude,exclude,exclude
+SP00644,Fuzzy Logic-Based Recruitment for Software Engineering Domain: A Modified Mamdani Model,exclude,exclude,exclude,exclude
+SP00645,Runtime Monitor Synthesis for Automotive Software Architectures,exclude,exclude,exclude,exclude
+SP00646,Intelligent System for Software Developer Competence Assessment Based on Fuzzy Logic and Data Mining,exclude,exclude,exclude,exclude
+SP00647,An Application of Model-Driven Engineering and the Form-Driven Approach to Database and Information System Development,exclude,exclude,exclude,exclude
+SP00648,Data-Driven Fault Diagnosis Research and Software Development Applications for Energy Storage Stations,exclude,include,include,include
+SP00649,Gendered behavior as a disadvantage in open source software development,exclude,exclude,exclude,exclude
+SP00650,Improving energy-efficient management for identifying software requirement prioritization based on optimized fuzzy logic social spider optimization,exclude,exclude,exclude,exclude
+SP00652,History of Software Engineering,exclude,exclude,exclude,exclude
+SP00653,An AI-Powered Mentorship Framework to Scaffold Student Minimum Viable Products with Software Engineering Best Practices,exclude,exclude,exclude,exclude
+SP00654,Usability of Dashboards in the Measurement Process - An Experience of Use in a Brazilian Software Development Company,exclude,exclude,exclude,exclude
+SP00655,How Cloud Computing Is Addressed for Software Development in Computer Science Education,exclude,exclude,exclude,exclude
+SP00656,Developer Experience Considering Work Difficulty in Software Development,exclude,exclude,exclude,exclude
+SP00657,Ontology-Based Automatic Reasoning and NLP for Tracing Software Requirements into Models with the OntoTrace Tool,exclude,exclude,exclude,exclude
+SP00658,Bio-inspired metaheuristics: evolving and prioritizing software test data,exclude,exclude,exclude,exclude
+SP00659,Process Automation in the Translation of Standard Language Texts into Easy-to-Read Texts – A Software Requirements Analysis,exclude,exclude,exclude,exclude
+SP00660,Teaching Empirical Methods to Software Engineers,exclude,exclude,exclude,exclude
+SP00661,Domain-Driven Design in Microservices-Based Systems Development: A Systematic Literature Review and Thematic Analysis,exclude,exclude,exclude,exclude
+SP00662,System Development for Monitoring Physiological Parameters in Living Environment,exclude,exclude,exclude,exclude
+SP00663,BAFS: binary artificial bee colony based feature selection approach to estimate software development effort,exclude,exclude,exclude,exclude
+SP00664,Cloud-Enabled Domain-Based Software Development,exclude,exclude,exclude,exclude
+SP00665,Software Developer Recommendation in Terms of Reducing Bug Tossing Length,exclude,exclude,exclude,exclude
+SP00666,"Empathy, self-determination and motivation: moderating diversity for enhanced performance in software development teams",exclude,exclude,exclude,exclude
+SP00667,Deploying Search Based Software Engineering with Sapienz at Facebook,exclude,exclude,exclude,exclude
+SP00668,A retrieval-augmented LoRA-Tuned LLM framework for structured software test case generation,exclude,exclude,exclude,exclude
+SP00669,"Low-Code Is Often High-Code, So We Must Design Low-Code Platforms to Enable Proper Software Engineering",exclude,exclude,exclude,exclude
+SP00670,The Applications of Natural Language Processing (NLP) for Software Requirement Engineering - A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00671,Understanding Factors Influencing Trust in Software Development Teams in Hybrid Work Settings: An Empirical Investigation,exclude,exclude,exclude,exclude
+SP00672,Opening Up an Intelligent Tutoring System Development Environment for Extensible Student Modeling,include,include,exclude,include
+SP00673,Creation of a Software Development Team in Scrum Projects,exclude,exclude,exclude,exclude
+SP00674,A Test-Driven Approach for Refining Use Case Specifications of Software Requirements with LLMs,exclude,exclude,exclude,exclude
+SP00675,3D Optimisation of Software Application Mappings on Heterogeneous MPSoCs,exclude,exclude,exclude,exclude
+SP00676,The Error Analysis for Enterprise Software Application Using Analytic Hierarchy Process and Supervised Learning: A Hybrid Approach on Root Cause Analysis,exclude,exclude,exclude,exclude
+SP00677,Fundamentals of Software Engineering,exclude,exclude,exclude,exclude
+SP00678,Software Engineering for Health Care and Biomedicine,exclude,exclude,exclude,exclude
+SP00679,Diverse Bagging Effort Estimation Model for Software Development Project,exclude,exclude,exclude,exclude
+SP00680,Classification of Microsoft Office Vulnerabilities: A Step Ahead for Secure Software Development,exclude,exclude,exclude,exclude
+SP00681,Model-Based Engineering for Database System Development,exclude,exclude,exclude,exclude
+SP00682,Software Engineering of Self-adaptive Systems,exclude,exclude,exclude,exclude
+SP00683,Data-Driven Decisions and Actions in Today’s Software Development,exclude,exclude,exclude,exclude
+SP00684,Framework for the Management and Analysis of Vehicle Data for Model-Based Driver Assistance System Development in Teaching and Research,exclude,exclude,exclude,exclude
+SP00685,Spatial decision support systems (SDSS) and software applications for earthquake disaster management with special reference to Turkey,exclude,exclude,exclude,exclude
+SP00686,Multi-domain and Sub-role Oriented Software Architecture for Managing Scientific Big Data,exclude,exclude,exclude,exclude
+SP00688,Agent-Oriented Approaches for Model-Based Software Testing: A Mapping Study,exclude,exclude,exclude,exclude
+SP00689,Software Engineering,exclude,exclude,exclude,exclude
+SP00690,Toward Theory-Based End-User Software Engineering,exclude,exclude,exclude,exclude
+SP00691,Environment-Aware and Human-Centric Software Testing Framework for Cyber-Physical Systems,exclude,exclude,exclude,exclude
+SP00692,Agile Business Systems Development Paradigms—Technological and Human Resource Perspectives,exclude,exclude,exclude,exclude
+SP00693,"Software Engineering Dashboards: Types, Risks, and Future",exclude,exclude,exclude,exclude
+SP00694,Applicability of Soft Computing and Optimization Algorithms in Software Testing and Metrics – A Brief Review,exclude,exclude,exclude,exclude
+SP00695,Online rating system development using blockchain-based distributed ledger technology,exclude,exclude,exclude,exclude
+SP00696,A Hybrid Approach and Implementation on Root Cause Analysis Logic Model for Enterprise Software Application,exclude,exclude,exclude,exclude
+SP00697,A Review of Ten Years of the Symposium on Search-Based Software Engineering,exclude,exclude,exclude,exclude
+SP00698,Systems Development for the Industrial IoT: Challenges from Industry R&D Projects,exclude,exclude,exclude,exclude
+SP00699,Analysing Time-Stamped Co-Editing Networks in Software Development Teams using git2net,exclude,exclude,exclude,exclude
+SP00700,Fundamentals of Software Engineering,exclude,exclude,exclude,exclude
+SP00701,A Fuzzy Approach for Cost and Time Optimization in Agile Software Development,exclude,exclude,exclude,exclude
+SP00702,Automated Bug Triaging in a Global Software Development Environment: An Industry Experience,exclude,exclude,exclude,exclude
+SP00703,Overview of Software Engineering,exclude,exclude,exclude,exclude
+SP00704,Software Applications and Software Culture,exclude,exclude,exclude,exclude
+SP00705,Synthesis of probabilistic models for quality-of-service software engineering,exclude,exclude,exclude,exclude
+SP00706,Validation of Existing Software Effort Estimation Techniques in Context with Mobile Software Applications,exclude,exclude,exclude,exclude
+SP00707,Enhancing Health Literacy Through Sustainable Digital Healthcare Solutions: System Development and Usage Perspectives,exclude,exclude,exclude,exclude
+SP00708,Neural Network Based Test Case Prioritization in Software Engineering,exclude,exclude,exclude,exclude
+SP00709,Designing Ethics-Aware DecidArch Game to Promote Value Diversity in Software Architecture Design Decision Making,exclude,exclude,exclude,exclude
+SP00710,Calculating the Characteristic Volume of the Flow Field of Uranium In-Situ Leaching: Optimization System Development and Application,exclude,exclude,exclude,exclude
+SP00711,Comparison of Data Mining Techniques in the Cloud for Software Engineering,exclude,exclude,exclude,exclude
+SP00712,Developer discussion topics on the adoption and barriers of low code software development platforms,exclude,exclude,exclude,exclude
+SP00713,Ernst Denert Software Engineering Awards 2019,exclude,exclude,exclude,exclude
+SP00714,chapterTwo ( Sharing Code: Social Mediations in Software Development ),exclude,exclude,exclude,exclude
+SP00715,On the Development of a Reconfigurable Platform for the Control of Multiple Collaborative Robots from a Software Engineering Perspective,exclude,exclude,exclude,exclude
+SP00716,A ECG Based Health Care System Developing Using Blockchain and Deep Learning Model,exclude,exclude,exclude,exclude
+SP00717,How do senior software engineers learn soft skills? A narrative study based on social cognitive theory,exclude,exclude,exclude,exclude
+SP00718,Enhancing Software Requirements Quality: Ambiguity Detection and Resolution Using Large Language Models,exclude,exclude,exclude,exclude
+SP00719,A Project-Based Course on Software Development for (Engineering) Research,exclude,exclude,exclude,exclude
+SP00720,Qualitative study of the incompatibility of indoor map file formats with location software applications,exclude,exclude,exclude,exclude
+SP00721,Bayesian Data Analysis in Empirical Software Engineering: The Case of Missing Data,exclude,exclude,exclude,exclude
+SP00722,Participatory AI: A Method for Integrating Inclusive and Ethical Design Considerations into Autonomous System Development,exclude,exclude,exclude,exclude
+SP00723,MVC-3DC: Software architecture model for designing collaborative augmented reality and virtual reality systems,exclude,exclude,exclude,exclude
+SP00724,Literature-Based Practices for Designing Female-Inclusive Software Engineering and Computer Science Programs,exclude,exclude,exclude,exclude
+SP00725,Security Risk Indicator for Open Source Software to Measure Software Development Status,exclude,exclude,exclude,exclude
+SP00726,Software Engineering Methodologies for the Evaluation and Monitoring of Projects of Higher Education Students,exclude,exclude,exclude,exclude
+SP00727,Characterizing the hyperspecialists in the context of crowdsourcing software development,exclude,exclude,exclude,exclude
+SP00728,Software Architecture Measurement—Experiences from a Multinational Company,exclude,exclude,exclude,exclude
+SP00729,Prediction of the Successful Completion of Requirements in Software Development—An Initial Study,exclude,exclude,exclude,exclude
+SP00730,Design and Application of High-End CNC Machine Tool Control System Based on Software Architecture,exclude,exclude,exclude,exclude
+SP00731,History of Software Engineering,exclude,exclude,exclude,exclude
+SP00732,Self-efficacy and behavior patterns of learners using a real-time collaboration system developed for group programming,exclude,exclude,exclude,exclude
+SP00733,An intelligent testing system development based on the shingle algorithm for assessing humanities students' academic achievements,exclude,exclude,exclude,exclude
+SP00734,Hardware/Software Architecture for Research of Control Algorithms of a Quadcopter in the Presence of External Wind Loads,exclude,exclude,exclude,exclude
+SP00735,Software Architecture and Architectural Views,exclude,exclude,exclude,exclude
+SP00736,People Analytics in Software Development,exclude,exclude,exclude,exclude
+SP00738,Human-Like Summaries from Heterogeneous and Time-Windowed Software Development Artefacts,exclude,exclude,exclude,exclude
+SP00739,Software Engineering and Society Engineering for Self-organising Multi-agent Systems,exclude,exclude,exclude,exclude
+SP00740,A Software Architecture Proposal for a Data Platform on Active Mobility and Urban Environment,exclude,exclude,exclude,exclude
+SP00741,FISDeT: Fuzzy Inference System Development Tool,include,exclude,include,include
+SP00742,Logics for Software Engineering,exclude,exclude,exclude,exclude
+SP00743,"Automatic Program Assessment, Grading and Code Generation: Possible AI-Support in a Software Development Course",exclude,exclude,exclude,exclude
+SP00744,Towards Increased Understanding of Open Data Use for Software Development,exclude,exclude,exclude,exclude
+SP00745,A Review of Use Case-Based Development Effort Estimation Methods in the System Development Context,exclude,exclude,exclude,exclude
+SP00746,Early Software Quality Prediction Based on Software Requirements Specification Using Fuzzy Inference System,exclude,exclude,exclude,exclude
+SP00747,Software mediators as first-class entities of systems-of-systems software architectures,exclude,exclude,exclude,exclude
+SP00748,"Automated Software Test Generation: Some Challenges, Solutions, and Recent Advances",exclude,exclude,exclude,exclude
+SP00749,"Comparing Accuracy Between SVM, Random Forest, K-NN Text Classifier Algorithms for Detecting Syntactic Ambiguity in Software Requirements",exclude,exclude,exclude,exclude
+SP00750,Exploring Intersectional Perspectives in Software Engineering Through Narratives,exclude,exclude,exclude,exclude
+SP00751,A Simple Knowledge Base Software Architecture for Industrial Electrical Machine Design: Application to Electric Vehicle’s In-Wheel Motor,exclude,include,exclude,exclude
+SP00752,Software Engineering in the Cloud,exclude,exclude,exclude,exclude
+SP00753,Feedforward and Feedbackward Approach-Based Estimation Model for Agile Software Development,exclude,exclude,exclude,exclude
+SP00754,Automatic Word Embeddings-Based Glossary Term Extraction from Large-Sized Software Requirements,exclude,exclude,exclude,exclude
+SP00755,Software Development Productivity in Different Sourcing Arrangements,exclude,exclude,exclude,exclude
+SP00756,Chaos-Based Modified Morphological Genetic Algorithm for Effort Estimation in Agile Software Development,exclude,exclude,exclude,exclude
+SP00757,"Integration of Mechanical, Electrical, and Software Development Utilizing Architecture Analysis",exclude,exclude,exclude,exclude
+SP00758,Performing Software Test Oracle Based on Deep Neural Network with Fuzzy Inference System,exclude,exclude,exclude,exclude
+SP00759,Towards Inverse Uncertainty Quantification in Software Development (Short Paper),exclude,exclude,exclude,exclude
+SP00760,Software Architecture and Outsourcing Governance: Raising Thoroughbreds Versus Cultivating Schools of Goldfish,exclude,exclude,exclude,exclude
+SP00761,Temporal Relations of Rough Anti-patterns in Software Development,exclude,exclude,exclude,exclude
+SP00762,Uncertainty in Software Testing,exclude,exclude,exclude,exclude
+SP00763,Defining TestOps: Collaborative Behaviors and Technology-Driven Workflows Seen as Enablers of Effective Software Testing in DevOps,exclude,exclude,exclude,exclude
+SP00764,Peculiarities and Trends of Banking Systems Development,exclude,exclude,exclude,exclude
+SP00765,"Landslide Early Warning System Development Using Statistical Analysis of Sensors’ Data at Tangni Landslide, Uttarakhand, India",exclude,exclude,exclude,exclude
+SP00766,On negative results when using sentiment analysis tools for software engineering research,exclude,exclude,exclude,exclude
+SP00767,Software Engineering of Deceptive Software and Systems,exclude,exclude,exclude,exclude
+SP00768,Uncovering Non-native Speakers’ Experiences in Global Software Development Teams——a Bourdieusian Perspective,exclude,exclude,exclude,exclude
+SP00769,Heterogeneous Graph Neural Network-Based Software Developer Recommendation,exclude,exclude,exclude,exclude
+SP00770,Deja Vu: semantics-aware recording and replay of high-speed eye tracking and interaction data to support cognitive studies of software engineering tasks—methodology and analyses,exclude,exclude,exclude,exclude
+SP00771,A Journey to BSO: Evaluating Earlier and More Recent Ideas of Mario Bunge as a Foundation for Information Systems and Software Development,exclude,exclude,exclude,exclude
+SP00772,CAASCADE: A System for Static Analysis of HPC Software Application Portfolios,exclude,exclude,exclude,exclude
+SP00773,eHealth: A Focus on Software Architectures for Brazilian Public Health,exclude,exclude,exclude,exclude
+SP00774,Rule-Based Extraction of Tuple-Based Service Demand from Natural Language-Based Software Requirement for Automated Service Composition,exclude,exclude,exclude,exclude
+SP00775,Well Begun Is Half Done: How First Respondeners Affect Issue Resolution Process in Open Source Software Development?,exclude,exclude,exclude,exclude
+SP00776,On the Use of Meta-Heuristic Algorithms for Automated Test Suite Generation in Software Testing,exclude,exclude,exclude,exclude
+SP00777,H-TURF: Detecting Optimal Green Software Engineering Skillsets Using TURF Analysis and Hierarchical Cumulative Voting,exclude,exclude,exclude,exclude
+SP00778,A Novel Framework for Integrating Data Mining Techniques to Software Development Phases,exclude,exclude,exclude,exclude
+SP00779,Detecting Outliers in Terms of Errors in Embedded Software Development Projects Using Imbalanced Data Classification,exclude,exclude,exclude,exclude
+SP00780,State of the Art in Secure Software Systems Development,exclude,exclude,exclude,exclude
+SP00781,Power System Development and Economics,exclude,exclude,exclude,exclude
+SP00782,Creating It from SCRATCh: A Practical Approach for Enhancing the Security of IoT-Systems in a DevOps-Enabled Software Development Environment,exclude,exclude,exclude,exclude
+SP00783,Optimized design refactoring (ODR): a generic framework for automated search-based refactoring to optimize object-oriented software architectures,exclude,exclude,exclude,exclude
+SP00784,Implementing Big Data Analytics Through Network Analysis Software Applications in Strategizing Higher Learning Institutions,exclude,exclude,exclude,exclude
+SP00785,RETRACTED ARTICLE: An integrated approach towards automated software requirements elicitation from unstructured documents,exclude,exclude,exclude,exclude
+SP00786,"Empowering Digital Twins with Generative AI: Applications, Case Studies, and Limitations",exclude,exclude,exclude,exclude
+SP00787,Encrypted Machine Learning on Blockchain Using FHEVM: Case Study,include,include,exclude,include
+SP00788,Conceptual Modeling for Semantically-Guided Feature Selection in Machine Learning: A Case Study on Mohs Micrographic Surgery,include,include,include,include
+SP00789,Simulating team dynamics with generative agents: a case study on data science teams from digital platforms,exclude,exclude,exclude,exclude
+SP00790,Decision Tree-Based Artificial Intelligence for Academic Performance in an Educational Institution: A Case Study,exclude,exclude,exclude,exclude
+SP00791,The Development of Predictive Artificial Intelligence Analytics in the Financial Services Sector: A Case Study of Multiple Company,exclude,exclude,exclude,exclude
+SP00792,"Generative Artificial Intelligence Models in Wind Energy Engineering: Advances, Algorithmic Modifications, Applications, Real-World Case Studies and Open Challenges",exclude,exclude,exclude,exclude
+SP00793,"Artificial Intelligence-Driven Digital Twins for Engineering Systems: Methodologies, Algorithms, Techniques, and a Predictive Maintenance Case Study",include,exclude,exclude,exclude
+SP00794,Integration of Artificial Intelligence and Visual Programming Languages Within Infrastructure-Building Information Modeling Workflow: A Case Study,exclude,exclude,exclude,exclude
+SP00795,Identifying and Prioritizing Core Components of Relationship Education Programs: a Case Study of an Artificial Intelligence (AI) Assisted Systematic Review,exclude,exclude,exclude,exclude
+SP00796,Artificial Intelligence in Model-Driven Architecture: A Comprehensive Survey and Context-Aware Framework,exclude,exclude,exclude,exclude
+SP00797,AI Development Model for the Brazilian Justice Ecosystem: A Case Study on the Operational Artificial Intelligence Sandbox Experience at the Public Defender’s Office of Rio de Janeiro (DPRJ),include,include,include,include
+SP00798,Three decades of requirements engineering for artificial intelligence: a retrospective survey and research agenda,exclude,exclude,exclude,exclude
+SP00799,"A Survey on Agentic AI: Applications, Challenges and Evaluation Frameworks",exclude,exclude,exclude,exclude
+SP00800,AI4Research: a survey of artificial intelligence for scientific research,exclude,exclude,exclude,exclude
+SP00801,Developing and Configuring Artificial-Intelligence Systems in Manufacturing: Adoption Insights from a Practitioner Survey,include,include,include,include
+SP00802,Evaluating Large Language Models for Consent Engineering in Data-Driven Applications,exclude,exclude,exclude,exclude
+SP00803,"Intelligent Early Warning and Prevention for Geological Hazards Based on Multi-Source Monitoring Data Fusion with 3D Real Scene Technology and Machine Learning: A Case Study of Fuling District, Chongqing",exclude,exclude,exclude,exclude
+SP00804,RISC-V and machine learning: a survey,exclude,exclude,exclude,exclude
+SP00805,Characterizing the Use of Generative Artificial Intelligence in Software Usability Testing,exclude,exclude,exclude,exclude
+SP00806,"Dual dimensions of artificial intelligence use among medical academia: related knowledge, attitudes and ethical concerns, a national survey, 2025",exclude,exclude,exclude,exclude
+SP00807,"Artificial intelligence in the modern workplace: ethics, entry-level displacement, and the erosion of the career ladder",exclude,exclude,exclude,exclude
+SP00808,A survey of zero-knowledge proof based verifiable machine learning,include,exclude,exclude,exclude
+SP00809,"Evaluation of modeling methods for systems analysis and development (EMMSAD): past, present, and artificial intelligence eras",exclude,exclude,exclude,exclude
+SP00810,"Artificial Intelligence Adoption in Sicilian SMEs: Awareness, Readiness, and Context-Specific Pathways",exclude,exclude,exclude,exclude
+SP00811,TrustFusion AI: A Deep Fusion Architecture for Trusted AI Applications,exclude,include,exclude,exclude
+SP00812,Attacks in Adversarial Machine Learning: A Systematic Survey from the Lifecycle Perspective,exclude,exclude,exclude,exclude
+SP00813,End-Side AI Application Maturity Index System Construction and Measurement Analysis,exclude,exclude,exclude,exclude
+SP00814,A Machine Learning Based Decision Support System for SDLC Model Selection Using Software Project Charter Documents,exclude,exclude,exclude,exclude
+SP00815,A Machine Learning-Based Detection of Test Automation Flakiness,exclude,exclude,exclude,exclude
+SP00816,A systematic survey of artificial intelligence methods for ECG-based cardiovascular disease prediction,exclude,exclude,exclude,exclude
+SP00817,Research on Application of Artificial Intelligence Technology in Scanning Survey of Submerged Container,exclude,exclude,exclude,exclude
+SP00818,Exploring the Use of Artificial Intelligence Tools by Computer Science Students in Solidity Smart Contract Development,exclude,exclude,exclude,exclude
+SP00819,Applied Modified Metaheuristic: Machine Learning Tuned for Software Defect Detection,exclude,exclude,exclude,exclude
+SP00820,Knowledge-guided machine learning in computer vision: A systematic survey and taxonomy (2014-2025),exclude,exclude,exclude,exclude
+SP00821,"Data-centric artificial intelligence in computing education: integrating databases, machine learning, and scalable systems",exclude,exclude,exclude,exclude
+SP00822,Simulator development using natural language: clinician-led innovation through artificial intelligence,exclude,exclude,exclude,exclude
+SP00823,A novel stacking-based ensemble machine learning model for accurate user story effort estimation in scrum,exclude,exclude,exclude,exclude
+SP00824,CAMS + ML: A Model-Based Approach for Context-Aware Applications Powered by Artificial Intelligence,include,include,include,include
+SP00825,A Multimodal Dataset for Neurophysiological and AI Applications,exclude,exclude,exclude,exclude
+SP00826,The Impact of Artificial Intelligence on International Labor Migration Patterns and Workforce Substitution,exclude,exclude,exclude,exclude
+SP00827,Regulating Privacy in AI Decision-Making Systems: A Survey and Simulation of Canada’s Artificial Intelligence and Data Act,exclude,exclude,exclude,exclude
+SP00828,Paving the Future of Intelligent Pavement Defect Detection with Machine Learning: A Comprehensive Survey of Techniques and Applications,exclude,exclude,exclude,exclude
+SP00829,Artificial intelligence as manager: confronting implementation barriers and shaping future research,exclude,exclude,exclude,exclude
+SP00830,"Malicious JavaScript detection using machine learning: a survey of taxonomy, trends, and open challenges",exclude,exclude,exclude,exclude
+SP00831,Engineering and Evaluating a Machine-Learning Monitoring Pipeline for Rare-Event Early Warning: A Reference Architecture and a Four-Layer Evaluation Methodology,include,include,include,include
+SP00832,Human centered artificial intelligence driven cybersecurity for business resilience using bibliometric and qualitative analysis,exclude,exclude,exclude,exclude
+SP00833,Toward a unified governing framework for modern artificial intelligence: a taxonomy-based cross-domain survey,exclude,exclude,exclude,exclude
+SP00834,Artificial intelligence methods for enhancing cybersecurity in Oman: a comprehensive review,exclude,exclude,exclude,exclude
+SP00835,Automated machine learning for test case prioritisation,exclude,exclude,exclude,exclude
+SP00836,Multicriteria VNF placement and chaining with machine learning: a survey and new opportunities for the AHP in decision-making scenarios,exclude,exclude,exclude,exclude
+SP00837,"A Systematic Review of the Usage, Implications and Impacts of Artificial Intelligence in Textile Industry: An Analysis from the Human-Centered Interaction Perspective",exclude,exclude,exclude,exclude
+SP00838,A Framework for Risk Management in Innovative Artificial Intelligence Projects: The COSMIC-Risk Design,exclude,exclude,exclude,exclude
+SP00839,An Interpretable Machine Learning Model to Predict Drug Addiction Among Children in Sri Lanka,exclude,exclude,exclude,exclude
+SP00840,The ethics behind the use of artificial intelligence in architectural design,exclude,exclude,exclude,exclude
+SP00841,Enhancing the Data Science Competency Framework for the Era of Generative AI,exclude,exclude,exclude,exclude
+SP00842,"HCSE Workshop on Balancing Interaction, Artificial Intelligence, and Human Value: Insights and Takeaways",exclude,exclude,exclude,exclude
+SP00843,Artificial Intelligence Based Psychometric Evaluation Using Text and Video Data for Personality Assessment,exclude,exclude,exclude,exclude
+SP00844,Patient perceptions and attitudes towards the use of artificial intelligence in the symptomatic breast unit,exclude,exclude,exclude,exclude
+SP00845,Automated threat defense: a comprehensive survey on red and blue team automation using machine learning techniques,exclude,exclude,exclude,exclude
+SP00846,Human-Centered E-Business Systems Based on Situation Awareness: A Contextual Framework Driven by Artificial Intelligence,include,include,exclude,include
+SP00847,"Data Science Projects: A Systematic Literature Review on Characteristics, Implementation, and Challenges",exclude,include,include,include
+SP00848,Extracting Key Features from Data Science Related Job Offers: A Data-Driven Approach,exclude,exclude,exclude,exclude
+SP00849,Internet of Things and Artificial Intelligence in the Identification of Burnout Syndrome: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00850,Enhancing Process Efficiency: Artificial Intelligence Applications in Small Software Firms,exclude,exclude,exclude,exclude
+SP00851,Is it time to introduce an artificial intelligence curriculum in undergraduate medical education? medical students’ perspectives: a systematic review and meta-analysis,exclude,exclude,exclude,exclude
+SP00852,"Balancing promise and risk: artificial intelligence use, knowledge, and perceptions among speech and language therapists in Türkiye",exclude,exclude,exclude,exclude
+SP00853,The Use of Artificial Intelligence Tools in Higher Education: An Exploratory Analysis,exclude,exclude,exclude,exclude
+SP00854,Toward a Clearer Process for Value Sensitive Artificial Intelligence,exclude,exclude,exclude,exclude
+SP00855,Generative Artificial Intelligence: Powering the Path to Capacity Building and Skill Development in Low-Income Regions,exclude,exclude,exclude,exclude
+SP00856,US-DICOMizer: An Open-Source Tool for Preparing Ultrasound DICOM Data for AI Applications,include,include,exclude,include
+SP00857,Testing Online Machine Learning Programs: A Scenario-Based Approach and Tools,include,include,include,include
+SP00858,AIM review tool: artificial intelligence for smarter systematic review screening,include,exclude,exclude,exclude
+SP00859,Perceptions and predictors of trust in artificial intelligence use: ethical implications and regulatory oversight in Ghana,exclude,exclude,exclude,exclude
+SP00860,Predicting Burnout Index in Professional Women Using Machine Learning and Deep Learning Models Based on Organizational and Psychological Data,exclude,exclude,exclude,exclude
+SP00861,"Artificial intelligence and empathetic communication to enhance learning engagement, motivation, and effectiveness",exclude,exclude,exclude,exclude
+SP00862,The Complexities of AI for Social Good: An Explorative Study on Adversarial Machine Learning to Facilitate Deliberative Decision-Making in Elections,exclude,exclude,exclude,exclude
+SP00863,Ensemble Machine Learning-Based Test Smell Prediction,exclude,exclude,exclude,exclude
+SP00864,Need for Explainable Artificial Intelligence in Presentation Attack Detection: An Expanded Survey with Emphasis on Fingerprint Biometrics,exclude,exclude,exclude,exclude
+SP00865,Personality and secure & risky behaviors: a hybrid SEM and machine learning approach,exclude,exclude,exclude,exclude
+SP00866,Selected applications of artificial intelligence and machine learning in metal additive manufacturing,exclude,exclude,exclude,exclude
+SP00867,Integrating Artificial Intelligence and Smart Materials into Critical Infrastructures,exclude,exclude,exclude,exclude
+SP00868,Performance Support in the Age of Artificial Intelligence,exclude,exclude,exclude,exclude
+SP00869,Are EU Manufacturing SMEs Ready for AI-Ethics? An Exploratory Study of Real-Life AI Applications,exclude,exclude,exclude,exclude
+SP00870,Technological Mediation in Emotional Literacy: Evaluation of Artificial Intelligence Agents in the EMOCREA Project,exclude,exclude,exclude,exclude
+SP00871,Integration of Data Science Projects in Enterprise Architecture Modeling,exclude,exclude,exclude,exclude
+SP00872,A Study on Users’ Privacy Risks and Disclosure Behaviors in Generative Artificial Intelligence Platforms,exclude,exclude,exclude,exclude
+SP00873,MultiLA - An Authoring and Learning Analytics Tool for E-Learning Applications in Data Science Education,exclude,exclude,exclude,exclude
+SP00874,Medicine digital transformation: evidence from Chinese physicians on generative artificial intelligence implementation and challenges,exclude,exclude,exclude,exclude
+SP00875,Artificial intelligence-assisted design management model with a human-centered approach,exclude,exclude,exclude,exclude
+SP00876,"Conversational artificial intelligence for pre-procedural patient preparation: implementation, validation and patient satisfaction",exclude,exclude,exclude,exclude
+SP00877,"Survey on Non-invasive Glucose Monitoring System Using NIR Spectroscopy, IoT, and Machine Learning",exclude,exclude,exclude,exclude
+SP00878,"Understanding invisible consent in artificial intelligence and addressing ethical gaps through the development of dynamic, user-centric consent models",exclude,include,exclude,exclude
+SP00879,Rethinking Software Ethics in the Age of Artificial Intelligence,exclude,exclude,exclude,exclude
+SP00880,Evaluation of basic life support practice skills based on artificial intelligence technology: system construction and evaluation equivalence validation,exclude,exclude,exclude,exclude
+SP00881,Applications of generative artificial intelligence in chronic pain: a scoping review,exclude,exclude,exclude,exclude
+SP00882,Integrating Artificial Intelligence into Engineering Education to Enhance Professional Foreign Language Communication,exclude,exclude,exclude,exclude
+SP00883,Digital Platform for Livestock Sector: An Opportunity in Artificial Intelligence Era,exclude,exclude,exclude,exclude
+SP00884,Artificial intelligence chatbots versus dentists: a comparative knowledge assessment on traumatic dental injury management,exclude,exclude,exclude,exclude
+SP00885,Configuring Artificial Intelligence capabilities for business model innovation in earth observation SMEs: insights from the European Space Industry,exclude,exclude,exclude,exclude
+SP00886,Trailblazer: A Machine Learning Augmented Destination Management System,exclude,include,exclude,exclude
+SP00887,Analyzing the impact of LLMs in Data Science lifecycle: a systematic mapping study,exclude,include,exclude,exclude
+SP00888,Artificial intelligence applications in education: ChatGPT supported development of career promotion content,exclude,exclude,exclude,exclude
+SP00889,Artificial Intelligence Enabled Traffic Management: Organizational Determinants and Technology Performance,exclude,exclude,exclude,exclude
+SP00890,Software Quality in Machine Learning Systems: A Scoping Review of Smells and Antipatterns,include,include,include,include
+SP00891,Making large language models reliable data science programming copilots for biomedical research,include,include,exclude,include
+SP00892,Artificial intelligence innovations challenges and emerging trends in engineering education,exclude,exclude,exclude,exclude
+SP00893,"Artificial intelligence, climate resilience, and indigenous knowledge in environmental governance",exclude,exclude,exclude,exclude
+SP00894,Load Testing for Machine Learning Model Serving Systems at Scale,include,include,include,include
+SP00895,A Contextualised Framework for the Integration of Artificial Intelligence Literacy into Higher Education Digital Literacy Courses in Developing Countries,exclude,exclude,exclude,exclude
+SP00896,Orchestrating Artificial Intelligence Functions,include,include,include,include
+SP00897,Bridging Minds: How Agile Principles Foster Interdisciplinary Collaboration in Medical Data Science,exclude,exclude,exclude,exclude
+SP00898,Investigating the impact of project managers’ intention of generative artificial intelligence on project success with the moderating role of employee upskilling,exclude,exclude,exclude,exclude
+SP00899,Artificial intelligence predictor of circular economy actions in the social economy,exclude,exclude,exclude,exclude
+SP00900,Rigorous Viability Assessment of Machine Learning Projects,include,include,include,include
+SP00901,"The role of artificial intelligence-driven communication, engagement, and regulatory environment in fostering sustainable creative work behavior",exclude,exclude,exclude,exclude
+SP00902,Artificial intelligence and digital transformation for sustainable supply chain performance,exclude,exclude,exclude,exclude
+SP00903,Feature Selection for Commercialising Machine Learning-Based Source Code Bad Smell Detection,exclude,exclude,exclude,exclude
+SP00904,Human–artificial intelligence collaboration for comanaging epilepsy in real time,exclude,exclude,exclude,exclude
+SP00905,Job applicants’ perceptions of artificial intelligence (AI)-enabled applicant screening: insights from statistical discrimination theory,exclude,exclude,exclude,exclude
+SP00906,Analyzing and redesigning deployment pathways for internally developed artificial intelligence tools in clinical education and health research,include,include,include,include
+SP00907,Predictive models for inventory optimization: a machine learning application for demand forecasting at a construction supplies distributor,include,include,include,include
+SP00908,The times they are AI-changin: my personal experience with artificial intelligence,exclude,exclude,exclude,exclude
+SP00909,"Datasets, bias, licenses, and terms of use: A large and longitudinal study on the documentation of hugging face machine learning models",include,include,include,include
+SP00910,A Machine Learning Framework for Detecting Usability Issues in Mobile App Reviews,exclude,exclude,exclude,exclude
+SP00911,Thematic analysis with open-source generative AI and machine learning: a new method for inductive qualitative codebook development,exclude,exclude,exclude,exclude
+SP00912,Ambient artificial intelligence scribes in urology: a pilot evaluation of user experience and clinical efficiency gains,exclude,exclude,exclude,exclude
+SP00913,AI-Augmented Data Science Pipelines for Holistic Business Transformation,include,include,exclude,include
+SP00914,Artificial intelligence (AI) for virtual reality exposure therapy (VRET): A systematic review,exclude,exclude,exclude,exclude
+SP00915,PhD Proposal: Ontologies and Artificial Intelligence for Privacy Assessment in the Internet of Everything,exclude,exclude,exclude,exclude
+SP00916,A Machine Learning Approach to Automated Risk Assessment and Data-Driven Corrective Action Generation for Occupational Safety,exclude,exclude,exclude,exclude
+SP00917,Advancing data science research education in Africa through datathon-driven innovations,exclude,exclude,exclude,exclude
+SP00918,Exploring Artificial Intelligence (AI) in Higher Education: Assessing Students Perceptions of Its Benefits and Challenges in Morocco,exclude,exclude,exclude,exclude
+SP00919,Integrating PDCA and CRISP-DM: A Design Science Framework for Quality Assurance and Control in Data Science Projects,exclude,exclude,exclude,exclude
+SP00920,The Interconnection Between Artificial Intelligence (AI) and the Film Industry,exclude,exclude,exclude,exclude
+SP00921,Integrating Artificial Intelligence-Driven Principles in Enhancing Water Management: Assessing the Prospects and Challenges in Achieving Water Security in South Africa,exclude,exclude,exclude,exclude
+SP00922,Artificial intelligence literacy and readiness among neonatal nurses: a structural equation modeling study,exclude,exclude,exclude,exclude
+SP00923,Community-Driven Data Science Practices,exclude,exclude,exclude,exclude
+SP00924,Development of an artificial intelligence (AI) governance and ethics policy: first application for the introduction of AI systems at a German University Hospital,exclude,exclude,exclude,exclude
+SP00925,The legal and ethical dimensions of artificial intelligence in managing medical records in Oman,exclude,exclude,exclude,exclude
+SP00926,Machine learning based thermal response study of university students under summer outdoor military training,exclude,exclude,exclude,exclude
+SP00928,FAITH: Fault Anomaly Identification Using Machine Learning for Trusted Healthcare IoT,exclude,exclude,exclude,exclude
+SP00929,Interactive Artificial Intelligence-Based System for Early Detection and Management of Social Crises in People with ASD,include,include,include,include
+SP00930,"Artificial Intelligence in Radiology: Attitudes, Understanding, and Needs of the Community in Ireland",exclude,exclude,exclude,exclude
+SP00931,Development of artificially intelligent tool for analysis and prediction of myopia progression among school-going children,exclude,exclude,exclude,exclude
+SP00932,Artificial Intelligence as a Driver for the Digital Transformation of Business Models,exclude,exclude,exclude,exclude
+SP00933,"The labor theory of value in the era of artificial intelligence and digital platforms: challenges, innovations, and new mechanisms",exclude,exclude,exclude,exclude
+SP00934,Smart artificial intelligence (AI) fuelled metaverse technologies leading to digital marketing innovation and sustainable financial performance,exclude,exclude,exclude,exclude
+SP00935,"Artificial intelligence meets LCA: a critical analysis from technical, ethical, and organizational perspectives",exclude,exclude,exclude,exclude
+SP00936,Artificial Intelligence (AI) Literacy Education for University Students: Interactive Teaching Activities,exclude,exclude,exclude,exclude
+SP00937,Machine learning of digital traces to detect risk for behavioural addictions online,exclude,exclude,exclude,exclude
+SP00938,Trust in Artificial Intelligence: The Influence of Professional Experience on the Calibration of Trust,exclude,exclude,exclude,exclude
+SP00939,Development and Usability Evaluation of an Artificial Intelligence-Based Application for Sleep Quality Characterization in University Students,exclude,exclude,exclude,exclude
+SP00940,SecMLOps: A comprehensive framework for integrating security throughout the machine learning operations lifecycle,include,include,include,include
+SP00941,Artificial Intelligence and Tribal Knowledge Systems: Exploring Pathways for Protection Within Indigenous Communities of India and Beyond,exclude,exclude,exclude,exclude
+SP00942,Design and Evaluation of a Traffic Accident Risk Simulation System Based on Virtual Reality and Artificial Intelligence Technologies,exclude,exclude,exclude,exclude
+SP00943,Contemporary Applications of Artificial Intelligence in Dentistry: A Review,exclude,exclude,exclude,exclude
+SP00944,Strategic Artificial Intelligence Learning (SAIL): Designing a Platform for Increasing AI Literacy,exclude,exclude,exclude,exclude
+SP00945,An alternative path for artificial intelligence in Africa,exclude,exclude,exclude,exclude
+SP00946,Identifying conceptual dimensions of trust in artificial intelligence from qualitative content analysis of open-ended responses,exclude,exclude,exclude,exclude
+SP00947,Harnessing artificial intelligence in plant breeding: innovations in digital phenotyping and breeding methodologies,exclude,exclude,exclude,exclude
+SP00948,Artificial Intelligence for Public Use,exclude,exclude,exclude,exclude
+SP00949,Serverless Orchestration of Quantum Machine Learning Workflows in the Cloud,include,include,include,include
+SP00950,Machine Learning Models for Employment Demand Forecasting in a DevOps-Driven Digital Economy,exclude,exclude,exclude,exclude
+SP00951,Artificial Intelligence and Digital Twins for the Design of Cognitive Healthcare Buildings,exclude,exclude,exclude,exclude
+SP00952,Meta-synthesis of global cases for the adaption stages of artificial intelligence systems into university practices,exclude,include,exclude,exclude
+SP00953,Development and Deployment of a Machine Learning-Based Threat Detection System to Enhance Cybersecurity at State University,exclude,exclude,exclude,exclude
+SP00954,Risk classification of hand-arm vibration exposure using machine learning for occupational health protection,exclude,exclude,exclude,exclude
+SP00955,Supporting Teaching and Learning in Green Entrepreneurship with Generative Artificial Intelligence,exclude,exclude,exclude,exclude
+SP00956,Beyond black boxes and the AI sublime: critically assessing the code behind commonly used machine learning models,exclude,exclude,exclude,exclude
+SP00957,Large language models and generative artificial intelligence in endodontics: a scoping review,exclude,exclude,exclude,exclude
+SP00958,Synthesizing behavioural models of cyber-physical systems using automata learning and statistical machine learning,exclude,exclude,exclude,exclude
+SP00959,Disruptive innovation: A Systematic Review of the Impact of Generative Artificial Intelligence (AI) on Cybersecurity,exclude,exclude,exclude,exclude
+SP00961,"Knowledge, attitudes, perceptions, and utilization of artificial intelligence in higher education among university students in Mogadishu, Somalia",exclude,exclude,exclude,exclude
+SP00962,Energy-Aware Placement of AI Applications in an Edge-Cloud Continuum with Neuromorphic Chips for Steel Scrap Classification,include,exclude,exclude,exclude
+SP00963,Academic early warning model based on machine learning and model application,exclude,exclude,exclude,exclude
+SP00964,Artificial Intelligence in Transportation: A Meta Review,exclude,exclude,exclude,exclude
+SP00965,Explainable artificial intelligence for web application threat detection: a systematic review,exclude,exclude,exclude,exclude
+SP00966,The Ethical Implications of Artificial Intelligence in Accounting and Auditing: A Systematic Literature Review,exclude,exclude,exclude,exclude
+SP00967,Application of Artificial Intelligence in Drought Assessment and Monitoring: a Review,exclude,exclude,exclude,exclude
+SP00968,"Exploring Students’ Perceptions, Ethical Beliefs, and Practices on the Use of Artificial Intelligence (AI) in Education",exclude,exclude,exclude,exclude
+SP00969,"Human Digital Twins and Hybrid Human-Artificial Intelligence: Building Trustworthy, Collaborative, and Human-Centered Environments to Foster Student Engagement and Learning Outcomes",exclude,exclude,exclude,exclude
+SP00970,Unleashing potential: assessing Africa’s readiness for the data science revolution to impact health,exclude,exclude,exclude,exclude
+SP00971,Artificial Intelligence: A Game-Changer for Fashion Illustration,exclude,exclude,exclude,exclude
+SP00972,Harnessing Machine Learning and Electronic Health Record Data to Improve Asthma Management,exclude,exclude,exclude,exclude
+SP00973,Explainable Artificial Intelligence in Digital Ecosystems in Research and Education,exclude,exclude,exclude,exclude
+SP00974,Machine Learning-Based Flood Prediction: A Tertiary Study,exclude,exclude,exclude,exclude
+SP00975,Artificial intelligence for industrial wastewater treatment advancing technologies addressing challenges and enabling future applications,exclude,exclude,exclude,exclude
+SP00976,Explainable Artificial Intelligence in Critical Interactive Systems: Opportunities and Challenges,exclude,exclude,exclude,exclude
+SP00977,Towards a FAIR Data Management Framework for Ontology-Driven Explainable Machine Learning,include,include,include,include
+SP00978,Development of a Learning Data Dictionary for Artificial Intelligence Digital Textbooks,exclude,exclude,exclude,exclude
+SP00979,Introducing Mechatronics and Mechanical Engineering Students to the Use of Artificial Intelligence Through Machine Learning Tools,exclude,exclude,exclude,exclude
+SP00980,Artificial Intelligence in Project Management: Systematic Literature Review and Bibliometric Analysis,exclude,exclude,exclude,exclude
+SP00981,"Application of Artificial Intelligence Through Python for Recognition by Typing, Voice and Image in the Structural Analysis of the Behavior of Prestressed Concrete Beams of a Multifamily Building",exclude,exclude,exclude,exclude
+SP00982,"Artificial intelligence and machine learning in robotic, teleoperated, and remote surgery: a bibliometric and knowledge mapping analysis (2015–2025)",exclude,exclude,exclude,exclude
+SP00983,Robust Model for Automatic Detection of Confidential Information in GitHub Repositories Using Machine Learning Techniques,exclude,exclude,exclude,exclude
+SP00984,Smart Job Application Assistant: A Cognitive Job Recommendation System Using NLP and Machine Learning,exclude,exclude,exclude,exclude
+SP00985,Artificial intelligence and machine learning in autonomous driving: current trends and future directions: a review,exclude,exclude,exclude,exclude
+SP00986,Exploring Next-Generation Numbers for Generative Artificial Intelligence,include,include,exclude,include
+SP00987,Artificial intelligence enabled behavior modeling and dual-task performance analysis of cloud-native software with fused multi-source heterogeneous data,exclude,exclude,exclude,exclude
+SP00988,A human centered framework for translating machine learning diagnostic evidence into clinical practice guidelines,exclude,include,exclude,exclude
+SP00989,Health monitoring by integrating explainable artificial intelligence and social internet of things,exclude,exclude,exclude,exclude
+SP00990,System Design and Analysis for Machine Learning Models Using Continuous Integration and Continuous Development (CI/CD),exclude,exclude,exclude,exclude
+SP00991,A guide for prompt rate of penetration prediction using machine learning models with comparative analysis,exclude,exclude,exclude,exclude
+SP00992,Predictive Modeling of Brain Strokes Using Machine Learning,exclude,exclude,exclude,exclude
+SP00993,"Artificial Intelligence for Elderly Fall Detection: State-of-the-art Methods, Applications and Challenges",exclude,exclude,exclude,exclude
+SP00994,Artificial Intelligence in a Few Fragments,exclude,exclude,exclude,exclude
+SP00995,Impact of Online Education: an Artificial Intelligence-Based analysis,exclude,exclude,exclude,exclude
+SP00996,Artificial Intelligence for the Automated Measurement of Hiatal Dimensions,exclude,exclude,exclude,exclude
+SP00997,Artificial Intelligence for Forecasting Winter Wheat Yield and Crop Quality,exclude,exclude,exclude,exclude
+SP00998,"A systematic review of artificial intelligence, machine learning, and environment–social–governance in marketplace lending",exclude,exclude,exclude,exclude
+SP00999,A Systematic Analysis on the Effective Employment of Machine Learning Techniques in Approval Systems,exclude,exclude,exclude,exclude
+SP01000,Security Evaluation of Healthcare Mobile Application: The Role of Explainable Artificial Intelligence,exclude,exclude,exclude,exclude
+SP01001,"Explainable Artificial Intelligence in Drug Discovery and Healthcare: A Comprehensive Review of Integrative Machine Learning Models, Biomedical Applications, and Clinical Translation Issues",exclude,exclude,exclude,exclude
+SP01002,"Artificial intelligence-enabled 5D BIM for reliable quantity take-off and construction cost estimation: a critical review of semantic integration, model validation, and interoperability",exclude,exclude,exclude,exclude
+SP01003,Cognitive and artificial intelligence evaluation framework,include,include,exclude,include
+SP01004,Understanding Awareness of Biases and Mitigation Strategies in AI Applications,exclude,exclude,exclude,exclude
+SP01005,Towards Practical Privacy-Preserving AI: Applications of Fully Homomorphic Encryption in Learning Models,exclude,exclude,exclude,exclude
+SP01006,A Mobile-Based Machine-Learning Model for Predicting Maintenance of Dental Machines for Health Facilities: A Case of Ministry of Health in Uganda,exclude,exclude,exclude,exclude
+SP01007,Hooked despite the pain: unraveling the paradox of perceived artificial intelligence frustration and continuance intention,exclude,exclude,exclude,exclude
+SP01008,A comprehensive review of the changing landscape of academic dishonesty in automated proctoring in the era of artificial intelligence,exclude,exclude,exclude,exclude
+SP01009,Exploring Pathways for Tourism Management Programs in Vocational Colleges in the Context of Artificial Intelligence,exclude,exclude,exclude,exclude
+SP01010,"Assessing Computational Thinking in Artificial Intelligence Training Context: Design Principles, Content Validation, and Pilot Testing",exclude,exclude,exclude,exclude
+SP01011,An Exploratory Machine Learning Approach for Mental–Health Related Text Classification,exclude,exclude,exclude,exclude
+SP01012,Factors Affecting the Implementation of Artificial Intelligence in Construction Management in Vietnam,exclude,exclude,exclude,exclude
+SP01013,Artificial intelligence in pediatric allergic diseases: what the clinician needs to know,exclude,exclude,exclude,exclude
+SP01014,Integrating machine-learning-enabled hand tracking and rule-based automated assessment into ICSI simulation training: development and validation of a browser-based platform,exclude,exclude,exclude,exclude
+SP01015,AI and machine learning for early identification of eating disorders: a narrative review and Indian contextual insights,exclude,exclude,exclude,exclude
+SP01016,Machine Learning and Cyber Physical Systems for Rock Mass Classification: A Critical Review,exclude,exclude,exclude,exclude
+SP01017,Cohort-level growth modeling of ethical engagement with artificial intelligence in education,exclude,exclude,exclude,exclude
+SP01018,A Privacy-Preserving Framework Enhancing University Student Engagement Using Machine Learning and Gamification,exclude,exclude,exclude,exclude
+SP01019,"Civil engineering in the age of artificial intelligence: state of the art of breakthrough, innovation, and intelligent design",exclude,exclude,exclude,exclude
+SP01020,Common sense testing and sanity checks in machine learning,exclude,exclude,exclude,exclude
+SP01021,Thriving in Uncertainty: Strategic Foresight and Artificial Intelligence in SMEs,exclude,exclude,exclude,exclude
+SP01022,Leveraging artificial intelligence and digital terrain models for active and inactive landslide detection,exclude,exclude,exclude,exclude
+SP01023,Detection of Stress in IT Employees Using Machine Learning,exclude,exclude,exclude,exclude
+SP01024,Adversarial vulnerabilities and mitigations in unsupervised machine learning: a systematic review,exclude,exclude,exclude,exclude
+SP01025,Image-Based Search and Data Collection: An Integrated Approach Using Machine Learning and Web Scraping,exclude,exclude,exclude,exclude
+SP01027,"Pioneering Advances in AI, Machine Learning, and Big Data Analytics: A Review",exclude,exclude,exclude,exclude
+SP01028,Predicting guide dog career success using machine learning and large language models,exclude,exclude,exclude,exclude
+SP01029,Advances in artificial intelligence: a review for the creative industries,exclude,exclude,exclude,exclude
+SP01030,A Simple Review of Artificial Intelligence and Machine Learning Applications in Petroleum Engineering,exclude,exclude,exclude,exclude
+SP01031,The Impact of Artificial Intelligence on the Workplace-Insight from North Macedonia’s IT Sector,exclude,exclude,exclude,exclude
+SP01032,"Artificial intelligence in mechanical engineering: foundations, opportunities, challenges, and responsibilities",exclude,exclude,exclude,exclude
+SP01033,RANQSAR: a standalone open-source application for reproducible machine learning-based QSAR analysis,include,include,include,include
+SP01034,Using Artificial Intelligence to Create a Web Application Security Knowledge Assessment System,include,exclude,exclude,exclude
+SP01035,Prediction of Vulnerabilities in Financial Sector Using Machine Learning,exclude,exclude,exclude,exclude
+SP01036,The AI Ethical Dilemma: A Multi-framework Analysis of Moral Agency and Responsibility in Artificial Intelligence Systems,exclude,exclude,exclude,exclude
+SP01037,The Rise of AI in Asia: Examining Relationships Between Artificial Intelligence Adoption and Social Capacity Building,exclude,exclude,exclude,exclude
+SP01038,Machine learning-assisted abstract screening on learning analytics: a step-by-step tutorial,exclude,exclude,exclude,exclude
+SP01039,Artificial intelligence and accounting task performance in public sector institutions through the mediating role of ethical issues in Palestine and Jordan,exclude,exclude,exclude,exclude
+SP01040,"Validation, ethics, and lifecycle governance of AI and machine learning in GxP applications: a comparative regulatory analysis and integrated framework",exclude,exclude,exclude,exclude
+SP01041,Ensemble Machine Learning and Explainable AI for Defect Prediction in Safety-Critical Aerospace Software,exclude,exclude,exclude,exclude
+SP01042,A Human-Centric Decision Framework for Selecting Artificial Intelligence Collaboration Strategies Under Uncertainty in Industry 5.0,exclude,exclude,exclude,exclude
+SP01043,HCS-AI: Human-Centered Artificial Intelligence for sustainable and ethical societies,exclude,exclude,exclude,exclude
+SP01044,Impact of using artificial intelligence as a second reader in breast screening including arbitration,exclude,exclude,exclude,exclude
+SP01045,Artificial Intelligence Enhancing E-Commerce,exclude,exclude,exclude,exclude
+SP01046,Send charcoal in snowy weather: Artificial intelligence and organizational resilience,exclude,exclude,exclude,exclude
+SP01047,Artificial intelligence for piping and instrumentation diagrams: a review and perspective,exclude,exclude,exclude,exclude
+SP01048,Leveraging Artificial Intelligence for Personalized Learning in Modern Classrooms: Opportunities and Challenges,exclude,exclude,exclude,exclude
+SP01049,Potential and pitfalls of artificial intelligence to address disparities in epilepsy,exclude,exclude,exclude,exclude
+SP01050,Generative and agentic artificial intelligence for network intrusion detection: a systematic literature review,exclude,exclude,exclude,exclude
+SP01051,Artificial intelligence approaches for diabetes management a critical review of models evidence and challenges,exclude,exclude,exclude,exclude
+SP01052,Bridging Fields of Practice: How Boundary Objects Enable Collaboration in Data Science Initiatives,exclude,exclude,exclude,exclude
+SP01053,Research on Early Warning of Comprehensive Quality Assessment of College Students Based on Machine Learning,exclude,exclude,exclude,exclude
+SP01054,"Artificial Intelligence in Drug Discovery and Pharmaceutical Development: Machine Learning Approaches for Molecular Design, Nanomedicine, and Precision Therapeutics",exclude,exclude,exclude,exclude
+SP01055,SDG driven carbon aware machine learning model recommendation framework,include,include,exclude,include
+SP01056,"Artificial intelligence-driven design and deployment of autonomous eVTOL drones for urban air mobility: a comprehensive review of challenges, technologies, and integration strategies",exclude,exclude,exclude,exclude
+SP01057,Pre-generative AI Perspectives: Risk and Promise in Vietnam’s State Media Narratives on Artificial Intelligence (2016–2022),exclude,exclude,exclude,exclude
+SP01058,Integrating artificial intelligence into neo-ecological theory,exclude,exclude,exclude,exclude
+SP01059,"A Personalized Brain Atlas for Everyone: Unlocking New Frontiers for Individuals, Humanity, Science, and Artificial Intelligence",exclude,exclude,exclude,exclude
+SP01060,Tiny Machine Learning for Resource Constraints Devices,exclude,exclude,include,exclude
+SP01061,An evaluation of artificial intelligence assisted prostate biopsy reporting in the Articulate Pro study,exclude,exclude,exclude,exclude
+SP01062,From Static Efficiency to Predictive Intelligence: A Review of Data Envelopment Analysis Integrated with Machine Learning,exclude,exclude,exclude,exclude
+SP01063,A comprehensive review of artificial intelligence in transportation research,exclude,exclude,exclude,exclude
+SP01064,Modeling of Autonomous Artificial Intelligence Systems for Corporate Management,exclude,exclude,exclude,exclude
+SP01065,Mitigating cyberattacks on autonomous vehicles: a comprehensive review of Generative Artificial Intelligence defense techniques,exclude,exclude,exclude,exclude
+SP01066,Application of artificial intelligence to revive numerical studies of fluid motion in a curved pipe,exclude,exclude,exclude,exclude
+SP01067,The impact of artificial intelligence-based emotional support tools on anxiety and stress levels in high-risk pregnant women,exclude,exclude,exclude,exclude
+SP01068,Utilizing Artificial Intelligence (AI)-Assisted Digital Modelling for Modern Chinese Qipao 3D Visualization,exclude,exclude,exclude,exclude
+SP01069,Target variable granularity for IoT anomaly detection: a machine learning approach using the bot-IoT dataset,exclude,exclude,exclude,exclude
+SP01070,The transformative and turbulent integration of artificial intelligence in clinical trials: a critical review,exclude,exclude,exclude,exclude
+SP01071,The use of artificial intelligence in decision-making: evidence from the effectiveness of corporate tax strategies,exclude,exclude,exclude,exclude
+SP01072,Integrating machine learning and artificial intelligence in the management of Acinetobacter infections: a narrative review,exclude,exclude,exclude,exclude
+SP01073,Sustainability-oriented conceptual design of manufacturing components based on machine learning model,exclude,exclude,exclude,exclude
+SP01074,A scoping review of silent trials for medical artificial intelligence,exclude,include,exclude,exclude
+SP01075,Artificial intelligence-based setup planning expert system for 3-axis and 4-axis machining for Industry 4.0,exclude,exclude,exclude,exclude
+SP01076,Generative Artificial Intelligence and Distributive Epistemic Justice,exclude,exclude,exclude,exclude
+SP01077,The impact of vibe coding on students’ programming self-efficacy and attitudes toward artificial intelligence,exclude,exclude,exclude,exclude
+SP01078,Machine Learning-Driven UAVs for Autonomous Fruit Ripeness Detection and Mapping in Precision Orcharding,exclude,exclude,exclude,exclude
+SP01079,"Artificial Intelligence Facets and System-Level Properties as Drivers of Use: A Critical Review, Research Framework and Agenda",exclude,exclude,exclude,exclude
+SP01080,The convergence of machine learning and data assimilation in Earth system science,exclude,exclude,exclude,exclude
+SP01081,"Initiatives, outcomes, benefits, and challenges of integrating artificial intelligence in Ethiopian education: a scoping review",exclude,exclude,exclude,exclude
+SP01082,"Artificial intelligence capability, CEO-TMT interface and corporate innovation failure",exclude,exclude,exclude,exclude
+SP01083,Towards Fair Machine Learning Software: Understanding and Addressing Model Bias Through Counterfactual Thinking,include,include,include,include
+SP01084,Semantic Systematic Review of Artificial Intelligence-Based Maturity Models for Teaching Feedback in Higher Education,exclude,exclude,exclude,exclude
+SP01085,The Role of Interpreters in Supporting Resilience and Implications for Artificial Intelligence,exclude,exclude,exclude,exclude
+SP01086,"Accountability in Artificial Intelligence (AI) Projects: System Capabilities, Delivery Pressures, and the Limits of Role-Based Governance",exclude,include,include,include
+SP01087,Technological Role Classifier in Computer Science by Analyzing Psychological Profiles and Technical Skills with Machine Learning and Deep Learning,exclude,exclude,exclude,exclude
+SP01088,A comprehensive review of artificial intelligence techniques in the optimization of refrigeration system parameters,exclude,exclude,exclude,exclude
+SP01089,Artificial Intelligence and Audit Transformation: Insights from Moroccan Chartered Accountants,exclude,exclude,exclude,exclude
+SP01090,Artificial intelligence versus traditional software in PLS-SEM: data analysis with smart PLS and ChatGPT,exclude,exclude,exclude,exclude
+SP01091,"A PRISMA-based Systematic Review of Artificial Intelligence in Healthcare, its Applications and Challenges",exclude,exclude,exclude,exclude
+SP01092,Integrating geophysics and machine learning for soil compaction estimation in agriculture,exclude,exclude,exclude,exclude
+SP01093,A Systematic Review on Advancements in Malware Detection Using Artificial Intelligence Frameworks,exclude,exclude,exclude,exclude
+SP01094,Systematic review of machine learning models for plant and leaf disease detection and classification,exclude,exclude,exclude,exclude
+SP01095,Detection of Stress Levels in University Students from Electrophysiological Signals Using Machine Learning Techniques,exclude,exclude,exclude,exclude
+SP01096,AI interaction: a philosophical view on the interaction of artificial intelligence with the surrounding world,exclude,exclude,exclude,exclude
+SP01097,"Digital health technologies in medicine: evidence, artificial intelligence integration, and ethical challenges",exclude,exclude,exclude,exclude
+SP01098,The meaningful-rote dimension in learning and the deepening crisis concerning artificial intelligence,exclude,exclude,exclude,exclude
+SP01099,Artificial Intelligence and Law: Navigating the Convergence of Subsets,exclude,exclude,exclude,exclude
+SP01100,A Taxonomy of Dataset Changes for Supporting Machine Learning Pipeline Evolution,include,include,include,include
+SP01101,Advancing Responsible Artificial Intelligence Ecosystems in African Higher Education Institutions: A Roadmap for Inclusive Growth and Sustainable Development,exclude,exclude,exclude,exclude
+SP01102,Harnessing Artificial Intelligence for Enhanced Crisis Management and Security: Implications and Challenges in the UAE,exclude,exclude,exclude,exclude
+SP01103,Exploring the integration of extended reality (XR) and artificial intelligence (AI) for remote STEM education and assessment,exclude,exclude,exclude,exclude
+SP01104,Artificial intelligence in pediatric pain: a systematic review,exclude,exclude,exclude,exclude
+SP01105,Research on Educational Innovation Paths of Generative Artificial Intelligence in Children’s Programming,exclude,exclude,exclude,exclude
+SP01106,Exploring Machine Learning Techniques for the Detection and Multi-Label Classification of Smart Contract Vulnerabilities,exclude,exclude,exclude,exclude
+SP01107,Adversarial resilience in cloud based machine learning: a unified framework for robust threat detection and forecasting,exclude,exclude,exclude,exclude
+SP01108,Mental health interventions: an integrated system based on generative artificial intelligence and virtual reality,exclude,exclude,exclude,exclude
+SP01109,A Review of Areas of Artificial Intelligence Application in Railway Systems,exclude,exclude,exclude,exclude
+SP01110,Ethical Challenges and Opportunities in Artificial Intelligence: A Comprehensive Exploration,exclude,exclude,exclude,exclude
+SP01111,From resistance to redirection: a judo-inspired strategic review of artificial intelligence in hearing rehabilitation,exclude,exclude,exclude,exclude
+SP01112,Novel hybrid machine learning-based prediction of building space heating load: a comprehensive study,exclude,exclude,exclude,exclude
+SP01113,A Comprehensive Review on Swarm Intelligence and Machine Learning Based Diagnostic Techniques for Automated Disease Diagnosis,exclude,exclude,exclude,exclude
+SP01114,Enhancing Introduction to Computer and Data Science Based on Python Course Using Gen AI,exclude,exclude,exclude,exclude
+SP01115,Artificial Intelligence: Tool for the Development of Research Skills in Higher Education Students,exclude,exclude,exclude,exclude
+SP01116,AI-Powered Career Guidance: Enhancing Student Workforce Readiness through Machine Learning and Large Language Models,exclude,exclude,exclude,exclude
+SP01117,An integrated framework for autonomous near-real-time water quality monitoring using a solar-powered unmanned surface vehicles and artificial intelligence,exclude,exclude,exclude,exclude
+SP01118,The Replicant Will See You Now: Artificial Intelligence and the Right to a Human Physician,exclude,exclude,exclude,exclude
+SP01119,Artificial intelligence for pediatric rare disease diagnosis: a multimethod study integrating published evidence and clinician interviews,exclude,include,exclude,exclude
+SP01120,The Impact of Artificial Intelligence Technologies on the Honest Representation of Financial Data in Jordanian Commercial Banks,exclude,exclude,exclude,exclude
+SP01121,Modeling Drivers’ Situation Awareness During Takeover Using Machine Learning and Explainable AI,exclude,exclude,exclude,exclude
+SP01122,Driving the change: artificial intelligence and Web3 technologies as enablers of smart circular and resilient supply chains,exclude,exclude,exclude,exclude
+SP01123,"PyLowThermHe: An integrated Python platform for low-temperature thermochronology data management, analysis, and machine learning",exclude,exclude,exclude,exclude
+SP01124,The unknown-known trap: navigating invisible expertise boundaries in machine learning,exclude,include,exclude,exclude
+SP01125,"Artificial intelligence and the ""natural person"" criterion in patent inventorship",exclude,exclude,exclude,exclude
+SP01126,Security and Privacy Challenges in Embedded Machine Learning,exclude,exclude,exclude,exclude
+SP01127,"Ethics of Artificial Intelligence in Business: Challenges, Applications and Pathways for Responsible Innovation",exclude,exclude,exclude,exclude
+SP01128,The Role of Artificial Intelligence in the Economic and Financial Sustainability of Local Authorities. The Italian Context,exclude,exclude,exclude,exclude
+SP01129,Scientific evidence of commercial artificial intelligence products for pulmonary nodule assessment on CT scans: a systematic review,exclude,exclude,exclude,exclude
+SP01130,A machine learning-based approach for information extraction and its implications for sustainable digital resilience,exclude,exclude,exclude,exclude
+SP01131,Beyond translation: a patient-centered research agenda for artificial intelligence interpreter services in healthcare,exclude,exclude,exclude,exclude
+SP01132,The role of artificial intelligence in transforming human resource management and sustainable workplace practices,exclude,exclude,exclude,exclude
+SP01133,Mapping the integration of artificial intelligence and digital technologies in health technology assessment: a scoping review protocol of global knowledge and practices,exclude,exclude,exclude,exclude
+SP01134,Global overlay map based on DOCDB IPC data for visualizing technological convergence: application in the field of artificial intelligence,exclude,exclude,exclude,exclude
+SP01135,Exploring trust in artificial intelligence in a problem-based computer programming course,exclude,exclude,exclude,exclude
+SP01136,"Medicolegal aspects of the use of artificial intelligence in healthcare: challenges, current regulations, and future directions",exclude,exclude,exclude,exclude
+SP01137,"Energy-Efficient Cloud Computing for Artificial Intelligence Training: Challenges, Techniques, and Future Directions",include,exclude,exclude,exclude
+SP01138,Analyzing time and power efficiency of machine learning models on edge devices,include,include,exclude,include
+SP01139,Artificial intelligence for breast cancer management,exclude,exclude,exclude,exclude
+SP01140,"IoT, artificial intelligence, cloud computing and robotics and the contributory principle on social security",exclude,exclude,exclude,exclude
+SP01141,Classification of high-risk paratransit drivers using ensemble machine learning,exclude,exclude,exclude,exclude
+SP01142,The impact of artificial intelligence on place branding research: a scoping review and research agenda,exclude,exclude,exclude,exclude
+SP01143,Artificial intelligence and the transformation of public administration: towards an algorithmic governance paradigm,exclude,exclude,exclude,exclude
+SP01144,The role of artificial intelligence in shaping entrepreneurial consumer behavior,exclude,exclude,exclude,exclude
+SP01145,A systematic review of artificial intelligence frameworks for holistic disaster management,exclude,exclude,exclude,exclude
+SP01146,Innovation of Teaching and Learning Scenes and Models Empowered by Artificial Intelligence: Practice and Experience of AI-Powered Programming Courses,exclude,exclude,exclude,exclude
+SP01147,"Leveraging Cloud Computing for Enhanced Artificial Intelligence and Machine Learning: A Comprehensive Analysis of Service Models, Deployment Strategies, and Provider Offerings",exclude,exclude,exclude,exclude
+SP01148,Artificial intelligence driven approaches for responsible urban water management,exclude,exclude,exclude,exclude
+SP01149,"Potential application of artificial intelligence in building information modeling: current state, challenges, and opportunities",exclude,exclude,exclude,exclude
+SP01150,Adaptive QoS Management in OneM2M Standard: Machine Learning and Deep Learning for IoT Network Optimization,include,exclude,exclude,exclude
+SP01151,Reindeer: a protein-ligand feature generator software for machine learning algorithms,include,exclude,exclude,exclude
+SP01152,Positioning the Indigenous Protocol and Artificial Intelligence Position Paper: an adaptive human–LLM inquiry,exclude,exclude,exclude,exclude
+SP01153,Interpretable machine learning for identifying mild cognitive impairment among Chinese patients with obstructive sleep apnea: a multicenter cross-sectional study,exclude,exclude,exclude,exclude
+SP01154,"Harnessing Machine Learning and Artificial Intelligence in Cyber Security: A Deep Dive into Threat Detection, Anomaly Detection, Intrusion Detection, and Malware Analysis",exclude,exclude,exclude,exclude
+SP01155,Machine Learning Networks System (MLNS) A Multi-objective Machine Learning Framework for Network Structured Data,exclude,exclude,exclude,exclude
+SP01156,Advancements in portable mobile mapping system point-cloud classification: a user-centric comparison of open-source and commercial machine learning and deep learning solutions,exclude,exclude,exclude,exclude
+SP01157,Artificial intelligence in healthcare: a qualitative study exploring consumer perspectives,exclude,exclude,exclude,exclude
+SP01158,A Machine Learning Approach for Intrusion Detection Systems,exclude,exclude,exclude,exclude
+SP01159,Machine learning for precision medicine: promoting value considerations through perspective-taking hypothetical group design exercises,include,include,exclude,include
+SP01160,"Mixed reality systems for space exploration integrating telemetry data, artificial intelligence, three dimensional modeling, and hardware interfaces",exclude,exclude,exclude,exclude
+SP01161,“When artificial intelligence (AI) meets perfectionism”: examining how responsible AI influences knowledge exchanges,exclude,exclude,exclude,exclude
+SP01162,Evaluating the indispensable aspect of data ımbalance in software fault prediction with feature selection and variants of machine learning and ensemble techniques,exclude,exclude,exclude,exclude
+SP01163,Utilization of knowledge graphs created with generative artificial intelligence and visualization techniques to enhance the understanding of computer science concepts in undergraduate education,exclude,exclude,exclude,exclude
+SP01164,Artificial Intelligence Driven Design of Cross-Cultural Intangible Cultural Heritage Digital Education System: Focusing on Embodied Interaction and Contextual Relevance,exclude,exclude,exclude,exclude
+SP01165,Principles for understanding trust in artificial intelligence,exclude,exclude,exclude,exclude
+SP01166,Machine learning algorithms for predicting quality of life improvements after digital orthodontic treatment: a retrospective analysis,exclude,exclude,exclude,exclude
+SP01167,ML-Maestro: No Code Machine Learning with Interactive Data Visualization,exclude,include,include,include
+SP01168,Artificial Intelligence for Sustainable and Climate-Smart Agriculture: A Comprehensive Review,exclude,exclude,exclude,exclude
+SP01169,Rewiring climate modeling with machine learning emulators,exclude,exclude,exclude,exclude
+SP01170,A generative artificial intelligence framework for automated data quality rule generation in power grid systems,exclude,exclude,exclude,exclude
+SP01171,Optimization of software vulnerability detection model based on machine learning algorithm,exclude,exclude,exclude,exclude
+SP01172,Artificial intelligence in geriatric healthcare: a scoping review,exclude,exclude,exclude,exclude
+SP01173,"Transforming clinical medicine with multimodal artificial intelligence, agentic systems, and the model-context protocol: a perspective on future directions",exclude,exclude,exclude,exclude
+SP01174,Innovative Machine Learning Models for Risk Assessment in Business Environments,exclude,exclude,exclude,exclude
+SP01175,FIFT: Feature Importance-Guided Fairness Testing for machine learning software,include,include,include,include
+SP01176,Leveraging Digital Tools in Organic Chemistry Education with Machine Learning Integration,exclude,exclude,exclude,exclude
+SP01177,Optimizing the delivery of radiotherapy with artificial intelligence,exclude,exclude,exclude,exclude
+SP01178,"Harnessing Artificial Intelligence (AI) for a greener future: a review of AI advancements in green chemistry, chemical processes and sustainable materials",exclude,exclude,exclude,exclude
+SP01179,"Artificial Intelligence, Legal Automation, and the Normative Sphere: A Structuring-Theoretical Analysis",exclude,exclude,exclude,exclude
+SP01180,Advancing Prostate Cancer Management: Harnessing the Potential of Artificial Intelligence and Machine Learning,exclude,exclude,exclude,exclude
+SP01181,AIssistant: Human-AI Collaborative Review and Perspective Research Workflows in Data Science,include,include,exclude,include
+SP01182,"Educational Perspective and Recommendation on Generative Artificial Intelligence: Social Media, News, and Academic Literature",exclude,exclude,exclude,exclude
+SP01183,"Resource, actor, beneficiary, or agent? A service-dominant perspective on generative artificial intelligence",exclude,exclude,exclude,exclude
+SP01184,Comparative Evaluation of Machine Learning Methods for Enhanced Intrusion Detection,exclude,exclude,exclude,exclude
+SP01185,Investigating acceptance of current and future artificial intelligence systems for suicide prevention,exclude,exclude,exclude,exclude
+SP01186,The Impact of Artificial Intelligence Technologies on Internal Audit Efficiency: The Case of the Iraqi Banking Sector,exclude,exclude,exclude,exclude
+SP01187,"Generative Artificial Intelligence for Project Management: A Review of Architectures, Applications, and Governance",exclude,exclude,exclude,exclude
+SP01188,Artificial Intelligence in Neuromuscular Diseases: Opportunities for a Data-Scarce Field,exclude,exclude,exclude,exclude
+SP01189,A digital twin-driven machine learning framework for real-time prediction of railway vehicle curve negotiation dynamics,exclude,exclude,exclude,exclude
+SP01190,AI-driven financial control systems: machine learning models for fraud and compliance monitoring,exclude,exclude,exclude,exclude
+SP01191,"Artificial Intelligence, Digital Twin, and P-HBIM: Digitalization and Automation Technologies for Built Heritage Conservation",exclude,exclude,exclude,exclude
+SP01192,Navigating transcranial mr guided focused ultrasound complexities with machine learning: Overcoming obstacles and expanding therapeutic horizons,exclude,exclude,exclude,exclude
+SP01193,Human resource development in the age of artificial intelligence: a theoretical synthesis,exclude,exclude,exclude,exclude
+SP01194,Engineering the Future: How Artificial Intelligence is Redefining Civil Engineering Practice,exclude,exclude,exclude,exclude
+SP01195,Ethical considerations for multimodal artificial intelligence in healthcare,exclude,exclude,exclude,exclude
+SP01196,"“Artificial Intelligence, Entrepreneurial Discovery, and Embodied Tacit Knowledge”",exclude,exclude,exclude,exclude
+SP01197,More than an algorithm: mental health professionals confront the promise and ethical perils of artificial intelligence,exclude,exclude,exclude,exclude
+SP01198,Application of Machine Learning in the Detection and Prevention of Femicide: A Systematic Review,exclude,exclude,exclude,exclude
+SP01199,Impact of Generative Artificial Intelligence on the Work of Digital Marketing Professionals,exclude,exclude,exclude,exclude
+SP01200,"Integration of artificial intelligence in 6G: advancing resource optimization, security, and resilience in next-generation networks",exclude,exclude,exclude,exclude
+SP01201,Big data in healthcare and medicine revisited: design and managerial challenges in the age of artificial intelligence,exclude,exclude,exclude,exclude
+SP01202,Navigating Digitalisation and Sustainability in Seaports: A Business Intelligence and Data Science Framework,exclude,exclude,exclude,exclude
+SP01203,Surgical Publicness in the Age of Artificial Intelligence,exclude,exclude,exclude,exclude
+SP01204,Mental Health Support for People with Depression Using Artificial Intelligence: The Effects of Appearance and Emotion Anthropomorphism,exclude,exclude,exclude,exclude
+SP01205,A review of applications of machine learning in quantum dots research,exclude,exclude,exclude,exclude
+SP01206,"Artificial Intelligence (AI) in human resource management (HRM): a systematic review of its dual impact on diversity, equity, and inclusion (DEI)",exclude,exclude,exclude,exclude
+SP01207,"Autonomous artificial intelligence, scientific research, and human values",exclude,exclude,exclude,exclude
+SP01208,Quantum adversarial machine learning: from classical adaptations to quantum-native methods,exclude,exclude,exclude,exclude
+SP01209,Adaptive Learning Optimization Using Hybrid Machine Learning and Fuzzy Logic Methods,exclude,exclude,exclude,exclude
+SP01210,Exploring blockchain technology as a governance layer for responsible artificial intelligence,exclude,exclude,exclude,exclude
+SP01211,Development of a Centralized Disease Database with Machine Learning Model for Forecasting Malaria in South Sudan,include,include,include,include
+SP01212,Inclusive Citizen Engagement in Artificial Intelligence Initiatives for the Development of Smart Cities and Communities: Exploring the Emergin Roles of Public Libraries,exclude,exclude,exclude,exclude
+SP01213,Physicians’ perspectives on artificial intelligence in electrocardiography in clinical practice: a qualitative study,exclude,exclude,exclude,exclude
+SP01214,Artificial intelligence in digital smile design: a review of technological innovations and clinical integration,exclude,exclude,exclude,exclude
+SP01215,The Artificial Intelligence Talent Puzzle: How Company Size Shapes Hiring Patterns in AI,exclude,exclude,exclude,exclude
+SP01216,Applications of interpretable and explainable machine learning in insurance pricing,exclude,exclude,exclude,exclude
+SP01217,An artificial intelligence enhanced conceptual framework for integrated flood erosion and hydrogeomorphic modelling,exclude,exclude,exclude,exclude
+SP01218,Structural Health Prediction System of Concrete Structures Using Artificial Intelligence,exclude,exclude,exclude,exclude
+SP01219,Eight Hallmarks for Governing Artificial Intelligence in Medical Affairs: A Structured Pathway for Responsible AI Adoption,exclude,exclude,exclude,exclude
+SP01220,Exploring the Impact of Machine Learning Approaches on the Evolution of Hybrid Recommender Systems,exclude,exclude,exclude,exclude
+SP01221,Self Model for Embodied Artificial Intelligence,exclude,exclude,exclude,exclude
+SP01222,Artificial Intelligence in Financial Distress Management: Advancing Beyond Portuguese Municipalities,exclude,exclude,exclude,exclude
+SP01223,Applications of artificial intelligence in mechanical engineering for the field of upper limb exoskeletons,exclude,exclude,exclude,exclude
+SP01224,Quantum Computing and Artificial Intelligence: A Convergence for Future Innovations,exclude,exclude,exclude,exclude
+SP01225,Predictive Analytics and Asset-Aware Traffic Management for Railway Nodes Through Big Data and Machine Learning,exclude,exclude,exclude,exclude
+SP01226,Artificial intelligence as a second reader for pneumothorax detection: redirecting rather than reducing chest CT use,exclude,exclude,exclude,exclude
+SP01227,Fraud Detection in Banking Transactions Using Machine Learning,exclude,exclude,exclude,exclude
+SP01228,"Artificial Intelligence in Algorithmic Auditing: A Bibliometric Analysis of It’s Evolution, Trends, and Research Perspectives",exclude,exclude,exclude,exclude
+SP01229,A review of artificial intelligence for non-conventional energy resources,exclude,exclude,exclude,exclude
+SP01230,Machine learning based financial risk management using hierarchical clustering,exclude,exclude,exclude,exclude
+SP01231,Artificial Intelligence and SDN in Integrating Multi-precautionary Measures for Securing IoT Systems of Renewable Energy Technologies,exclude,exclude,exclude,exclude
+SP01232,Enhancing the Flood Risk Management by Using Machine Learning Algorithms,exclude,exclude,exclude,exclude
+SP01233,Visual design and digital transformation of imaging under artificial intelligence technology,exclude,exclude,exclude,exclude
+SP01235,An artificial intelligence driven adaptive learning system for enhancing student engagement and academic achievement in STEM education,exclude,exclude,exclude,exclude
+SP01236,Immersive Training of Artillery Observers with Integrated Artificial Intelligence,exclude,exclude,exclude,exclude
+SP01237,Artificial Intelligence Model for the Characterization of Lung Tumors Using Fractal Dimension Estimation,exclude,exclude,exclude,exclude
+SP01238,A systematic review of intelligent adaptive e-learning systems using LDA topic modeling and machine learning classification,exclude,exclude,exclude,exclude
+SP01239,A Systematic Literature Review of Machine Learning-Based Chronic Disease Classification and Prediction: Challenges and Future Directions,exclude,exclude,exclude,exclude
+SP01240,Intelligent Threat Detection in Software Supply Chains Using Machine Learning Aided Code Forensics and Blockchain,exclude,exclude,exclude,exclude
+SP01241,Machine Learning Based Lung Cancer Detection with Multiview Images,exclude,exclude,exclude,exclude
+SP01242,A systematic review of embedded machine learning and sensor fusion approaches toward energy-efficient product detection in smart vending machines,exclude,exclude,exclude,exclude
+SP01243,Application of Innovative Algorithms Integrating Virtualization and Artificial Intelligence in Cloud Services Based on Information Security Needs,exclude,exclude,exclude,exclude
+SP01244,"A systematic review of artificial intelligence-driven decentralized learning in healthcare: emerging techniques, applications, challenges and future directions",exclude,exclude,exclude,exclude
+SP01245,A human-centered approach to integrating positive psychology and artificial intelligence in EFL instruction,exclude,exclude,exclude,exclude
+SP01246,Artificial intelligence and internet of things enabled systems for smart veterinary disease detection,exclude,exclude,exclude,exclude
+SP01247,Enhancing Artificial Intelligence Literacy in Education Through Innovative Approaches,exclude,exclude,exclude,exclude
+SP01248,AIM-LRS: Integrated System Workflow for Artificial Intelligence-Assisted Microscopy-Based Screening of High-Impact Diseases in Low-Resource Settings,exclude,include,exclude,exclude
+SP01249,From computation to environmental cost the resource burden of artificial intelligence,exclude,exclude,exclude,exclude
+SP01250,Artificial Intelligence Business and Global Sustainability Review,exclude,exclude,exclude,exclude
+SP01251,An advanced NLP and machine learning-based chatbot system for effective Igbo language communication,exclude,exclude,exclude,exclude
+SP01252,Innovative impact of artificial intelligence and management in rural revitalization under fuzzy based decision-making approach,exclude,exclude,exclude,exclude
+SP01253,Artificial Intelligence and the Empowerment of Vulnerable and Minority Employees: A Systematic Review,exclude,exclude,exclude,exclude
+SP01254,Sharing Experiences on Artificial Intelligence Through Prompt Engineering to Create CNC Programs in an Engineering Course,exclude,exclude,exclude,exclude
+SP01255,Artificial intelligence for prognostics and health management in critical machinery: a systematic review,exclude,exclude,exclude,exclude
+SP01256,Internet of Medical Things: Enhancing Security Through Machine Learning,exclude,exclude,exclude,exclude
+SP01257,Deepfake Video Detection Using Artificial Intelligence: A Comprehensive Review,exclude,exclude,exclude,exclude
+SP01258,The Tragedy of Voluntary Servitude: a game-theoretic model of cognitive dependency in the age of artificial intelligence,exclude,exclude,exclude,exclude
+SP01259,PhishCatcher: A Machine Learning Approach for Preventing Web Spoofing Attacks,exclude,exclude,exclude,exclude
+SP01260,Facilitating structure-based drug discovery with an artificial intelligence-driven virtual screening platform,exclude,exclude,exclude,exclude
+SP01261,Formally Verified Hybrid LSTM With Quantum Machine Learning for Satellite Position Prediction Using SGP4 and ISS TLE Data,include,include,include,include
+SP01262,Artificial Intelligence for the Development and Operation of Automated Assembly Systems,exclude,exclude,exclude,exclude
+SP01263,Hybrid Controller for Edible Flowers Using Machine Learning-Based Environmental Control,exclude,exclude,exclude,exclude
+SP01264,A systematic and critical review of artificial intelligence applications for enhancing well stimulation operations and sustainable reservoir management,exclude,exclude,exclude,exclude
+SP01265,Duba: Cost-Efficient Serverless Cloud-Edge Collaborative Machine Learning Serving with Dual-Batching,include,include,exclude,include
+SP01266,Artificial intelligence–assisted lead optimization in drug discovery: bridging computational advances and translational challenges,exclude,exclude,exclude,exclude
+SP01267,Exploring Trends and Future Developments in the Application of Artificial Intelligence in Food Processing and Preservation,exclude,exclude,exclude,exclude
+SP01268,Dynamic prioritization of test cases for regression testing using machine learning,exclude,exclude,exclude,exclude
+SP01269,"DeepFAN, a transformer-based model for human–artificial intelligence collaborative assessment of incidental pulmonary nodules in CT scans: a multireader, multicase trial",exclude,exclude,exclude,exclude
+SP01270,Research landscape thematic evolution and future trends of artificial intelligence in medical education from 2015 to 2025,exclude,exclude,exclude,exclude
+SP01271,Performance of Selected Machine Learning Techniques in Detecting Wall Defects on South African Heritage Structures,exclude,exclude,exclude,exclude
+SP01272,AI-Based Flood Detection and Prediction System Using Machine Learning Algorithms,exclude,exclude,exclude,exclude
+SP01273,A study on three-stage integration of generative artificial intelligence in architectural design based on human-in-the-loop,exclude,exclude,exclude,exclude
+SP01274,Navigating Constraints: The Challenges of Artificial Intelligence in Social Work Practice,exclude,exclude,exclude,exclude
+SP01275,AI in Latin America: Attempts of regulating Artificial Intelligence within the geopolitical paradigm of Active Non-Alignment (ANA). A critical review,exclude,exclude,exclude,exclude
+SP01276,Using Artificial Intelligence to Identify Patterns and Predictors of Adverse Drug Reactions in Cardiovascular Patients: A Comprehensive Narrative Review,exclude,exclude,exclude,exclude
+SP01277,"Artificial Intelligence in Hearing Loss: A Narrative Review of Opportunities, Limitations and Future implications",exclude,exclude,exclude,exclude
+SP01278,Human-centered design of artificial intelligence as the key to motivation and acceptance: An experimental investigation in the context of personnel scheduling,exclude,exclude,exclude,exclude
+SP01279,Advances in the applications of machine learning for cosmetic formulation development,exclude,exclude,exclude,exclude
+SP01280,Artificial intelligence in rational drug discovery: optimization of lead compounds and in-silico prediction of molecular interactions for faster pharmaceutical development,exclude,exclude,exclude,exclude
+SP01281,Explainable Artificial Intelligence as a Service: Algorithms for Evaluation of Characteristics,include,include,include,include
+SP01282,Reframing ethical risk in artificial intelligence: a design-oriented framework integrating data quality and system architecture,include,include,include,include
+SP01283,Formal Target Aware Training of Machine Learning Models,include,include,include,include
+SP01284,A Generative AI and Machine Learning-Based Framework for Proactive CI/CD Pipeline Monitoring and Fault Remediation,exclude,exclude,exclude,exclude
+SP01285,"Enhancing disease surveillance in Nigeria through machine learning: opportunities, challenges and strategic recommendations",exclude,exclude,exclude,exclude
+SP01286,Machine Learning Approaches for Predictive Modeling in Wireless Sensor Networks for Soil and Environmental Monitoring,exclude,exclude,exclude,exclude

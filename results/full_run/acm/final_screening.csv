@@ -1,0 +1,109 @@
+paper_id,title,document_type,model_1_decision,model_2_decision,model_3_decision,consensus_decision,final_decision,final_reason
+AC00001,AI-SEPS 2018: Proceedings of the 5th ACM SIGPLAN International Workshop on Artificial Intelligence and Empirical Methods for Software Engineering and Parallel Computing Systems,proceedings,,,,,exclude,no abstract (not screened)
+AC00002,Large Language Models for Constructing and Optimizing Machine Learning Workflows: A Survey,article,exclude,exclude,include,exclude,exclude,model consensus
+AC00003,Usage of Generative Artificial Intelligence for the Design of Graphic User Interfaces: Initial Approaches,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00004,Still just personal assistants? – A multiple case study of generative AI adoption in software organizations,article,,,,,exclude,no abstract (not screened)
+AC00005,"Agents in software engineering: survey, landscape, and vision",article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00006,Research on AI-empowered Software Engineering Teaching--A Case Study of the Intelligent Wargame Simulation System,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00007,Towards Trustworthy AI Engineering - A Case Study on integrating an AI audit catalog into MLOps processes,inproceedings,include,include,include,include,include,model consensus
+AC00008,Exploring Generative AI for Learning Experiences and Instructional Practices in Software Engineering Education,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00009,Empirical benchmarking of large language models for data science coding: a multidimensional evaluation,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00010,Empowering Computing Students with Large Language Models by Developing an Escape Room Game,book,include,include,exclude,include,exclude,EC9 by document type (book)
+AC00011,On the Flakiness of LLM-Generated Tests for Industrial and Open-Source Database Management Systems,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00012,Flaky Tests in a Large Industrial Database Management System: An Empirical Study of Fixed Issue Reports for SAP HANA,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00013,PACGBI: A CI/CD Pipeline for LLM-assisted Code Generation of Web Front End,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00014,GenAI Is No Silver Bullet for Qualitative Research in Software Engineering,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00015,Requirements practices and gaps when engineering human-centered Artificial Intelligence systems,article,,,,,exclude,no abstract (not screened)
+AC00016,Pythonic vs Refactorable Pythonic: On the relationship between Pythonic idioms and code quality in machine learning projects,article,,,,,exclude,no abstract (not screened)
+AC00017,Requirements engineering framework for human-centered artificial intelligence software systems,article,,,,,exclude,no abstract (not screened)
+AC00018,When code smells meet ML: on the lifecycle of ML-specific code smells in ML-enabled systems,article,include,include,include,include,include,model consensus
+AC00019,Understanding Machine Learning testing in practice,article,,,,,exclude,no abstract (not screened)
+AC00020,Trustworthy AI in practice: an analysis of practitioners' needs and challenges,inproceedings,include,include,include,include,include,model consensus
+AC00021,Greening AI-enabled Systems with Software Engineering: A Research Agenda for Environmentally Sustainable AI Practices,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00022,Designing a CURE for CS1,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00023,Artificial Intelligence vs. Software Engineers: An Empirical Study on Performance and Efficiency using ChatGPT,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00024,How Do Communities of ML-Enabled Systems Smell? A Cross-Sectional Study on the Prevalence of Community Smells,inproceedings,include,include,include,include,include,model consensus
+AC00025,Testing machine learning systems in industry: an empirical study,inproceedings,include,include,include,include,include,model consensus
+AC00026,Experiences Developing a Computer Vision SDK for Mobile Apps,inproceedings,include,include,include,include,include,model consensus
+AC00027,Challenges and practices of deep learning model reengineering: A case study on computer vision,article,,,,,exclude,no abstract (not screened)
+AC00028,"Introducing dependency, exception and encapsulation metrics for object-oriented defect prediction: Complementarity with CK/MOOD metrics through empirical machine learning and statistical validation",article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00029,Why Large Language Models will (not) Kill Software Engineering Research,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00030,Green architectural tactics in ML-enabled systems: an LLM-based repository mining study,article,,,,,exclude,no abstract (not screened)
+AC00031,JEMMA: An extensible Java dataset for ML4Code applications,article,include,exclude,exclude,exclude,exclude,model consensus
+AC00032,On the understandability of machine learning practices in deep learning and reinforcement learning based systems,article,,,,,exclude,no abstract (not screened)
+AC00033,WSESE '25: Proceedings of the 2025 IEEE/ACM International Workshop on Methodological Issues with Empirical Studies in Software Engineering,proceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00034,A Survey on Deep Learning for Software Engineering,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00035,An Empirical Study of Self-Admitted Technical Debt in Machine Learning Software,article,include,include,include,include,include,model consensus
+AC00036,Fingerprinting AI Coding Agents on GitHub,inproceedings,include,exclude,exclude,exclude,exclude,model consensus
+AC00037,Report of the 8th Workshop on Empirical RequirementsEngineering (EmpiRE 2023),article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00038,Surveying the Benchmarking Landscape of Large Language Models in Code Intelligence,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00039,"Collaborative, Open, and Automated Data Science",phdthesis,include,exclude,include,include,exclude,EC9 by document type (phdthesis)
+AC00040,Using Logs Data to Identify When Software Engineers Experience Flow or Focused Work,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00041,Unmasking Data Secrets: An Empirical Investigation into Data Smells and Their Impact on Data Quality,inproceedings,include,include,include,include,include,model consensus
+AC00042,Predictive Models in Software Engineering: Challenges and Opportunities,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00043,An intelligent option trading system based on heatmap analysis via PON/POD yields,article,,,,,exclude,no abstract (not screened)
+AC00044,Interoperability in Deep Learning: A User Survey and Failure Analysis of ONNX Model Converters,inproceedings,include,include,include,include,include,model consensus
+AC00045,Aligning XAI explanations with software developers’ expectations: A case study with code smell prioritization,article,,,,,exclude,no abstract (not screened)
+AC00046,On the Reruns of GitHub Actions Workflows,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00047,Machine learning-based test smell detection,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00048,On Reporting Performance and Accuracy Bugs for Deep Learning Frameworks: An Exploratory Study from GitHub,inproceedings,include,include,include,include,include,model consensus
+AC00049,Unraveling the Key of Machine Learning-based Android Malware Detection,article,exclude,include,exclude,exclude,exclude,model consensus
+AC00050,Contract-based Validation of Conceptual Design Bugs for Engineering Complex Machine Learning Software,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00051,FairRF: Multi-Objective Search for Single and Intersectional Software Fairness,inproceedings,include,include,include,include,include,model consensus
+AC00052,Memorization and generalization in neural code intelligence models,article,,,,,exclude,no abstract (not screened)
+AC00053,What causes exceptions in machine learning applications? Mining machine learning-related stack traces on Stack Overflow,article,include,include,include,include,include,model consensus
+AC00054,From interface to inference: mapping the impact of generative artificial intelligence affordances on user risk perception,article,,,,,exclude,no abstract (not screened)
+AC00055,Brazilian Data Scientists: Revealing their Challenges and Practices on Machine Learning Model Development,inproceedings,include,include,include,include,include,model consensus
+AC00056,Unveiling Inclusiveness-Related User Feedback in Mobile Applications,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00057,Evaluating Capabilities and Perspectives of Generative AI Tools in Smart Contract Development,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00058,Causal models for specifying requirements in industrial ML-based software: A case study,article,,,,,exclude,no abstract (not screened)
+AC00059,Interactive Machine Learning for User-Innovation Toolkits : an Action Design Research Approach,phdthesis,include,include,include,include,exclude,EC9 by document type (phdthesis)
+AC00060,Putting Machine Learning into Production Systems: Data validation and software engineering for machine learning,article,include,include,include,include,include,model consensus
+AC00061,PeaTMOSS: A Dataset and Initial Analysis of Pre-Trained Models in Open-Source Software,inproceedings,include,include,exclude,include,include,model consensus
+AC00062,A Hybrid Data and Hypothesis-Driven Model for Software Development in Support of the Machine-Learning Paradigm,phdthesis,include,include,include,include,exclude,EC9 by document type (phdthesis)
+AC00063,Online Experimentation in Automotive Software Engineering,phdthesis,exclude,exclude,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00064,Classification of Software Engineering Contributions to Support Validation Techniques and Research Applications,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00065,TABASCO: A transformer based contextualization toolkit,article,,,,,exclude,no abstract (not screened)
+AC00066,Generative Pre-Trained Transformer (GPT) Models as a Code Review Feedback Tool in Computer Science Programs,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00067,Prototyping the Developer Experience for Data Science Practitioners and Instructors,phdthesis,include,include,exclude,include,exclude,EC9 by document type (phdthesis)
+AC00068,10 Years Later: Revisiting How Developers Search for Code,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00069,Building sankie: an AI platform for DevOps,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00070,API recommendation for machine learning libraries: how far are we?,inproceedings,include,exclude,exclude,exclude,exclude,model consensus
+AC00071,Developer-Driven Code Smell Prioritization,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00072,An Empirical Study of Artifacts and Security Risks in the Pre-trained Model Supply Chain,inproceedings,include,include,include,include,include,model consensus
+AC00073,"To Be, or to Be Otherwise? Silicon Souls in Search of Dasein and Authentic Human Engagement in the Age of Generative AI",inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00074,Prompting somatic practice performance with AI-facilitated peer-assisted learning: A self-determination theory perspective,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00075,SMETool: A web-based tool for soil moisture estimation based on Eo-Learn framework and Machine Learning methods,article,,,,,exclude,no abstract (not screened)
+AC00076,Testing Artificial Intelligence-Based Software Systems,phdthesis,include,exclude,include,include,exclude,EC9 by document type (phdthesis)
+AC00077,Can We Use SE-specific Sentiment Analysis Tools in a Cross-Platform Setting?,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00078,Exploring students’ emotions towards programming: Analysing sentiments using concurrent conversion mixed methods,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00079,Automatic Unit Test Generation for Machine Learning Libraries: How Far Are We?,inproceedings,include,include,include,include,include,model consensus
+AC00080,Text classification on software requirements specifications using transformer models,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00081,Detecting bad smells with machine learning algorithms: an empirical study,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00082,“I see models being a whole other thing”: an empirical study of pre-trained model naming conventions and a tool for enhancing naming consistency,article,include,include,include,include,include,model consensus
+AC00083,Automatic prediction of developers’ resolutions for software merge conflicts,article,,,,,exclude,no abstract (not screened)
+AC00084,Recommender Systems for Grocery Retail - A Machine Learning Approach,mastersthesis,exclude,exclude,exclude,exclude,exclude,EC9 by document type (mastersthesis)
+AC00085,The ACM SIGSOFT Paper and Peer Review Quality Initiative: Status Report,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00086,Mallard: Turn the Web into a Contextualized Prototyping Environment for Machine Learning,inproceedings,exclude,include,exclude,exclude,exclude,model consensus
+AC00087,Understanding Student Interactions in Capstone Courses to Improve Learning Experiences,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00088,The evolution of continuous experimentation in software product development: from data to a data-driven organization at scale,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00089,Student Attitudes During the Pilot of the Computer Science Frontiers Course,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00090,Method Level Refactoring Prediction on Five Open Source Java Projects using Machine Learning Techniques,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00091,Software change prediction: a literature review,article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00092,Leveraging Vulnerability Discovery Strategies for Secure Development of Supervised Learning Projects,phdthesis,include,exclude,include,include,exclude,EC9 by document type (phdthesis)
+AC00093,Technical Debt: A Research Roadmap Report on the Eighth Workshop on Managing Technical Debt (MTD 2016),article,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00094,Testing Environmental Models supported by Machine Learning,inproceedings,exclude,include,include,include,include,model consensus
+AC00095,Context-Aware Contracts,phdthesis,include,include,include,include,exclude,EC9 by document type (phdthesis)
+AC00096,Applications of Machine Learning to Facilitate Software Engineering and Scientific Computing,phdthesis,exclude,exclude,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00097,Feature Selection Techniques to Counter Class Imbalance Problem for Aging Related Bug Prediction: Aging Related Bug Prediction,inproceedings,exclude,exclude,exclude,exclude,exclude,model consensus
+AC00098,Data-Driven Predictive Artificial Intelligence and Machine Learning Models for Effective Management of Traffic Incidents,phdthesis,exclude,include,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00099,Automated identification of security discussions in microservices systems: Industrial surveys and experiments,article,,,,,exclude,no abstract (not screened)
+AC00100,"Machine Learning and Text Analysis Using Clustering, Classification, Categorization for Applied Industry Research and Its Effect on Trends and Prediction Analysis of a Doctor of Professionals Studies in Computing Dissertation Categories",phdthesis,exclude,exclude,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00101,Towards Understanding the Challenges Faced by Machine Learning Software Developers and Enabling Automated Solutions,phdthesis,include,include,include,include,exclude,EC9 by document type (phdthesis)
+AC00102,Investigation into Game-Based Crisis Scenario Modelling and Simulation System,phdthesis,exclude,include,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00103,Early software defect prediction: A systematic map and review,article,,,,,exclude,no abstract (not screened)
+AC00104,An Enterprise Risk Management Framework to Design Pro-Ethical AI Solutions,phdthesis,exclude,include,include,include,exclude,EC9 by document type (phdthesis)
+AC00105,Learning to Edit Code: Towards Building General Purpose Models for Source Code Editing,phdthesis,include,exclude,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00106,Assessing the Health Status of Open-Source Software Projects,phdthesis,exclude,exclude,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00107,Automatic Optimization of Granularity Control Algorithms for Parallel Programs,phdthesis,exclude,exclude,exclude,exclude,exclude,EC9 by document type (phdthesis)
+AC00108,Education,article,exclude,exclude,exclude,exclude,exclude,model consensus
