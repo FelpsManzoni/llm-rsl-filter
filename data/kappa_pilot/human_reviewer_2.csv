@@ -1,0 +1,33 @@
+paper_id,decision,inclusion_codes,exclusion_codes,notes
+S0071,Exclude,,EC1,
+S0112,Include,IC1,,"Ele não cita nominalmente ES, mas está ali a descrição de um processo de desenvolvimento."
+S0136,Exclude,,EC1,
+S0189,Exclude,,,Eu não vi critérios de exclusão para livros. Falta incluir um critério para publicações não revisadas por pares.
+S0238,Include,IC1,,
+S0323,Exclude,,EC1,
+S0382,Exclude,,EC1,Sem aspectos de engenharia
+S0395,Exclude,,,Outro livro (Chapter)
+S0406,Exclude,,EC1,
+S0409,Exclude,,EC1,
+S0463,Exclude,,EC1,
+S0465,Exclude,,EC1,"Fala de IA e o processo de ES eu entendi por ""key processes such as code generation, program verification, and integration with DevOps practices""""
+Fica a dúvida: RSL só capta estudos primários, portanto, este estudo não entraria. Mas, falta um critério de exclusão para este cenário.
+--- voltei aqui depois da tua resposta no whatsapp sobre ser RSL. Portanto, mudei para excluir, pois não é um estudo primário."
+S0486,Exclude,,EC1,
+S0571,Exclude,,EC1,Sem aspectos de engenharia
+S0678,Exclude,,EC1,
+S0800,Include,IC1,,"Foi incluso na dúvida. O que me pegou foram esses dois trechos: ""This paper introduces ensemble learning ideas"" e ""o improve the software development process"". Como em RSL/MSL o princípio da dúvida vc inclui."
+S0916,Exclude,,EC1,
+S0964,Exclude,,EC1,Não vi aspectos de engenharia sendo discutidos ou sinais de que iam apresentar.
+S1138,Exclude,,EC1,
+S1152,Exclude,,,"CApítulo de livro, sem critério de exclusão para isso"
+S1206,Exclude,,EC1,Sem engenharia
+S1230,Exclude,,,Survey de literatura (criar critério de exclusão)
+S1245,Include,IC1,,
+S1264,Include,IC1,,
+S1296,Include,IC1,,
+S1318,Exclude,,EC1,"Fiquei na dúvida, mas não me convenci de que tem um processo sendo descrito aí. Tá claro que tem uma etapa (teste) usando ML, mas não tem nada indicando a descricão do desenvolvimento da ferramenta de que gera teste."
+S1442,Exclude,,EC1,"Excluído, mas pode ser que tenham informações úteis pra vc"
+S1484,Exclude,,EC1,Não vi aspectos de engenharia/desenvolvimento da IA/ML
+S1490,Exclude,,,Não tem critério para excluir surveys/RSL/MSL
+S1707,Exclude,,EC1,
